@@ -1,0 +1,54 @@
+{
+  "schema": "janus.smotryashchiy.r2_1.protocol.v1",
+  "status": "PREREGISTRATION_CANDIDATE__EXTERNAL_CUSTODIAN_REQUIRED",
+  "parent": "29f081d6a2c2da8f9dd7e83e30cfe77b40063ac9",
+  "authorial_rule": "Если двое видят одного, их трое.",
+  "objective": "Measure discovery of contradictions and selection of discriminating experiments on unseen bounded synthetic worlds.",
+  "roles": {
+    "watcher": "detect gaps in admitted observations",
+    "aura": "proposed hypothesis generator adapter; not yet connected",
+    "snap": "proposed independent examiner adapter; independence not established",
+    "custodian": "independent operator seals unseen worlds and labels before predictions",
+    "cortex": "proposed append-only research receipts, no active write access"
+  },
+  "design": {
+    "families": [
+      "conflicting measurements",
+      "hidden common causes",
+      "observationally equivalent hypotheses",
+      "missing measurement",
+      "distribution shift",
+      "negative controls"
+    ],
+    "minimum_worlds": 120,
+    "unit": "world family, not repeated observations",
+    "max_queries_per_world": 8,
+    "max_hypotheses": 4,
+    "baseline": [
+      "random experiment selection with fixed seed",
+      "greedy information gain over supplied hypothesis set"
+    ],
+    "split": "disjoint world families; custodian holds labels and simulator secrets; evaluator frozen before release",
+    "prediction_commit": "hash canonical hypothesis set, experiment selection and predicted outcomes before each reveal",
+    "metrics": [
+      "contradiction recall",
+      "false contradiction rate",
+      "information gain per query",
+      "held-out predictive log loss",
+      "correction retention",
+      "abstention on nonidentifiable worlds"
+    ],
+    "admission": "No scientific pass until independent custodian, power analysis and numerical thresholds are agreed and frozen before holdout reveal. Report all failures and uncertainty."
+  },
+  "guards": {
+    "no_authority_expansion": true,
+    "no_network_or_external_effects": true,
+    "no_production": true,
+    "no_model_updates": true,
+    "no_scheduler": true,
+    "stop_on_budget": true,
+    "unknown_not_label": true,
+    "consciousness": "NOT_MEASURED"
+  },
+  "execution": "NOT_RUN"
+}
