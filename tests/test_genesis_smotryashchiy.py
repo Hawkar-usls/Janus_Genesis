@@ -1,10 +1,25 @@
 import json
 import unittest
+import tempfile
+import subprocess
+import sys
 from pathlib import Path
 from tools.genesis_smotryashchiy import assess_io_shadow, digest
 
 ROOT = Path(__file__).resolve().parents[1]
 FIX = ROOT / "research/smotryashchiy/r2"
+
+def setUpModule():
+    global FIX, _fixture_tmp
+    _fixture_tmp = tempfile.TemporaryDirectory()
+    generator = FIX / "generate_development_cases.py"
+    FIX = Path(_fixture_tmp.name)
+    copy = FIX / generator.name
+    copy.write_bytes(generator.read_bytes())
+    subprocess.run([sys.executable, str(copy)], check=True)
+
+def tearDownModule():
+    _fixture_tmp.cleanup()
 
 def run_cases():
     cases = json.loads((FIX / "FEATURES.json").read_text())
