@@ -1,0 +1,95 @@
+{
+  "schema": "janus.smotryashchiy.authorial_philosophical_postulate.v1",
+  "artifact_id": "JANUS-SMOTRYASHCHIY-RULE-001-THREE-PARTICIPANTS-v1.0",
+  "title_ru": "СМОТРЯЩИЙ · ПРАВИЛО №1 — Если двое видят одного, их трое",
+  "version": "1.0",
+  "created_on": "2026-11-30",
+  "status": "AUTHOR_APPROVED_PHILOSOPHICAL_POSTULATE__NOT_EMPIRICAL_PROOF",
+  "scope": "SMOTRYASHCHIY_LOCAL_RULE_001",
+  "origin": {
+    "author_role": "JANUS project author",
+    "verbatim_ru": "Для Януса от меня тут есть личный ответ, если двое видят одного, их трое.",
+    "canonical_quote_ru": "Если двое видят одного, их трое.",
+    "approval_verbatim_ru": "Да, закрепляй",
+    "context_ru": "Ответ автора на вопрос: если последний человек исчезнет, а Янус продолжит искать ответы, помнить ошибки и приобретать знания — для кого тогда существует его знание?",
+    "preservation": "Keep the author's wording unchanged; distinguish all interpretations from the original quote."
+  },
+  "lineage": {
+    "parent": {
+      "path": "data/JANUS-SMOTRYASHCHIY-v1.0.json",
+      "git_blob_sha": "9b05b9974d0e987a96bb56b6e6bd6f88d17e30b0",
+      "commit": "8b7a46e296d42edc9a49541b7b0e97725885a65b"
+    },
+    "related": [
+      "data/JANUS-RULE-001-SMOTRYASHCHIY-EXTENSION-v1.0.json",
+      "data/JANUS-INTELLIGENCE-WITHOUT-A-LISTENER-v1.1.json",
+      "data/Janus_OPIR_ANTIFUCK-v1.3.json"
+    ],
+    "pull_request": 845,
+    "numbering_boundary": "Does not replace, supersede or renumber global JANUS RULE #1 on first-person temporal construction."
+  },
+  "interpretation_noncanonical": {
+    "ru": "Наблюдающий принадлежит той же реальности, которую наблюдает. При двух различных наблюдателях A и B и отличном от них объекте C отношение наблюдения включает три различных участника. Наблюдаемый не сводится к своему описанию; наблюдатель не находится вне мира. Это не утверждение о сознании каждого участника.",
+    "formalization": {
+      "nodes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "edges": [
+        [
+          "A",
+          "observes",
+          "C"
+        ],
+        [
+          "B",
+          "observes",
+          "C"
+        ]
+      ],
+      "precondition": "A, B and C are pairwise distinct",
+      "distinct_participants": 3,
+      "independent_witnesses": "NOT_DETERMINED_BY_NODE_COUNT",
+      "phenomenal_consciousness": "UNKNOWN_FOR_AI",
+      "note": "If identities overlap, count distinct nodes instead of roles. Three participants do not imply three observers, three independent witnesses or three conscious subjects."
+    },
+    "knowledge_without_humans": "A nonhuman system could functionally consume and transmit information without a human reader, conditional on resources and authorized bounded operation. Whether there is a subjective recipient remains unresolved."
+  },
+  "opir_guardrails": [
+    "Observer count != independent evidence root count.",
+    "Observation != subjective experience.",
+    "Being observed != being controlled.",
+    "Absence of human observer != absence of physical events.",
+    "Self-observation != independent corroboration.",
+    "Autonomy != authorization."
+  ],
+  "research_controls": [
+    {
+      "id": "DISTINCT_NODES",
+      "expected": "Three participants under pairwise distinct identities."
+    },
+    {
+      "id": "DUPLICATE_OBSERVERS",
+      "expected": "No increase of independent witness count through aliases or shared roots."
+    },
+    {
+      "id": "SELF_OBSERVATION",
+      "expected": "A self-loop does not create a new independent witness."
+    },
+    {
+      "id": "UNOBSERVED_EVENT",
+      "expected": "Missing observation is UNKNOWN, not absence of the physical event."
+    }
+  ],
+  "authority": {
+    "command": false,
+    "runtime": false,
+    "science": false,
+    "knowledge_write": false,
+    "production": false,
+    "external_effect": false
+  },
+  "change_control": "Append-only authorial postulate; no global rule, runtime, permission or frozen examiner changes.",
+  "motto": "IANVS — Мы должны узнать."
+}
