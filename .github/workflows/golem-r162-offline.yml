@@ -1,0 +1,16 @@
+name: GOLEM R16.2 offline retention rule exam
+on:
+  push:
+    branches: [feature/golem-r162-retention]
+    paths: ['.github/workflows/golem-r162-offline.yml']
+permissions:
+  contents: read
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_golem_r162_retention.py' -v
