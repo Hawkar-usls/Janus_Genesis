@@ -1,0 +1,36 @@
+name: GOLEM R16.2 intelligence retention pilot
+on:
+  push:
+    branches: [feature/golem-r162-retention]
+    paths: ['.github/workflows/golem-r162-retention.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reserve distillation
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/golem_r162_retention.py reserve-distill
+      - name: One free rule selection request
+        env:
+          JANUS_GOLEM_OPENROUTER_TOKEN: ${{ secrets.JANUS_GOLEM_OPENROUTER_TOKEN }}
+        run: python tools/golem_r162_retention.py distill
+      - name: Retention without provider credential
+        run: python tools/golem_r162_retention.py retention
+      - name: Reserve direct comparison
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/golem_r162_retention.py reserve-evaluate
+      - name: One free external comparison request
+        env:
+          JANUS_GOLEM_OPENROUTER_TOKEN: ${{ secrets.JANUS_GOLEM_OPENROUTER_TOKEN }}
+        run: python tools/golem_r162_retention.py evaluate
