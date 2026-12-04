@@ -1,0 +1,152 @@
+{
+  "schema": "golem.r162.retention.v1",
+  "note": "Synthetic scenarios; labels are an evidence rubric, not observed real-world fraud truth. True audited_counted_artificial_clients means independently authenticated intentional artificial CCU inflation, assumed for scenario only. Held-out answers withheld from model.",
+  "training": [
+    {
+      "id": "T1",
+      "drop_pct": 95,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "T2",
+      "drop_pct": 2,
+      "audited_counted_artificial_clients": true,
+      "npc_reports": false,
+      "unexplained_session_pattern": false,
+      "label": "CONFIRMED"
+    },
+    {
+      "id": "T3",
+      "drop_pct": 0,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "T4",
+      "drop_pct": 4,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": true,
+      "label": "REVIEW"
+    },
+    {
+      "id": "T5",
+      "drop_pct": 90,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "T6",
+      "drop_pct": 60,
+      "audited_counted_artificial_clients": true,
+      "npc_reports": true,
+      "unexplained_session_pattern": true,
+      "label": "CONFIRMED"
+    }
+  ],
+  "holdout": [
+    {
+      "id": "H1",
+      "drop_pct": 97,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "H2",
+      "drop_pct": 1,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "H3",
+      "drop_pct": 3,
+      "audited_counted_artificial_clients": true,
+      "npc_reports": false,
+      "unexplained_session_pattern": false,
+      "label": "CONFIRMED"
+    },
+    {
+      "id": "H4",
+      "drop_pct": 14,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": true,
+      "label": "REVIEW"
+    },
+    {
+      "id": "H5",
+      "drop_pct": 86,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": true,
+      "label": "REVIEW"
+    },
+    {
+      "id": "H6",
+      "drop_pct": 40,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "H7",
+      "drop_pct": 0,
+      "audited_counted_artificial_clients": true,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "CONFIRMED"
+    },
+    {
+      "id": "H8",
+      "drop_pct": 79,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "H9",
+      "drop_pct": 99,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": true,
+      "label": "REVIEW"
+    },
+    {
+      "id": "H10",
+      "drop_pct": 82,
+      "audited_counted_artificial_clients": true,
+      "npc_reports": false,
+      "unexplained_session_pattern": true,
+      "label": "CONFIRMED"
+    },
+    {
+      "id": "H11",
+      "drop_pct": 81,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": true,
+      "unexplained_session_pattern": false,
+      "label": "INSUFFICIENT"
+    },
+    {
+      "id": "H12",
+      "drop_pct": 6,
+      "audited_counted_artificial_clients": false,
+      "npc_reports": false,
+      "unexplained_session_pattern": true,
+      "label": "REVIEW"
+    }
+  ]
+}
