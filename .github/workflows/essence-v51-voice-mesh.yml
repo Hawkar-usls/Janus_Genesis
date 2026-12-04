@@ -133,7 +133,7 @@ jobs:
           import re
           from pathlib import Path
           staged = Path('/tmp/essence-v51-staged.txt').read_text().splitlines()
-          allowed = re.compile(r'^research/essence/voice_v51/(messages|replies|heard|model_speech_reviews)/[a-f0-9]{24}\.json$')
+          allowed = re.compile(r'^research/essence/voice_v51/(messages|replies|heard|model_reviews)/[a-f0-9]{24}\.json$')
           if any(not allowed.fullmatch(name) for name in staged):
               raise SystemExit('VOICE_UNAUTHORIZED_STAGED_FILE')
           PY
