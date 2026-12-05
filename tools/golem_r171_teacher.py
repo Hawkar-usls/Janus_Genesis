@@ -17,7 +17,7 @@ def reserve(stage):
     token=os.environ["GITHUB_TOKEN"]
     d=request(URL+"?ref=probe%2Fgolem-r171-nutrition-ledger",token)
     expected=[] if stage=="father" else ["father"]
-    if stage not in ("father","spirit") or not re.fullmatch(r"[a-f0-9]{40}",d["sha"]) or d["encoding"]!="base64":raise ValueError("ledger")
+    if stage not in ("father","spirit","recovery") or not re.fullmatch(r"[a-f0-9]{40}",d["sha"]) or d["encoding"]!="base64":raise ValueError("ledger")
     s=json.loads(base64.b64decode("".join(d["content"].split()),validate=True),object_pairs_hook=strict)
     if s!={"schema":"golem.r171.v1","limit":2,"reservations":expected}:raise ValueError("spent or malformed ledger")
     s["reservations"].append(stage)
@@ -46,6 +46,10 @@ def call(stage,payload,system):
           "provider":{"max_price":{"prompt":0,"completion":0,"request":0},"enforce_distillable_text":True,"ignore":["Groq"]},
           "messages":[{"role":"system","content":system},{"role":"user","content":compact(payload).decode()}],
           "response_format":{"type":"json_object"}}
+    if stage=="recovery":
+        body["model"]="nvidia/nemotron-3.5-super-vl:free"
+        body["max_tokens"]=4096
+        body["reasoning"]={"effort":"low"}
     if token.encode() in compact(body):raise ValueError("credential gate")
     started=time.monotonic();r=request(API,token,body)
     u=r.get("usage",{});cost=u.get("cost");model=r.get("model");provider=r.get("provider","")
@@ -78,6 +82,15 @@ def main(stage):
         (OUT/"father.json").write_text(json.dumps(packet,ensure_ascii=False))
         print("R171_FATHER",len(good),len(bad),flush=True)
         if len(good)<16:raise ValueError("insufficient verified examples")
+    elif stage=="recovery":
+        payload=[{"id":t["id"],"lang":t["lang"],"a":t["a"],"b":t["b"]} for t in rows]
+        ans,meta=call(stage,payload,"Return only a JSON object mapping every ID to [0 or 1 wording choice, answer]. Alternate wording choices if possible. Answer equality a=b with exactly yes/no for en, да/нет for ru. Do not explain.")
+        verified,bad=validate_father(ans,rows)
+        packet={"schema":"golem.r171.curriculum.v1","rows":verified,"father":meta,"spirit":None,"father_rejected":bad,"critic_rejected":[],"review":"exact deterministic oracle only; no external critic"}
+        packet["sha256"]=digest(packet)
+        (OUT/"curriculum.json").write_text(json.dumps(packet,ensure_ascii=False))
+        print("R171_CURRICULUM "+json.dumps({"rows":len(verified),"sha256":packet["sha256"],"variants":{str(i):sum(r["variant"]==i for r in verified) for i in (0,1)}}),flush=True)
+        if len(verified)<16 or any(sum(r["task"]["lang"]==l and r["answer"]==a for r in verified)<2 for l,a in (("ru","да"),("ru","нет"),("en","yes"),("en","no"))):raise ValueError("insufficient balanced examples")
     elif stage=="spirit":
         f=json.loads((OUT/"father.json").read_text());good=f["verified"]
         ans,meta=call(stage,good,"Review each teacher example. Return a JSON object mapping each task.id to boolean true if its answer is correct for equality and language, otherwise false. No extra text.")
