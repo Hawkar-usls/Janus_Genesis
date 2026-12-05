@@ -41,6 +41,7 @@ def render_truth(lang,mode,r,p):
     return "HOLD"
 def digits(a,b):return [[int(c) for c in f"{n:04d}"] for n in (a,b)]
 def parse(text):
+    if not re.match(r"^X=[0-9]{1,4}; Y=[0-9]{1,4}\. ",text):return None
     matches=re.findall(r'\b([XY])\s*=\s*([0-9]{1,4})(?![0-9])',text)
     # Exactly one X and one Y; refuse duplicate or malformed numeric assignments.
     if len(matches)!=2 or {a for a,b in matches}!={"X","Y"} or len(re.findall(r'\b[XY]\s*=',text))!=2:return None
@@ -129,6 +130,7 @@ def main(root,atlas,prior_dir,audit_dir,out):
             router.eval()
             with torch.no_grad():acc=int(router(dx).argmax(1).eq(dy).sum())
             if best is None or acc>best[0]:best=(acc,step,{k:v.detach().clone() for k,v in router.state_dict().items()})
+    router_dev={"correct":best[0],"n":len(dy),"selected_step":best[1]}
     router.load_state_dict(best[2]);router.eval()
     def save_weights(m,name):
         w=out/(name+".pt");torch.save({"kind":name,"state":m.state_dict(),"base_sha256":PIN},w);return hashlib.sha256(w.read_bytes()).hexdigest()
@@ -239,8 +241,8 @@ def main(root,atlas,prior_dir,audit_dir,out):
         for i in range(0,len(rows),32):
             seq=[T.encode(r["q"],bos=True) for r in rows[i:i+32]];pred=[[] for _ in seq];done=[False]*len(seq)
             for _ in range(24):
-                n=max(map(len,seq));x=torch.tensor([a+[0]*(n-len(a)) for a in seq]);z,_=base(x)
-                ts=z[torch.arange(len(seq)),torch.tensor([len(a)-1 for a in seq])].argmax(-1).tolist()
+                window=[a[-base.config.context_length:] for a in seq];n=max(map(len,window));x=torch.tensor([a+[0]*(n-len(a)) for a in window]);z,_=base(x)
+                ts=z[torch.arange(len(seq)),torch.tensor([len(a)-1 for a in window])].argmax(-1).tolist()
                 for k,t in enumerate(ts):
                     if done[k]:continue
                     if t in (10,257):done[k]=True
@@ -257,7 +259,7 @@ def main(root,atlas,prior_dir,audit_dir,out):
         j.record(child,"exam","SUCCESS" if results[policy]["exam"]["correct"]>baseline["exam"]["correct"] else "FAILURE",{k:compact(v) for k,v in results[policy].items()})
         before=j.memory();j.restore(child,s,"rollback");assert j.memory()==before
     assert hashlib.sha256(p.read_bytes()).hexdigest()==PIN
-    result={"schema":"golem.r193.v1","audit_sha256":digest(audit),"audit_counts":audit["counts"],"historical_controls":audit["controls"],"atlas_methods":method_ids,"prior_receipt":seal,"recovered_relational_weights":[sha for _,sha in recovered],"router_sha256":router_sha,"router_dev_correct":best[0] if False else None,"parity_reports":parity_reports,"renderer_sha256":renderer_sha,"renderer_training_combinations":len(render_rows),"renderer_training_exact":renderer_exact,"adaptive_threshold":selected,"threshold_dev":tuning,"baseline_native":baseline,"deterministic_oracle":{"exam":len(ev),"ood":len(od),"negative":len(negatives)},"results":results,"train_triples":len(train),"exam_rows":len(ev),"ood_rows":len(od),"negative_rows":len(negatives),"new_api_calls":0,"production_changed":False,"independent_exam":False,"memory":j.memory(),"limits":"Typed numeric extraction is deterministic; learned router, two new parity experts, three recovered relation GRUs and bounded learned renderer. Renderer training covers all output combinations; not broad natural speech or original AURA. Majority among correlated same-family relation seeds is not independent truth. Oracle route diagnostic only. Fresh authored template and pair draws, same task families, not independent exam. CPU counts include routing, expert and renderer calls, not all training cost. No deployed Trinity, native Rubicon, TACHYON prediction, EWC or HOME admission. Historical inventory is machine triage, not re-execution."}
-    result.pop("router_dev_correct");result["receipt_sha256"]=digest(result);(out/"result.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+    result={"schema":"golem.r193.v1","audit_sha256":digest(audit),"audit_counts":audit["counts"],"historical_controls":audit["controls"],"atlas_methods":method_ids,"prior_receipt":seal,"recovered_relational_weights":[sha for _,sha in recovered],"router_sha256":router_sha,"router_dev":router_dev,"parity_reports":parity_reports,"renderer_sha256":renderer_sha,"renderer_training_combinations":len(render_rows),"renderer_training_exact":renderer_exact,"adaptive_threshold":selected,"threshold_dev":tuning,"baseline_native":baseline,"deterministic_oracle":{"exam":len(ev),"ood":len(od),"negative":len(negatives)},"results":results,"train_triples":len(train),"exam_rows":len(ev),"ood_rows":len(od),"negative_rows":len(negatives),"new_api_calls":0,"production_changed":False,"independent_exam":False,"memory":j.memory(),"limits":"Typed numeric extraction is deterministic; learned router, two new parity experts, three recovered relation GRUs and bounded learned renderer. Renderer training covers all output combinations; not broad natural speech or original AURA. Majority among correlated same-family relation seeds is not independent truth. Oracle route diagnostic only. Fresh authored template and pair draws, same task families, not independent exam. CPU counts include routing, expert and renderer calls, not all training cost. No deployed Trinity, native Rubicon, TACHYON prediction, EWC or HOME admission. Historical inventory is machine triage, not re-execution."}
+    result["receipt_sha256"]=digest(result);(out/"result.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
     print("R193_NATIVE "+json.dumps({**{k:v for k,v in result.items() if k not in ("memory","results","threshold_dev")},"results":{k:{a:compact(z) for a,z in v.items()} for k,v in results.items()}},sort_keys=True),flush=True)
 if __name__=="__main__":main(*sys.argv[1:])
