@@ -1,0 +1,106 @@
+name: GOLEM R17.1B compact teacher recovery
+on:
+  push:
+    branches: [feature/golem-r171-cognitive-nutrition]
+    paths: ['.github/workflows/golem-r171-recovery.yml']
+permissions:
+  contents: read
+concurrency:
+  group: golem-r171-nutrition
+  cancel-in-progress: false
+jobs:
+  teachers:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Validate deterministic curriculum gate before any API call
+        run: |
+          PYTHONPATH=tools python - <<'PY'
+          from golem_r171_teacher import *
+          rows=cases(); assert len(rows)==24
+          ans={t['id']:[i%2,gold(t)] for i,t in enumerate(rows)}
+          good,bad=validate_father(ans,rows); assert len(good)==24 and not bad
+          ans[rows[0]['id']]=[0,'no']; good,bad=validate_father(ans,rows); assert len(good)==23 and len(bad)==1
+          ans[rows[1]['id']]=[True,gold(rows[1])]; good,bad=validate_father(ans,rows); assert len(good)==22
+          try: strict([('x',1),('x',2)])
+          except ValueError: pass
+          else: raise AssertionError('duplicate accepted')
+          print('R171_PREFLIGHT_PASS')
+          PY
+      - name: Reserve only remaining original slot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/golem_r171_teacher.py reserve-recovery
+      - name: Actual compact teacher API request
+        env:
+          JANUS_GOLEM_OPENROUTER_TOKEN: ${{ secrets.JANUS_GOLEM_OPENROUTER_TOKEN }}
+        run: python tools/golem_r171_teacher.py recovery
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r171-teacher-receipts
+          path: ${{ runner.temp }}/r171-teacher/
+          retention-days: 90
+          if-no-files-found: warn
+  native:
+    needs: teachers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: nimb-reference/tools
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: cbc87263d318dc944b91de91c2473cc4fe81197e
+          path: frozen-native
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            janus_model/__init__.py
+            janus_model/model.py
+            janus_model/checkpoint_admission.py
+            janus_model/checkpoints/promoted.pt
+            janus_model/state/JANUS_MODEL_STATE.json
+            janus_model/eval/JANUS_ANCHOR_EVAL-v1.txt
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          repository: Hawkar-usls/Demi_Head
+          ref: 402f42826e01e7f56347cea2cac1b7afd2d53be5
+          path: nimb-reference
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: tools/nimb_r2.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r171-teacher-receipts
+          path: teacher-receipts
+      - name: Verify immutable sources
+        run: |
+          test "$(git hash-object nimb-reference/tools/nimb_r2.py)" = b82ce52d9f38ec6c94a54f93c7a1d9e833627372
+          echo "06d7e6228ca9aef2dc58eb55fe1c805aa3b66e4f8fb90b0e946ce6af47b1a662  frozen-native/janus_model/checkpoints/promoted.pt" | sha256sum -c -
+      - run: python -m pip install --disable-pip-version-check --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Actual API-conditioned native weight training and counterfactual exam
+        run: python tools/golem_r171_native.py frozen-native teacher-receipts/curriculum.json "$RUNNER_TEMP/r171-native"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: r171-native-weights
+          path: ${{ runner.temp }}/r171-native/
+          retention-days: 90
+          if-no-files-found: warn
