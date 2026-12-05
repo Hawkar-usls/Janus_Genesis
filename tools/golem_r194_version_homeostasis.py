@@ -57,7 +57,7 @@ def synthetic(seed,n,modes):
                 rows.append({"q":q,"lang":lang,"mode":mode,"flags":flags,"answer":WORDS[lang][flags[MODES.index(mode)]]})
     return rows
 class VersionAdapter(nn.Module):
-    """A version-conditioned residual language head. Only active on typed version requests."""
+    """A version-conditioned separate language head. Only active on typed version requests."""
     def __init__(self):
         super().__init__();self.cond=nn.Linear(2+3+3,32);self.emb=nn.Embedding(258,24);self.gru=nn.GRU(24,32,batch_first=True);self.out=nn.Linear(32,258)
     def forward(self,c,x):
@@ -75,9 +75,11 @@ def main(root,atlas,prior,out):
     assert d["prior_router_sha256"]==PARENT and d["new_router_sha256"]==CANDIDATE
     assert hashlib.sha256((prior/"expanded_router.pt").read_bytes()).hexdigest()==CANDIDATE
     old=d["results"]["original_router"];new=d["results"]["expanded_router"]
-    # Prior log lacks item-level retention comparison for every old skill; record
-    # negative-control regression, do not claim a full old-skill test.
-    actual=version_record(PARENT,CANDIDATE,old["exam"]["correct"],new["exam"]["correct"],old["negative"]["n"]-old["negative"]["correct"],new["negative"]["n"]-new["negative"]["correct"],0)
+    # Measure backward transfer on identical archived item-level questions.
+    oldrows=old["exam"]["rows"];newrows=new["exam"]["rows"]
+    assert len(oldrows)==len(newrows)==768 and all(a["q"]==b["q"] and a["gold"]==b["gold"] for a,b in zip(oldrows,newrows))
+    lost=sum(a["output"]==a["gold"] and b["output"]!=b["gold"] for a,b in zip(oldrows,newrows))
+    actual=version_record(PARENT,CANDIDATE,old["exam"]["correct"],new["exam"]["correct"],old["negative"]["n"]-old["negative"]["correct"],new["negative"]["n"]-new["negative"]["correct"],lost)
     assert not actual["admitted"] and actual["active"]==PARENT
     packet=seal_record(actual);(out/"router_version_receipt.json").write_text(json.dumps(packet,indent=2))
     assert check_record(packet,PARENT,CANDIDATE)==actual
@@ -134,7 +136,7 @@ def main(root,atlas,prior,out):
                     else:ss[k].append(t);gg[k].append(t)
                 if all(done):break
             ok.extend(ended and T.decode(g)==r["answer"] for r,g,ended in zip(rr,gg,done))
-        return {"correct":sum(ok),"n":len(ok),"all_changed_pairs":None}
+        return {"correct":sum(ok),"n":len(ok)}
     def cond(rows):
         return torch.tensor([[int(r["lang"]==l) for l in ("en","ru")]+[int(r["mode"]==m) for m in MODES]+list(r["flags"]) for r in rows],dtype=torch.float32)
     def adapter_batch(rows):
@@ -227,7 +229,7 @@ def main(root,atlas,prior,out):
     modular={"exam1":adapter_score(adapters[1],exam1),"exam2":adapter_score(adapters[2],exam2),"anchor_delta":anchor(base)-anchor0,"old_output_exact":sum(a==b for a,b in zip(old_outputs(base),base_old)),"old_output_n":len(base_old),"actual_version_answers":observed,"actual_version_exact":sum(x["answer"]==x["expected"] for x in observed),"modules":mod_reports,"steps":480,"typed_interface_only":True}
     results["version_adapter"]=modular;j.record(mod_child,"final","SUCCESS",modular)
     assert hashlib.sha256(p.read_bytes()).hexdigest()==PIN and all(torch.equal(base.state_dict()[k],v) for k,v in obj["model_state"].items())
-    result={"schema":"golem.r194.v1","prior_receipt":seal,"version_packet":packet,"lineage_tests":test_count,"atlas_methods":ids,"baseline":baseline,"arms":results,"new_api_calls":0,"production_changed":False,"independent_exam":False,"memory":j.memory(),"limits":"Actual R19.3b lineage evaluated from recorded results; retained flag only negative-control regression check, old_lost placeholder zero not full prior skill validation. Active pointer is simulation. Shared EWC and adaptive LR rollback combined, not isolated causal ablation. Empirical Fisher on six replay texts, dev retention proxy, final anchor separate. Modular typed version renderer is separate learned head, not free-form native language or self-awareness; state fields are supplied and all flag combinations covered. Old text behavior preserved by routing to frozen base, not by proving all earlier capabilities. No live AURA, Trinity or HOME promotion."}
+    result={"schema":"golem.r194.v1","prior_receipt":seal,"version_packet":packet,"lineage_tests":test_count,"atlas_methods":ids,"baseline":baseline,"arms":results,"new_api_calls":0,"production_changed":False,"independent_exam":False,"memory":j.memory(),"limits":"Actual R19.3b lineage evaluated from recorded results; retention checked on matching archived items and negative controls, not every earlier skill. Active pointer is simulation. Shared EWC and adaptive LR rollback combined, not isolated causal ablation. Empirical Fisher on six replay texts, dev retention proxy, final anchor separate. Modular typed version renderer is separate learned head, not free-form native language or self-awareness; state fields are supplied and all flag combinations covered. Old text behavior preserved by routing to frozen base, not by proving all earlier capabilities. No live AURA, Trinity or HOME promotion."}
     result["receipt_sha256"]=digest(result);(out/"result.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
     print("R194_NATIVE "+json.dumps({**{k:v for k,v in result.items() if k not in ("memory","arms")},"arms":{k:{a:z for a,z in v.items() if a!="history"} for k,v in results.items()}},sort_keys=True),flush=True)
 if __name__=="__main__":main(*sys.argv[1:])
