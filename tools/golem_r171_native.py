@@ -14,7 +14,8 @@ def main(root,packet,out):
     from nimb_r2 import Journal
     d=json.loads(Path(packet).read_text());seal=d.pop("sha256")
     assert digest(d)==seal and d["schema"]=="golem.r171.curriculum.v1"
-    assert all(m["distillable_route_required"] is True and m["cost_usd"]=="0" for m in (d["father"],d["spirit"]))
+    assert all(m["distillable_route_required"] is True and m["cost_usd"]=="0" for m in (d["father"],d["spirit"]) if m is not None)
+    assert d["spirit"] is not None or (d["father"]["role"]=="recovery" and d.get("review")=="exact deterministic oracle only; no external critic")
     rows=d["rows"];known={t["id"]:t for t in cases()}
     assert len(rows)>=16 and len({r["task"]["id"] for r in rows})==len(rows)
     assert all(r["task"]==known[r["task"]["id"]] and r["answer"]==gold(r["task"]) and type(r["variant"]) is int and r["variant"] in (0,1) for r in rows)
