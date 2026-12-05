@@ -12,7 +12,7 @@ FOCUS={
 "data/RENAISSANCE_R6_FUNCTIONAL_ADMISSION_005.json":"aa173020983aa5a9b4104543a1cd4f4feafa977c"}
 RPATH="data/JANUS-COGNITIVE-SYMBIOSIS-R1.json"
 RBLOB="bcbef7d3f36ad71903743088574ff65da1fedecf"
-PAT=re.compile(rb'exam|benchmark|evaluation|holdout|counterfactual|snap!|экзамен',re.I)
+PAT=re.compile('exam|benchmark|evaluation|holdout|counterfactual|snap!|экзамен'.encode('utf-8'),re.I)
 RUN=re.compile(rb'"(?:run|run_id|job|job_id|workflow_run_id)"\s*:\s*"?[0-9]{7,}')
 MEAS=re.compile(rb'"(?:correct|passed|accuracy|score|metrics|actual_report|actual_custody|actual_result|results|receipt_sha256)"\s*:')
 NEG=re.compile(rb'\b(?:HOLD|REJECTED|FAILURE|FAILED|NEGATIVE)\b',re.I)
