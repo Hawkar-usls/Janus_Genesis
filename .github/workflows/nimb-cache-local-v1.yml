@@ -1,0 +1,14 @@
+name: NIMB repository-local cache buffer v1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-cache-local-v1.yml']
+  schedule:
+    - cron: '14 3 */3 * *'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  buffer:
+    uses: Hawkar-usls/Demi_Head/.github/workflows/nimb-cache-buffer-v1.yml@56591b484a1f2a945cb1f180879a386f890f7891
