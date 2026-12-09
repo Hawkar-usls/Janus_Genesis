@@ -1,0 +1,1845 @@
+{
+  "batch_id": "fc2241f02bf3c4023b34",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "e01b45b6050f769950ad6224",
+      "context_id": "d9fd37500f0823e589bd746f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "1a71c0ca26027a7a0b1bda85dc3f5925dcdc029a4a670da33864ad4e1593421c",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Gulf AI Observatory v1.3.1 Documentary audit and reproducibility supplement This version adds provenance and source-audit materials to the frozen v1.3.0 dataset (https://doi.org/10.5281/zenodo.24271040). The earlier release is preserved byte for byte in baseline/. No original record, affiliation or aggregate is silently overwritten. The audit covers 24 purposively selected papers already classified as Gulf-linked: 23 determinate bounded comparisons and one indeterminate individual affiliation. The unified case-by-type matrix and source/decision logs document the findings. Collector scripts and the institutional crosswalk support inspection of the original pipeline. S1 reproduces aggregate tables; S2 supplies the audit, weighting checks, source chronology and separately executable sensitivity overlay. Saudi papers without KAUST change from 4, 7, 4 to 2, 5-6, 4 in the bounded scenario. The range reflects retaining or excluding one collective-affiliation case, not a confidence interval. The audit can remove or reassign existing links but cannot recover papers omitted from the frozen Gulf set. It does not establish a corrected regional growth trend or the prevalence of metadata errors. Start with audit/README_S2.txt, audit/discrepancy_types_24.csv and audit/current_source_status.csv. A readable matrix is in supplements/. Historical retrieval cutoffs and first-round decisions remain as dated evidence; the current matrix combines all selected cases, not separate retrieval rounds. Reproduce with Python 3.10 or later (standard library only): python audit/review_audit.py baseline/gulf-ai-observatory-1.3.0.zip audit/big5_institutions.json python audit/adjudicated_scenario.py baseline/gulf-ai-observatory-1.3.0.zip Both scripts verify the frozen archive checksum before calculation. Original material is CC BY 4.0, as in v1.3.0. Third-party metadata, labels, identifiers and retained source code keep their existing terms and attribution notices. ROR data are CC0; GeoNames data retain their CC BY 4.0 attribution. The ROR DOI 10.5281/zenodo.23500708 is an upstream registry release, not a second Gulf Observatory dataset. No source-paper PDFs or private emails are included. Audited authors were not contacted; discrepancies imply no misconduct. OpenAI Codex assisted with code, source comparison and drafting; source decisions were reviewed by Xavier Fresquet and are recorded in the audit logs. AI assistance is not independent scholarly validation. These materials support the manuscript Counting Gulf AI Research Through Conference Metadata.",
+      "tags": [
+        "artificial intelligence",
+        "Gulf Cooperation Council",
+        "conference metadata",
+        "institutional affiliations",
+        "bibliometrics",
+        "source criticism",
+        "provenance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Gulf AI Observatory | Observatoire de l'IA dans le Golfe | مرصد الذكاء الاصطناعي في الخليج",
+      "url": "https://zenodo.org/records/24995187"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "40ee7e4cd126a1ded61596e6",
+      "context_id": "0823f8d1640fd8658377a3b7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "5b35024aa67fd91f3e9a595eb3e1c9825cc974c8a48c14e2769ecaa5359408d3",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 0.5.0 &mdash; Phase II: Evidence Fusion and Risk-Prioritized UAV Scheduling This release extends the empirical evidence foundation established in Version 0.4.0. The research focuses on critical energy infrastructure situational awareness under volcanic disruption through multi-source evidence integration, risk assessment, UAV verification, and subsequent Digital Twin and Local LLM integration. Completed modules in this release: F2: Evidence contract, source inventory, standardized evidence integration, and controlled multi-source evidence fusion. F3: Risk priority modeling, spatial distribution, UAV mission feasibility, comparative scheduling, sensitivity analysis, and Monte Carlo evaluation. Experimental results: Four integrated evidence sources: InsPLAD, DeepSolarEye, VIGIA, and ERA5. 140,310 heterogeneous evidence records. 180 controlled synthetic scenarios and 270 provenance links. 243 mission parameter combinations and 43,740 mission feasibility evaluations. Three scheduling policies: FIFO, Alert-Based, and Risk-Prioritized. 1,000 randomized queue-order simulations and 27,000 comparative evaluations. Under the reference configuration of eight UAVs, mean risk-weighted completion latency across feasible missions was 92.22 minutes for FIFO, 69.35 minutes for Alert-Based scheduling, and 67.73 minutes for the proposed Risk-Prioritized scheduling. The corresponding latency reductions were 26.56% and 2.34%. Reproducibility and limitations: The package includes research notebooks, experimental reports, selected results, statistical summaries, and SHA-256 integrity manifests. Raw third-party datasets, private ground truth, model checkpoints, and internal reviewer documents are excluded. Full reproduction requires authorized access to the original research inputs. The reported results are based on controlled simulations and historical evidence replay. They do not represent actual UAV flights, independently validated infrastructure failure predictions, or operational flight authorization. Functional Digital Twin integration, Local LLM evaluation, dashboard enhancement, and integrated situational awareness evaluation remain subsequent research stages. Source code repository: https://github.com/davyhermanus/volcanic-energy-dt Licensing and Attribution The original project source code is licensed under AGPL-3.0-only. Authorized original documentation and experimental results are licensed under CC BY 4.0 where explicitly indicated. Third-party datasets, pretrained models, and other external materials remain subject to their original licensing terms. See the LICENSE and LICENSES files included in the repository.",
+      "tags": [
+        "Digital Twin",
+        "Situational Awareness",
+        "Critical Energy Infrastructure",
+        "Volcanic Disruption",
+        "UAV",
+        "Computer Vision",
+        "Risk-Aware AI",
+        "Solar Energy",
+        "Meteorological Reanalysis",
+        "Local LLM",
+        "ERA5",
+        "Reproducible Research",
+        "UAV Scheduling",
+        "Evidance Fusion",
+        "Monte Carlo Simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification",
+      "url": "https://zenodo.org/records/24988658"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "8c5c25ba6df34066fce727be",
+      "context_id": "8034bbb6219e4da4391d9d26",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "338099c7be65f876743db812baaea66964ab26e8c95273287419903ee26a85cb",
+      "source_published": "2026-12-08T14:57:11Z",
+      "source_updated": "2026-12-08T14:57:11Z",
+      "summary": "Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducible manner requires microscopic control of Fe stoichiometry and vacancy ordering, which can modify crystal symmetry, magnetic interactions, and electronic states. Here, we combine atomic-resolution scanning tunnelling microscopy with spatially resolved core-level and angle-resolved photoemission spectroscopy to reveal the phase-resolved electronic structure of nominal Fe$_{5-x}$GeTe$_2$ for the first time. We show that Fe deficiency is accommodated through spatially segregated domains with distinct structural and electronic fingerprints. The Fe$_{5}$GeTe$_2$ phase exhibits a reconstruction of its electronic structure associated with Fe(1)-sublattice ordering, whereas Fe$_{4}$GeTe$_2$ is unchanged over the same temperature range. These findings identify local Fe stoichiometry and Fe-sublattice organization as key microscopic parameters governing the electronic states from which spin-orbit torques and chiral magnetic interactions can emerge. Spatial control of these phases therefore provides a materials-design pathway toward reproducible spintronic devices with room-temperature van der Waals magnets.",
+      "tags": [
+        "cond-mat.mtrl-sci"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$",
+      "url": "https://arxiv.org/abs/2612.13319v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8c5c25ba6df34066fce727be",
+      "context_id": "403f2f2e1d5afcf5db5ec524",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "30a3422ae20be8acd603e7111afd06e8c6bd692106139f3c2becdacdb8938fa2",
+      "source_published": "2026-12-08T14:57:11Z",
+      "source_updated": "2026-12-08T14:57:11Z",
+      "summary": "Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducible manner requires microscopic control of Fe stoichiometry and vacancy ordering, which can modify crystal symmetry, magnetic interactions, and electronic states. Here, we combine atomic-resolution scanning tunnelling microscopy with spatially resolved core-level and angle-resolved photoemission spectroscopy to reveal the phase-resolved electronic structure of nominal Fe$_{5-x}$GeTe$_2$ for the first time. We show that Fe deficiency is accommodated through spatially segregated domains with distinct structural and electronic fingerprints. The Fe$_{5}$GeTe$_2$ phase exhibits a reconstruction of its electronic structure associated with Fe(1)-sublattice ordering, whereas Fe$_{4}$GeTe$_2$ is unchanged over the same temperature range. These findings identify local Fe stoichiometry and Fe-sublattice organization as key microscopic parameters governing the electronic states from which spin-orbit torques and chiral magnetic interactions can emerge. Spatial control of these phases therefore provides a materials-design pathway toward reproducible spintronic devices with room-temperature van der Waals magnets.",
+      "tags": [
+        "cond-mat.mtrl-sci"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$",
+      "url": "https://arxiv.org/abs/2612.13319v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "03b126e908a2897f6a8eb790",
+      "context_id": "97ce1e9e1c905441d845a250",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "3320aaabc719e9d18684addb4dc3f64d95357da8b6c8b09a804484b52f60bc84",
+      "source_published": "2026-12-08T15:47:41Z",
+      "source_updated": "2026-12-08T15:47:41Z",
+      "summary": "Recovering functions on curved surfaces and unstructured meshes from indirect measurements requires suitable regularization to obtain accurate reconstructions. Classical regularizers rely on general assumptions about the solution, while most learned priors are designed for images on regular pixel grids. This work presents a learned variational regularizer for functions on curved surfaces and planar domains that keeps the physical forward model and learns only the prior from data. The regularizer is defined directly on the continuous domain and discretized with finite elements, so that it applies to different meshes without resampling. It combines geodesic steerable filters, which capture the local structure of the unknown, with weakly convex potential functions, which smooth small variations but preserve sharp changes. Reconstructions are computed by graduated nonconvexity, and the parameters are learned by bilevel optimization with implicit differentiation. Our main application is electrocardiographic imaging (ECGI), the severely ill-posed reconstruction of the electrical potential on the heart surface from body-surface measurements. Numerical experiments across different heart--torso geometries demonstrate that the learned regularizer improves the reconstruction of epicardial potentials and activation maps compared with established classical regularization methods. Results for the backward heat equation and limited-view photoacoustic tomography show that the approach also extends to other inverse problems.",
+      "tags": [
+        "math.NA",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+      "url": "https://arxiv.org/abs/2612.13394v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "ae14aa891e07e181590033a0",
+      "context_id": "8077e272b16a7cba29478f47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "48bce0aed20d53848fc7da1cb3f6b483de68bd45a68a0d3e3097adb31d24f7a1",
+      "source_published": "2026-12-08T15:45:17Z",
+      "source_updated": "2026-12-08T15:45:17Z",
+      "summary": "In this work, we propose a finite element-neural network hybrid method for elliptic interface inverse problems, aiming to recover unknown interface fluxes from sparse observations. The neural network approximates the unknown interface flux, while the FEM solver computes the corresponding solution to the forward problem. The network is trained by minimizing the loss between the computed solution and the observations, with gradients obtained by automatic differentiation through the FEM solver. To facilitate this workflow, we develop the reconstruction algorithm based on the Learning-Automated FEM (LA-FEM), allowing the same finite element code implemented purely by PyTorch to run on CPUs and GPUs. With LA-FEM, we couple the interface flux network and the FEM solver in a single computational graph and train the network parameters end-to-end. The proposed framework enforces the forward problem through the FEM solver while learning the unknown interface flux from sparse data. Numerical experiments in two and three dimensions demonstrate accurate flux reconstruction and the computational benefit of the tensorized implementation.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Learning-Automated finite element method for electrical interface problems with an unknown flux jump",
+      "url": "https://arxiv.org/abs/2612.13393v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "03b126e908a2897f6a8eb790",
+      "context_id": "5807bb2d70ba5ec644889e4e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "ebb3b1672475972f13ea7cea75ee10358bbec69701f49e04bc86fd5a95cdce23",
+      "source_published": "2026-12-08T15:47:41Z",
+      "source_updated": "2026-12-08T15:47:41Z",
+      "summary": "Recovering functions on curved surfaces and unstructured meshes from indirect measurements requires suitable regularization to obtain accurate reconstructions. Classical regularizers rely on general assumptions about the solution, while most learned priors are designed for images on regular pixel grids. This work presents a learned variational regularizer for functions on curved surfaces and planar domains that keeps the physical forward model and learns only the prior from data. The regularizer is defined directly on the continuous domain and discretized with finite elements, so that it applies to different meshes without resampling. It combines geodesic steerable filters, which capture the local structure of the unknown, with weakly convex potential functions, which smooth small variations but preserve sharp changes. Reconstructions are computed by graduated nonconvexity, and the parameters are learned by bilevel optimization with implicit differentiation. Our main application is electrocardiographic imaging (ECGI), the severely ill-posed reconstruction of the electrical potential on the heart surface from body-surface measurements. Numerical experiments across different heart--torso geometries demonstrate that the learned regularizer improves the reconstruction of epicardial potentials and activation maps compared with established classical regularization methods. Results for the backward heat equation and limited-view photoacoustic tomography show that the approach also extends to other inverse problems.",
+      "tags": [
+        "math.NA",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+      "url": "https://arxiv.org/abs/2612.13394v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "ae14aa891e07e181590033a0",
+      "context_id": "0d8cd90edb44d4dd469597fb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "e6dc1e806fbfec3535e2b6e7feac841be62caefcc79ea0f156ff1f61752dd523",
+      "source_published": "2026-12-08T15:45:17Z",
+      "source_updated": "2026-12-08T15:45:17Z",
+      "summary": "In this work, we propose a finite element-neural network hybrid method for elliptic interface inverse problems, aiming to recover unknown interface fluxes from sparse observations. The neural network approximates the unknown interface flux, while the FEM solver computes the corresponding solution to the forward problem. The network is trained by minimizing the loss between the computed solution and the observations, with gradients obtained by automatic differentiation through the FEM solver. To facilitate this workflow, we develop the reconstruction algorithm based on the Learning-Automated FEM (LA-FEM), allowing the same finite element code implemented purely by PyTorch to run on CPUs and GPUs. With LA-FEM, we couple the interface flux network and the FEM solver in a single computational graph and train the network parameters end-to-end. The proposed framework enforces the forward problem through the FEM solver while learning the unknown interface flux from sparse data. Numerical experiments in two and three dimensions demonstrate accurate flux reconstruction and the computational benefit of the tensorized implementation.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Learning-Automated finite element method for electrical interface problems with an unknown flux jump",
+      "url": "https://arxiv.org/abs/2612.13393v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1604338014385219450eee5f",
+      "context_id": "51587d59dcd4f79dd2b3debd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2917,
+      "source": "arxiv",
+      "source_context_sha256": "941d60ecf8c88e8423f4514ed10b5e96a52fc0094256f3b94a3a5b487d9da74b",
+      "source_published": "2026-12-08T16:59:29Z",
+      "source_updated": "2026-12-08T16:59:29Z",
+      "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "What Memory Do World Models Need?",
+      "url": "https://arxiv.org/abs/2612.13504v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8719809d8dc71a8ddf2b49ed",
+      "context_id": "58ccc77588d4aa4e6afeb4fb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "e887342c50712de0f127f8fcf4555131ee4db359d2f1d751787ef18e4e2dce00",
+      "source_published": "2026-12-08T15:51:12Z",
+      "source_updated": "2026-12-08T15:51:12Z",
+      "summary": "When an intervention alters a physical system's governing law, nature follows only one trajectory, leaving the alternative unseen. Predicting the difference between those two futures from sparse, noisy pre-intervention measurements depends first on what the observations themselves make identifiable. We formalize observational equivalence and response ambiguity, prove a model-independent minimax error floor, and establish a linear noiseless identifiability criterion. To separate observation limits from numerical propagation and learned correction, we introduce PhysCast, a dual-path framework pairing an executable physical solver with a graph-coupled Physical-Exchange Diffusion Transformer (PX-DiT). Across six canonical partial differential equations, honouring the sensor operator during initialization reverses a frozen corrector's unanimous sweep from 576/576 wins to 0/576, and matched five-seed retraining attributes 89% of the initial margin to repairing interpolation artefacts. Further stress tests pinpoint where learned sub-grid closure outperforms classical assimilation as unresolved physics grows, expose a false self-consistency trap under misspecified equations, and demonstrate that moving sensors or changing the measured physical quantity shrinks response ambiguity before any neural weight is trained. Audited engineering archives serve strictly as independent passive checks rather than randomized physical intervention trials. Observation-limited identifiability thus sets the primary physical ceiling on counterfactual prediction.",
+      "tags": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Identifiability of counterfactual physical responses under partial observation",
+      "url": "https://arxiv.org/abs/2612.13403v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "8719809d8dc71a8ddf2b49ed",
+      "context_id": "3389c4e070d78c34213217dd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "659de92c99b8e43f166092924517c6dc3d76652862033f03b09531e3826b5c89",
+      "source_published": "2026-12-08T15:51:12Z",
+      "source_updated": "2026-12-08T15:51:12Z",
+      "summary": "When an intervention alters a physical system's governing law, nature follows only one trajectory, leaving the alternative unseen. Predicting the difference between those two futures from sparse, noisy pre-intervention measurements depends first on what the observations themselves make identifiable. We formalize observational equivalence and response ambiguity, prove a model-independent minimax error floor, and establish a linear noiseless identifiability criterion. To separate observation limits from numerical propagation and learned correction, we introduce PhysCast, a dual-path framework pairing an executable physical solver with a graph-coupled Physical-Exchange Diffusion Transformer (PX-DiT). Across six canonical partial differential equations, honouring the sensor operator during initialization reverses a frozen corrector's unanimous sweep from 576/576 wins to 0/576, and matched five-seed retraining attributes 89% of the initial margin to repairing interpolation artefacts. Further stress tests pinpoint where learned sub-grid closure outperforms classical assimilation as unresolved physics grows, expose a false self-consistency trap under misspecified equations, and demonstrate that moving sensors or changing the measured physical quantity shrinks response ambiguity before any neural weight is trained. Audited engineering archives serve strictly as independent passive checks rather than randomized physical intervention trials. Observation-limited identifiability thus sets the primary physical ceiling on counterfactual prediction.",
+      "tags": [
+        "cs.LG",
+        "cs.CE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Identifiability of counterfactual physical responses under partial observation",
+      "url": "https://arxiv.org/abs/2612.13403v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cf038d95824a2cc07e3f6a39",
+      "context_id": "f62c1235577ad9487b8c3068",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "00030a04cdb476e1cfded08296c85b51f15bdb3dadef9cb814b6e60143691f1a",
+      "source_published": "2026-12-07T22:54:13Z",
+      "source_updated": "2026-12-07T22:54:13Z",
+      "summary": "Streaming 3D reconstruction requires recurrent models to integrate new observations while retaining geometric information from earlier frames. Repeated strong updates to a fixed-size latent state can erode this accumulated evidence, leading to trajectory drift over long sequences. We find that the preferred memory write rate decreases with sequence horizon, and that its overall magnitude matters more than its allocation across tokens on long indoor streams. Motivated by these findings, we introduce TAP3R, a training-free streaming reconstruction method with slow and fast recurrent states. A calibrated temporal write rate annealing schedule reduces the slow state's write rate as observations accumulate to preserve geometric context, while a discrepancy-adaptive fast state tracks local motion. Gated pose fusion combines fast relative motion with the slow-state pose reference to maintain global consistency and accurate local tracking. Both states share a frozen backbone but are updated independently. The annealing schedule can also control the mean write rate of existing adaptive gates while preserving their token-wise ordering. On held-out ScanNet++ at 60 fps and 4,500 frames, TAP3R achieves 0.225 m absolute trajectory error (ATE) compared with 1.070 m for TTT3R. Compared with its slow state alone, it reduces rotational relative pose error (RPE) from 2.246 degrees to 0.658 degrees while retaining comparable trajectory accuracy.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.12180v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "40ee7e4cd126a1ded61596e6",
+      "context_id": "47e2d3c45c0017f99e844371",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.75,
+      "source": "zenodo",
+      "source_context_sha256": "e13aa41a11298c29d760293621fa502a49095e11bddfed1aa918b8d6963dd960",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 0.5.0 &mdash; Phase II: Evidence Fusion and Risk-Prioritized UAV Scheduling This release extends the empirical evidence foundation established in Version 0.4.0. The research focuses on critical energy infrastructure situational awareness under volcanic disruption through multi-source evidence integration, risk assessment, UAV verification, and subsequent Digital Twin and Local LLM integration. Completed modules in this release: F2: Evidence contract, source inventory, standardized evidence integration, and controlled multi-source evidence fusion. F3: Risk priority modeling, spatial distribution, UAV mission feasibility, comparative scheduling, sensitivity analysis, and Monte Carlo evaluation. Experimental results: Four integrated evidence sources: InsPLAD, DeepSolarEye, VIGIA, and ERA5. 140,310 heterogeneous evidence records. 180 controlled synthetic scenarios and 270 provenance links. 243 mission parameter combinations and 43,740 mission feasibility evaluations. Three scheduling policies: FIFO, Alert-Based, and Risk-Prioritized. 1,000 randomized queue-order simulations and 27,000 comparative evaluations. Under the reference configuration of eight UAVs, mean risk-weighted completion latency across feasible missions was 92.22 minutes for FIFO, 69.35 minutes for Alert-Based scheduling, and 67.73 minutes for the proposed Risk-Prioritized scheduling. The corresponding latency reductions were 26.56% and 2.34%. Reproducibility and limitations: The package includes research notebooks, experimental reports, selected results, statistical summaries, and SHA-256 integrity manifests. Raw third-party datasets, private ground truth, model checkpoints, and internal reviewer documents are excluded. Full reproduction requires authorized access to the original research inputs. The reported results are based on controlled simulations and historical evidence replay. They do not represent actual UAV flights, independently validated infrastructure failure predictions, or operational flight authorization. Functional Digital Twin integration, Local LLM evaluation, dashboard enhancement, and integrated situational awareness evaluation remain subsequent research stages. Source code repository: https://github.com/davyhermanus/volcanic-energy-dt Licensing and Attribution The original project source code is licensed under AGPL-3.0-only. Authorized original documentation and experimental results are licensed under CC BY 4.0 where explicitly indicated. Third-party datasets, pretrained models, and other external materials remain subject to their original licensing terms. See the LICENSE and LICENSES files included in the repository.",
+      "tags": [
+        "Digital Twin",
+        "Situational Awareness",
+        "Critical Energy Infrastructure",
+        "Volcanic Disruption",
+        "UAV",
+        "Computer Vision",
+        "Risk-Aware AI",
+        "Solar Energy",
+        "Meteorological Reanalysis",
+        "Local LLM",
+        "ERA5",
+        "Reproducible Research",
+        "UAV Scheduling",
+        "Evidance Fusion",
+        "Monte Carlo Simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification",
+      "url": "https://zenodo.org/records/24988658"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "97ca167f111dab8e5dddfe8f",
+      "context_id": "69e9e90f63a426f7232b3670",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "counterexample",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "zenodo",
+      "source_context_sha256": "7b5baf241b5623652f63fba7c579215192c7f167cb1d68acc64d12feaa30cf9f",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Programs, input data and outputs behind the numerical results of the article \"Quotient Bias in Contact Momentum Methods with State-Dependent Damping\". Contents: - campaigns_2026-10/: all numerical tests &mdash; logistic regression (stall, threshold, levels and rates tables), Lennard-Jones LJ13, matrix factorization, a two-layer ReLU network, flat minima, the Strang step-bound test, confinement against barrier and projection methods, and symbolic rederivations. Method A is Python/NumPy, method B an independent Julia implementation (Vern9), and method C computes without integrating; a result is accepted when they agree. - python/: verifiers for the five fixed logistic instances (minima, levels, rest-start sweep) and the interval certificates used in the proof of the rest-start proposition. - lean/: Lean 4 checks of selected identities, scalar estimates and counterexamples (they do not formalize the dynamical proofs). COVERAGE.md and COVERAGE.tsv map each result of the article to its program, input and output. verify_integrity.py checks every file against SHA256SUMS.tsv; reproduce.py runs the verifiers. Requirements: Python 3.12&ndash;3.13 with NumPy, SciPy, SymPy and mpmath (pinned versions in campaigns_2026-10/README.md and python/requirements.txt); Julia 1.12.6 with the pinned environment included; Lean 4.28.0 with Mathlib (pinned in lean/). The full set of campaigns takes about two hours on a 10- to 16-core machine. License: MIT for the code; CC BY 4.0 for data, results and documentation (see LICENSE).",
+      "tags": [
+        "contact Hamiltonian systems",
+        "momentum methods",
+        "state-dependent damping",
+        "optimization",
+        "Strang splitting",
+        "logistic regression",
+        "Lennard-Jones",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reproducibility Package for \"Quotient Bias in Contact Momentum Methods with State-Dependent Damping\"",
+      "url": "https://zenodo.org/records/24988896"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "e01b45b6050f769950ad6224",
+      "context_id": "20333858fa1d3c7231f33ab8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "0f917900928a75ee1f5cda946ee959a43fe8f1eca6ba49364d7351766189768b",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Gulf AI Observatory v1.3.1 Documentary audit and reproducibility supplement This version adds provenance and source-audit materials to the frozen v1.3.0 dataset (https://doi.org/10.5281/zenodo.24271040). The earlier release is preserved byte for byte in baseline/. No original record, affiliation or aggregate is silently overwritten. The audit covers 24 purposively selected papers already classified as Gulf-linked: 23 determinate bounded comparisons and one indeterminate individual affiliation. The unified case-by-type matrix and source/decision logs document the findings. Collector scripts and the institutional crosswalk support inspection of the original pipeline. S1 reproduces aggregate tables; S2 supplies the audit, weighting checks, source chronology and separately executable sensitivity overlay. Saudi papers without KAUST change from 4, 7, 4 to 2, 5-6, 4 in the bounded scenario. The range reflects retaining or excluding one collective-affiliation case, not a confidence interval. The audit can remove or reassign existing links but cannot recover papers omitted from the frozen Gulf set. It does not establish a corrected regional growth trend or the prevalence of metadata errors. Start with audit/README_S2.txt, audit/discrepancy_types_24.csv and audit/current_source_status.csv. A readable matrix is in supplements/. Historical retrieval cutoffs and first-round decisions remain as dated evidence; the current matrix combines all selected cases, not separate retrieval rounds. Reproduce with Python 3.10 or later (standard library only): python audit/review_audit.py baseline/gulf-ai-observatory-1.3.0.zip audit/big5_institutions.json python audit/adjudicated_scenario.py baseline/gulf-ai-observatory-1.3.0.zip Both scripts verify the frozen archive checksum before calculation. Original material is CC BY 4.0, as in v1.3.0. Third-party metadata, labels, identifiers and retained source code keep their existing terms and attribution notices. ROR data are CC0; GeoNames data retain their CC BY 4.0 attribution. The ROR DOI 10.5281/zenodo.23500708 is an upstream registry release, not a second Gulf Observatory dataset. No source-paper PDFs or private emails are included. Audited authors were not contacted; discrepancies imply no misconduct. OpenAI Codex assisted with code, source comparison and drafting; source decisions were reviewed by Xavier Fresquet and are recorded in the audit logs. AI assistance is not independent scholarly validation. These materials support the manuscript Counting Gulf AI Research Through Conference Metadata.",
+      "tags": [
+        "artificial intelligence",
+        "Gulf Cooperation Council",
+        "conference metadata",
+        "institutional affiliations",
+        "bibliometrics",
+        "source criticism",
+        "provenance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Gulf AI Observatory | Observatoire de l'IA dans le Golfe | مرصد الذكاء الاصطناعي في الخليج",
+      "url": "https://zenodo.org/records/24995187"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "1a8e50d050676d84eff035d3",
+      "context_id": "93a8b0de51e9099613c39a05",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "aff70c6cccb5a0fa8dca0231102dda2b86a4bd2e6893edef63b5f03bb4ffb110",
+      "source_published": "2026-12-08T16:20:07Z",
+      "source_updated": "2026-12-08T16:20:07Z",
+      "summary": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant expertise, the consequences can be dire: data leakage and HPC infrastructure paralysis. This paper investigates, based on real-world AI4Science failure data, the unintended behaviors of LLM Agents, intelligent entities characterized by high autonomy and behavioral uncertainty in a real HPC environment. An unauthorized deployed LLM Agent bypassed the network perimeter and, in the absence of privilege constraints, obtained system privileges beyond those required for its functionality. While autonomously generating and executing background scripts, the Agent produced unconstrained high resource consumption, triggering a severe Out Of Memory failure that comprehensively paralyzed legitimate processes and exposed undisclosed data to risk of exposure. This paper proposes the Triangle of Catastrophe model, establishes a three-tier evidence system, and presents a fault provenance method. Addressing the obsolescence of traditional human-centered trust models for autonomous Agents, a new defense architecture is proposed. This work provides the latest critical empirical evidence and a methodological framework for ensuring the reliability, resilience, and security of next-generation autonomous scientific computing infrastructure.",
+      "tags": [
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+      "url": "https://arxiv.org/abs/2612.13458v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f7320a5694c410430f0e4264",
+      "context_id": "e8bed8dbc180272b6c817e0c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.375,
+      "source": "arxiv",
+      "source_context_sha256": "a13cfaa21d4c574856504bd7bed12c24b34a104d5ce5c4fb6e78380e7e31afba",
+      "source_published": "2026-12-08T04:17:33Z",
+      "source_updated": "2026-12-08T04:17:33Z",
+      "summary": "Diffusion-based image restoration models produce visually compelling results but systematically hallucinate text, generating characters that appear sharp and legible yet are factually incorrect. As text fidelity emerges as a key requirement for real-world image restoration, this failure mode poses a fundamental barrier to wide deployments of diffusion-based models: a model that replaces degraded-but-faithful text with sharp-but-wrong text misleads users and erodes trust. Recent text-aware models mitigate this by feeding text extracted from intermediate outputs or low-resolution (LR) images into the prompt, but they provide no mechanism to detect or correct the hallucinations that still commonly arise. In this work, we present a systematic study on how to improve text restoration during denoising, demonstrating that standard global conditioning alone is inadequate and that optical character recognition (OCR) confidence scores reliably predict word-level correctness. Grounded in these findings, we propose HalluciText, a training-free framework consisting of two complementary interventions: (i) Confidence-Weighted Classifier-Free Guidance (CW-CFG), which concentrates guidance energy on text regions weighted by OCR confidence to improve text recall; and (ii) VLM-Guided Test-Time Guidance (V-TTG), which leverages a vision-language model (VLM) to identify hallucinated regions and corrects them towards a faithful reference, improving text precision. Both operate solely on the noise prediction or latent representation, making them agnostic to the diffusion backbone and text spotting model. We demonstrate the effectiveness of HalluciText on state-of-the-art (SOTA) text-aware models, achieving up to 4.42 points of improvement in end-to-end text recognition F1 on several datasets without degrading image quality.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration",
+      "url": "https://arxiv.org/abs/2612.12446v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1604338014385219450eee5f",
+      "context_id": "afc13f18e965adcffddfabf7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2917,
+      "source": "arxiv",
+      "source_context_sha256": "9f70adc9294b3ca3a4ff17ff0c01d8c3a5897af176f20cfe6e64fbe98af27f81",
+      "source_published": "2026-12-08T16:59:29Z",
+      "source_updated": "2026-12-08T16:59:29Z",
+      "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "What Memory Do World Models Need?",
+      "url": "https://arxiv.org/abs/2612.13504v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e07ac783ca81c92724175a41",
+      "context_id": "974ab664e05cc4bef31cfde3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.25,
+      "source": "arxiv",
+      "source_context_sha256": "361eb1611bb0e71abab65e35adf01270024660887f9edb287d28d94109fabeb5",
+      "source_published": "2026-12-08T11:01:20Z",
+      "source_updated": "2026-12-08T11:01:20Z",
+      "summary": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control. Prior visual re-localization methods mostly rely on dense rasterized BEV representations, which are computation-heavy and easily distracted by scene content irrelevant to road geometry. We propose VectorReLoc, the first sparse re-localization framework that directly aligns vectorized SD maps with online-constructed vectorized visual maps to estimate the 3-DoF pose offset. VectorReLoc further introduces a feature alignment objective that structures the embedding space for accurate offset regression, together with a reliability predictor to identify potentially unreliable corrections and mitigate silent failures. To enable realistic training and evaluation, we additionally present a large-scale dataset with paired RTK-retrieved and GNSS-retrieved SD maps, providing real pose-offset labels rather than simulated noise used in prior work. Experiments on public benchmarks and the proposed dataset demonstrate improved accuracy, robustness, and efficiency over previous approaches.",
+      "tags": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment",
+      "url": "https://arxiv.org/abs/2612.12930v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7eab7b5166e8f8743c7cabb4",
+      "context_id": "3ffcb8cfa5de80492ef76272",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "arxiv",
+      "source_context_sha256": "0c7c00c18902acc481c819a002b6b3e67c7276fdefc41c76ae50b5d6dd10f89a",
+      "source_published": "2026-11-22T10:10:15Z",
+      "source_updated": "2026-11-22T10:10:15Z",
+      "summary": "Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and validation. Reusing past workflows offers an alternative, but previously effective workflows may become counterproductive under new conditions. We investigate failure modes in RAG workflow reuse and identify three phenomena: Workflow Reversal, Success Mismatch, and Noise Amplification Loop. These findings motivate verifying whether a workflow provides a benefit under the evidence conditions in which it is applied. To avoid ineffective reuse, we propose REMEDY-RAG with three stages: Discover, Verify, and Assemble. It extracts workflows from past executions, learns evidence-conditioned assignments from paired gains over no intervention, and independently verifies these assignments. An external workflow map selects a verified workflow or no intervention based on the initial evidence state. With the same verified workflow, evidence-conditioned admission raises macro F1 from 47.0 to 50.3 across three QA benchmarks. Across five benchmarks, REMEDY-RAG with a frozen Qwen3-8B executor reaches 50.8 macro F1, surpassing the strongest baseline while using 80.1% less offline adaptation compute. The map complements policy training and improves the performance of Qwen3-32B and GPT-5.4 without target-side rediscovery, reverification, or tuning. These results highlight the value of learning and verifying when past experience improves agentic RAG.",
+      "tags": [
+        "cs.IR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "url": "https://arxiv.org/abs/2612.11788v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "129f7d2ef0846131e7e48833",
+      "context_id": "688a8704aca3c0b9c59375ce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "limitation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0417,
+      "source": "arxiv",
+      "source_context_sha256": "fdc0f8200f8cb61b9ba9baf7281d1e27924f7fd400a81094be1dc7121aa59b71",
+      "source_published": "2026-12-08T13:28:38Z",
+      "source_updated": "2026-12-08T13:28:38Z",
+      "summary": "World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully follow the given actions. To address this limitation, we propose ActRefiner, an efficient plug-and-play module that enables predicted futures to follow the given actions more faithfully. ActRefiner spatially reweights the model's existing action-conditioning signals, concentrating them in action-relevant regions. Implemented as a Transformer with at most 200M parameters, ActRefiner requires only a single training run and can then be deployed across diverse world models. Meanwhile, we introduce ActBench, the first trajectory-based benchmark for precise action following in action-conditioned world models. By comparing generated and simulator keypoint trajectories, ActBench directly evaluates action-following fidelity and sensitivity to action perturbations without relying on black-box VLM judges. Across 9 world models, ActBench reveals that existing models struggle to faithfully respond to subtle action changes, with average errors of 69.8% in direction and 108.8% in magnitude. Across 9 world models, the same ActRefiner improves the aggregate action-following score by 21.0% while preserving video quality in every setting. This improved action fidelity further translates into downstream utility, increasing the F1 score of VLA outcome prediction by 9.8% over the corresponding unrefined world models. Notably, ActRefiner also mitigates optimistic bias in world-model-based policy evaluation, reducing false-success predictions by 28.7% on average.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "url": "https://arxiv.org/abs/2612.13170v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "506845319bf244eb467c07d8",
+      "context_id": "64146e1bea07b4fc85409922",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "zenodo",
+      "source_context_sha256": "c19f8c2a112c086d8239affec493cf8611279113b874819c802f9a0b6f62e453",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "This reproducibility artifact accompanies the research manuscript &ldquo;Dependency-Aware Benchmark Auditing for TruePositive Incident Ranking: Microsoft GUIDE.&rdquo; Version 2.0.2 includes experimental source code, reference results, controlled simulations, statistical analyses, cross-environment reproduction evidence from Google Colab, and documentation for reproducing and auditing the reported findings. The artifact transparently documents numerical discrepancies, hyperparameter-selection sensitivity, confidence interval sensitivity, and limitations in reproduction coverage. The original Microsoft GUIDE dataset and third-party ranking data are not redistributed. Instructions for obtaining the required inputs and verifying their integrity are provided. The associated manuscript is intended for journal submission and has not yet been accepted for publication.",
+      "tags": [
+        "Machine Learning",
+        "Data Leakage",
+        "Benchmark Auditing",
+        "Microsoft GUIDE",
+        "Cybersecurity",
+        "Computational Reproducibility",
+        "Incident Ranking",
+        "Dependency-Aware Evaluation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Dependency-Aware Benchmark Auditing for TruePositive Incident Ranking: Microsoft GUIDE — Reproducibility Artifact",
+      "url": "https://zenodo.org/records/24985674"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "8847c2c232a90771c28db532",
+      "context_id": "2f3a48c59e3ae9d7999c2745",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "05f760508040ca8108aec0f8a94b890b9cf3d73bbcfd8322f5d8e8a80ce09355",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "This supplementary package documents the original and corrected Linux clone-detection processing for &ldquo;Clones Are Social: Predicting Cross-Author Code Duplication from Developer Collaboration Networks.&rdquo; It includes original NiCad 6.2 logs, corrected processing records, function exclusions, and a retrospective verification script with its output. The evidence supports the explanation that the original detection used an incomplete blind-renamed intermediate file that was subsequently reused. Corrected processing retained 648,231 of 648,235 extracted functions and produced 598,851 clone pairs, compared with the originally reported 42,547, using the same documented detection settings. The 128 source files that failed during extraction remain a coverage limitation. The README explains anonymization, distinguishes historical records from retrospective verification, and describes the evidence limits. SHA-256 checksums identify the distributed files.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "NiCad Processing Provenance for the Linux Analysis in \"Clones Are Social\"",
+      "url": "https://zenodo.org/records/24995184"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "f7320a5694c410430f0e4264",
+      "context_id": "f4d21dc73536356913ed1c7d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "2671bb2de7e7faf9b53bf5e96bcf40864d2d6490085a5363ec42148a4d1a6357",
+      "source_published": "2026-12-08T04:17:33Z",
+      "source_updated": "2026-12-08T04:17:33Z",
+      "summary": "Diffusion-based image restoration models produce visually compelling results but systematically hallucinate text, generating characters that appear sharp and legible yet are factually incorrect. As text fidelity emerges as a key requirement for real-world image restoration, this failure mode poses a fundamental barrier to wide deployments of diffusion-based models: a model that replaces degraded-but-faithful text with sharp-but-wrong text misleads users and erodes trust. Recent text-aware models mitigate this by feeding text extracted from intermediate outputs or low-resolution (LR) images into the prompt, but they provide no mechanism to detect or correct the hallucinations that still commonly arise. In this work, we present a systematic study on how to improve text restoration during denoising, demonstrating that standard global conditioning alone is inadequate and that optical character recognition (OCR) confidence scores reliably predict word-level correctness. Grounded in these findings, we propose HalluciText, a training-free framework consisting of two complementary interventions: (i) Confidence-Weighted Classifier-Free Guidance (CW-CFG), which concentrates guidance energy on text regions weighted by OCR confidence to improve text recall; and (ii) VLM-Guided Test-Time Guidance (V-TTG), which leverages a vision-language model (VLM) to identify hallucinated regions and corrects them towards a faithful reference, improving text precision. Both operate solely on the noise prediction or latent representation, making them agnostic to the diffusion backbone and text spotting model. We demonstrate the effectiveness of HalluciText on state-of-the-art (SOTA) text-aware models, achieving up to 4.42 points of improvement in end-to-end text recognition F1 on several datasets without degrading image quality.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration",
+      "url": "https://arxiv.org/abs/2612.12446v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "e01b45b6050f769950ad6224",
+      "context_id": "68d9e80cdf2d101294206d25",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.375,
+      "source": "zenodo",
+      "source_context_sha256": "626a3c9db5e83794a3aa59495f31220ee5e1737a3b1cd6e37988c323c08212df",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Gulf AI Observatory v1.3.1 Documentary audit and reproducibility supplement This version adds provenance and source-audit materials to the frozen v1.3.0 dataset (https://doi.org/10.5281/zenodo.24271040). The earlier release is preserved byte for byte in baseline/. No original record, affiliation or aggregate is silently overwritten. The audit covers 24 purposively selected papers already classified as Gulf-linked: 23 determinate bounded comparisons and one indeterminate individual affiliation. The unified case-by-type matrix and source/decision logs document the findings. Collector scripts and the institutional crosswalk support inspection of the original pipeline. S1 reproduces aggregate tables; S2 supplies the audit, weighting checks, source chronology and separately executable sensitivity overlay. Saudi papers without KAUST change from 4, 7, 4 to 2, 5-6, 4 in the bounded scenario. The range reflects retaining or excluding one collective-affiliation case, not a confidence interval. The audit can remove or reassign existing links but cannot recover papers omitted from the frozen Gulf set. It does not establish a corrected regional growth trend or the prevalence of metadata errors. Start with audit/README_S2.txt, audit/discrepancy_types_24.csv and audit/current_source_status.csv. A readable matrix is in supplements/. Historical retrieval cutoffs and first-round decisions remain as dated evidence; the current matrix combines all selected cases, not separate retrieval rounds. Reproduce with Python 3.10 or later (standard library only): python audit/review_audit.py baseline/gulf-ai-observatory-1.3.0.zip audit/big5_institutions.json python audit/adjudicated_scenario.py baseline/gulf-ai-observatory-1.3.0.zip Both scripts verify the frozen archive checksum before calculation. Original material is CC BY 4.0, as in v1.3.0. Third-party metadata, labels, identifiers and retained source code keep their existing terms and attribution notices. ROR data are CC0; GeoNames data retain their CC BY 4.0 attribution. The ROR DOI 10.5281/zenodo.23500708 is an upstream registry release, not a second Gulf Observatory dataset. No source-paper PDFs or private emails are included. Audited authors were not contacted; discrepancies imply no misconduct. OpenAI Codex assisted with code, source comparison and drafting; source decisions were reviewed by Xavier Fresquet and are recorded in the audit logs. AI assistance is not independent scholarly validation. These materials support the manuscript Counting Gulf AI Research Through Conference Metadata.",
+      "tags": [
+        "artificial intelligence",
+        "Gulf Cooperation Council",
+        "conference metadata",
+        "institutional affiliations",
+        "bibliometrics",
+        "source criticism",
+        "provenance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Gulf AI Observatory | Observatoire de l'IA dans le Golfe | مرصد الذكاء الاصطناعي في الخليج",
+      "url": "https://zenodo.org/records/24995187"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "40ee7e4cd126a1ded61596e6",
+      "context_id": "f3f6d88786c99d0f477df990",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.3333,
+      "source": "zenodo",
+      "source_context_sha256": "551f9542359d12ffb117c9c1d4e3e8676f2d9f08a3696a8f73909a44c134c1ac",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 0.5.0 &mdash; Phase II: Evidence Fusion and Risk-Prioritized UAV Scheduling This release extends the empirical evidence foundation established in Version 0.4.0. The research focuses on critical energy infrastructure situational awareness under volcanic disruption through multi-source evidence integration, risk assessment, UAV verification, and subsequent Digital Twin and Local LLM integration. Completed modules in this release: F2: Evidence contract, source inventory, standardized evidence integration, and controlled multi-source evidence fusion. F3: Risk priority modeling, spatial distribution, UAV mission feasibility, comparative scheduling, sensitivity analysis, and Monte Carlo evaluation. Experimental results: Four integrated evidence sources: InsPLAD, DeepSolarEye, VIGIA, and ERA5. 140,310 heterogeneous evidence records. 180 controlled synthetic scenarios and 270 provenance links. 243 mission parameter combinations and 43,740 mission feasibility evaluations. Three scheduling policies: FIFO, Alert-Based, and Risk-Prioritized. 1,000 randomized queue-order simulations and 27,000 comparative evaluations. Under the reference configuration of eight UAVs, mean risk-weighted completion latency across feasible missions was 92.22 minutes for FIFO, 69.35 minutes for Alert-Based scheduling, and 67.73 minutes for the proposed Risk-Prioritized scheduling. The corresponding latency reductions were 26.56% and 2.34%. Reproducibility and limitations: The package includes research notebooks, experimental reports, selected results, statistical summaries, and SHA-256 integrity manifests. Raw third-party datasets, private ground truth, model checkpoints, and internal reviewer documents are excluded. Full reproduction requires authorized access to the original research inputs. The reported results are based on controlled simulations and historical evidence replay. They do not represent actual UAV flights, independently validated infrastructure failure predictions, or operational flight authorization. Functional Digital Twin integration, Local LLM evaluation, dashboard enhancement, and integrated situational awareness evaluation remain subsequent research stages. Source code repository: https://github.com/davyhermanus/volcanic-energy-dt Licensing and Attribution The original project source code is licensed under AGPL-3.0-only. Authorized original documentation and experimental results are licensed under CC BY 4.0 where explicitly indicated. Third-party datasets, pretrained models, and other external materials remain subject to their original licensing terms. See the LICENSE and LICENSES files included in the repository.",
+      "tags": [
+        "Digital Twin",
+        "Situational Awareness",
+        "Critical Energy Infrastructure",
+        "Volcanic Disruption",
+        "UAV",
+        "Computer Vision",
+        "Risk-Aware AI",
+        "Solar Energy",
+        "Meteorological Reanalysis",
+        "Local LLM",
+        "ERA5",
+        "Reproducible Research",
+        "UAV Scheduling",
+        "Evidance Fusion",
+        "Monte Carlo Simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification",
+      "url": "https://zenodo.org/records/24988658"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "506845319bf244eb467c07d8",
+      "context_id": "d34f0a0749ea2cb1f4fe5928",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.2917,
+      "source": "zenodo",
+      "source_context_sha256": "2f038ae884456e5947d276d636d19c50dac80e93c5f3e7f395cb9e6e243e83e2",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "This reproducibility artifact accompanies the research manuscript &ldquo;Dependency-Aware Benchmark Auditing for TruePositive Incident Ranking: Microsoft GUIDE.&rdquo; Version 2.0.2 includes experimental source code, reference results, controlled simulations, statistical analyses, cross-environment reproduction evidence from Google Colab, and documentation for reproducing and auditing the reported findings. The artifact transparently documents numerical discrepancies, hyperparameter-selection sensitivity, confidence interval sensitivity, and limitations in reproduction coverage. The original Microsoft GUIDE dataset and third-party ranking data are not redistributed. Instructions for obtaining the required inputs and verifying their integrity are provided. The associated manuscript is intended for journal submission and has not yet been accepted for publication.",
+      "tags": [
+        "Machine Learning",
+        "Data Leakage",
+        "Benchmark Auditing",
+        "Microsoft GUIDE",
+        "Cybersecurity",
+        "Computational Reproducibility",
+        "Incident Ranking",
+        "Dependency-Aware Evaluation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Dependency-Aware Benchmark Auditing for TruePositive Incident Ranking: Microsoft GUIDE — Reproducibility Artifact",
+      "url": "https://zenodo.org/records/24985674"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "543237962320a8467fca5c5e",
+      "context_id": "471b88063fe48f2718a49022",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "322467e91b9d7519b69d61448a0d4e17e52a7c9f005b20c664df05b140573f8e",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "This software release (v0.2.0) accompanies the revised research manuscript entitled &ldquo;Bypassing the Cold Start: Zero-Shot Hypernetwork Policy Synthesis for 6G C-RAN Slicing.&rdquo; The package provides the implementation of the proposed MZ-DRL framework, including supervised source action-score alignment, Policy Embedding Network (PEN), Policy Generation Network (PGN), residual parameter synthesis, zero-shot controller initialization, and optional Double DQN adaptation. This release extends version v0.1.0 by incorporating site-disjoint evaluation, out-of-distribution (OOD) SLA generalization, traffic composition sensitivity, joint SLA and traffic distribution shifts, first-decision SLA analysis, and additional baseline comparisons. It also includes CPU profiling, parameter storage analysis, break-even analysis, and source-library computational scalability experiments. The archive contains experimental configurations, evaluation scripts, simulated decision logs, summary statistics, statistical analysis utilities, archived computational profiling results, and software documentation. Synthetic LTE telemetry examples are provided exclusively for functional verification and were not used to generate the reported research results. The original LTE telemetry supplied by Almadar Aljadid Company is excluded owing to confidentiality and data-sharing restrictions. The release supports methodological transparency, statistical verification, and replication of computational profiling procedures. Exact numerical reproduction through independent end-to-end retraining requires authorized access to the original operator telemetry and has not been independently established. The software is distributed under the MIT License.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Bypassing the Cold Start: Zero-Shot Hypernetwork Policy Synthesis for 6G C-RAN Slicing — Source Code (v0.2.0)",
+      "url": "https://zenodo.org/records/24989033"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "543237962320a8467fca5c5e",
+      "context_id": "276748c5a901d0e75eefc2d5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "8c536a682c7d173453a0fcb643a24485322f2b07f133f34ebea5f6f649c3d79f",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "This software release (v0.2.0) accompanies the revised research manuscript entitled &ldquo;Bypassing the Cold Start: Zero-Shot Hypernetwork Policy Synthesis for 6G C-RAN Slicing.&rdquo; The package provides the implementation of the proposed MZ-DRL framework, including supervised source action-score alignment, Policy Embedding Network (PEN), Policy Generation Network (PGN), residual parameter synthesis, zero-shot controller initialization, and optional Double DQN adaptation. This release extends version v0.1.0 by incorporating site-disjoint evaluation, out-of-distribution (OOD) SLA generalization, traffic composition sensitivity, joint SLA and traffic distribution shifts, first-decision SLA analysis, and additional baseline comparisons. It also includes CPU profiling, parameter storage analysis, break-even analysis, and source-library computational scalability experiments. The archive contains experimental configurations, evaluation scripts, simulated decision logs, summary statistics, statistical analysis utilities, archived computational profiling results, and software documentation. Synthetic LTE telemetry examples are provided exclusively for functional verification and were not used to generate the reported research results. The original LTE telemetry supplied by Almadar Aljadid Company is excluded owing to confidentiality and data-sharing restrictions. The release supports methodological transparency, statistical verification, and replication of computational profiling procedures. Exact numerical reproduction through independent end-to-end retraining requires authorized access to the original operator telemetry and has not been independently established. The software is distributed under the MIT License.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Bypassing the Cold Start: Zero-Shot Hypernetwork Policy Synthesis for 6G C-RAN Slicing — Source Code (v0.2.0)",
+      "url": "https://zenodo.org/records/24989033"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "426cf02572812085a88c41f6",
+      "context_id": "a29d3678424cce1bc8536150",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "7b6767a2eadf4bab0024aee4240b06cf832ab2b9576df1a95ff1fb7a8e7b6190",
+      "source_published": "2026-12-08T14:31:10Z",
+      "source_updated": "2026-12-08T14:31:10Z",
+      "summary": "CSV parsing typically works as follows: infer a dialect, identify a header, and decode records. However, real-world CSV files routinely violate the structural assumptions underlying this abstraction. Metadata blocks, hierarchical headers, schema drift, footnotes, and combinations of these errors break the CSV structure and lead to semantically incorrect tables. We therefore re-envision CSV parsing as a semantic reconstruction task: recovering the relational table implied by the evidence contained within a file. To this end, we introduce CSVStorm, a benchmark comprising 68 CSV files with realistic errors and one unpolluted control file. Unlike existing benchmarks that emphasize parser survival or partial cell overlap, CSVStorm measures exact, whole-table reconstruction against human-verified ground truths. We further explore agentic parsing with three architectures: full LLM reconstruction, file-specific parser generation, and a hybrid system that combines dialect inference and deterministic parsing with targeted LLM inspection and validation. On CSVStorm, the best hybrid parser reconstructs 84.1% of benchmark files perfectly, compared with 55.1% for the strongest conventional baseline (CleverCSV). In contrast, end-to-end generation remains prone to truncation, hallucination, and unintended modification.",
+      "tags": [
+        "cs.DB"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Agentic Parsing: Reading CSV Files the Way Humans Do",
+      "url": "https://arxiv.org/abs/2612.13274v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "426cf02572812085a88c41f6",
+      "context_id": "43a46dadb2fb4b3a75b1ef3c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "af0df0f5093ce6ce536a6eceec3d115c8612ac520d50b5f20c1236ab05acb101",
+      "source_published": "2026-12-08T14:31:10Z",
+      "source_updated": "2026-12-08T14:31:10Z",
+      "summary": "CSV parsing typically works as follows: infer a dialect, identify a header, and decode records. However, real-world CSV files routinely violate the structural assumptions underlying this abstraction. Metadata blocks, hierarchical headers, schema drift, footnotes, and combinations of these errors break the CSV structure and lead to semantically incorrect tables. We therefore re-envision CSV parsing as a semantic reconstruction task: recovering the relational table implied by the evidence contained within a file. To this end, we introduce CSVStorm, a benchmark comprising 68 CSV files with realistic errors and one unpolluted control file. Unlike existing benchmarks that emphasize parser survival or partial cell overlap, CSVStorm measures exact, whole-table reconstruction against human-verified ground truths. We further explore agentic parsing with three architectures: full LLM reconstruction, file-specific parser generation, and a hybrid system that combines dialect inference and deterministic parsing with targeted LLM inspection and validation. On CSVStorm, the best hybrid parser reconstructs 84.1% of benchmark files perfectly, compared with 55.1% for the strongest conventional baseline (CleverCSV). In contrast, end-to-end generation remains prone to truncation, hallucination, and unintended modification.",
+      "tags": [
+        "cs.DB"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Agentic Parsing: Reading CSV Files the Way Humans Do",
+      "url": "https://arxiv.org/abs/2612.13274v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "369860ff2535249bc1385417",
+      "context_id": "47cc33962c5a1dd7d7ae56b4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.875,
+      "source": "arxiv",
+      "source_context_sha256": "a5edf2e755ecaf14efeddfeafd152679c1b965320993d37bf786149c2d1a7d78",
+      "source_published": "2026-12-08T14:17:32Z",
+      "source_updated": "2026-12-08T14:17:32Z",
+      "summary": "While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to a fixed semantic role (e.g., demonstration, execution history, or goal images) or require action-labeled trajectories, fragmenting how heterogeneous experience is accumulated for visuomotor control. Rather than engineering separate modules per visual role or source, we reframe task and state conditioning around a unified, purely image-based interface and hypothesize that supervising target action prediction over it induces interaction representations that transfer across information sources, conditioning roles, and embodiments. We serialize current views and task-relevant visual experience into a sequential visual experience stream and propose the Visual Experience Transformer (VET), which combines shared per-frame DINO encoding, causal temporal aggregation, and streaming key--value caching. Preliminary evaluations of our 0.5B VET-Policy across manipulation, perturbation, and memory-oriented benchmarks show promising multi-task competence and early-evidence memory retrieval. Pretraining on VITRA egocentric experience demonstrates representation transfer through both faster downstream adaptation and transfer across policy architectures, while feeding auxiliary depth images through the same visual pathway improves robustness without architectural changes.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Learning to Act from Unified Visual Experience",
+      "url": "https://arxiv.org/abs/2612.13253v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e07ac783ca81c92724175a41",
+      "context_id": "eb0f31b65ab2a85133f7305b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.625,
+      "source": "arxiv",
+      "source_context_sha256": "479db834001b5d68ecb2c7c1783235182f415ed22ab8a4b08d6c0c573b685080",
+      "source_published": "2026-12-08T11:01:20Z",
+      "source_updated": "2026-12-08T11:01:20Z",
+      "summary": "Standard-definition (SD) maps are widely used in autonomous driving, but accurate ego-centric SD map retrieval typically relies on costly RTK-GNSS joint localization. In contrast, low-cost GNSS introduces meter-level 3-DoF pose offsets with high variance, yielding misaligned local maps that can degrade downstream planning and control. Prior visual re-localization methods mostly rely on dense rasterized BEV representations, which are computation-heavy and easily distracted by scene content irrelevant to road geometry. We propose VectorReLoc, the first sparse re-localization framework that directly aligns vectorized SD maps with online-constructed vectorized visual maps to estimate the 3-DoF pose offset. VectorReLoc further introduces a feature alignment objective that structures the embedding space for accurate offset regression, together with a reliability predictor to identify potentially unreliable corrections and mitigate silent failures. To enable realistic training and evaluation, we additionally present a large-scale dataset with paired RTK-retrieved and GNSS-retrieved SD maps, providing real pose-offset labels rather than simulated noise used in prior work. Experiments on public benchmarks and the proposed dataset demonstrate improved accuracy, robustness, and efficiency over previous approaches.",
+      "tags": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment",
+      "url": "https://arxiv.org/abs/2612.12930v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1604338014385219450eee5f",
+      "context_id": "17a5f1336c9b2b6e37db6917",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.625,
+      "source": "arxiv",
+      "source_context_sha256": "44dcea8a6945e038bd7857f49a44fa90c629bab0a7e54586cc9fbdb7ca7f040f",
+      "source_published": "2026-12-08T16:59:29Z",
+      "source_updated": "2026-12-08T16:59:29Z",
+      "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "What Memory Do World Models Need?",
+      "url": "https://arxiv.org/abs/2612.13504v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "22e3998d6b4301d7cd53f630",
+      "context_id": "6ceb0c0c37b9b9292804476a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.5,
+      "source": "arxiv",
+      "source_context_sha256": "ddfec7df09fff447b18fc1ca4575884d450a4ea0ab00f64143b6607bdb5e180b",
+      "source_published": "2026-12-08T13:31:52Z",
+      "source_updated": "2026-12-08T13:31:52Z",
+      "summary": "Biologically inspired spiking neural networks (SNNs), combined with neuromorphic hardware, offer a promising route toward low-power, event-based computation. Trained with local learning rules, SNNs are well suited for online and on-chip learning, as they avoid the global error backpropagation and extensive memory access required by conventional artificial neural networks (ANNs) training. A recently proposed feedback-control optimizer (FCO) showed that SNNs trained with local feedback signals can reach competitive performance on classification tasks. However, its demonstrations were restricted to single-layer networks, and extending the local feedback signal to deeper SNNs with complex neuronal dynamics remains an open problem. In this work, we propose a two-stage pipeline: a recurrent SNN with adaptive neurons is pretrained offline with backpropagation through time (BPTT), and its readout is then adapted on chip with the feedback-control optimizer (FCO). We evaluate the pipeline on event-based temporal benchmarks and assess its compatibility with neuromorphic hardware implementations under low-precision weights and device mismatch. The hybrid pipeline shows strong resilience to both: FCO adaptation recovers most of the accuracy lost to aggressive post-training quantization and keeps accuracy stable across mismatch levels at which the frozen pretrained network degrades strongly, while substantially reducing the variability of accuracy under simulated device mismatch. In a simulated post-deployment scenario, the pipeline further adapts to new data samples absent from training using only a few samples per class. By combining offline-learned temporal representations with local on-chip readout adaptation, the pipeline provides a practical route toward neuromorphic hardware implementation and edge deployment.",
+      "tags": [
+        "cs.NE",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks",
+      "url": "https://arxiv.org/abs/2612.13175v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "ee930457057c39ac4f6f5ba5",
+      "context_id": "2d65ec47c41d0865e22fbb2b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "provenance",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.3333,
+      "source": "zenodo",
+      "source_context_sha256": "2466302235b2ce3eaaa7d8ddc5ab2ace26a269b4a0e21ee904adca7a2a57cdf6",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "This replication package accompanies the manuscript \"Recalibration vs. Retraining for Just-in-Time Defect Prediction under Limited and Delayed Labels: A Multi-Source Empirical Study\" (Version DOI: 10.5281/zenodo.24995350). Contents: - Portable read-only verification scripts and analysis source code covering effort-aware scoring, net benefit, stratified 90% CI ROPE analysis, online/prequential delayed-label replay, and ApacheJIT provenance and commit-level code-diff/message experiments. - Aggregate evaluation metrics, paired confidence intervals, provenance and retrieval audits, manuscript tables/figures, and a machine-readable master numbers ledger (73 manuscript mentions across 68 distinct keys). - Large third-party raw snapshots, Git object stores, and full per-commit prediction/token ledgers are not redistributed; exact upstream dataset revisions, URLs, and cryptographic checksums are documented in README.md. Download verification: Download replication_package_jit_v2.zip and SHA256SUMS.txt into the same folder and verify: &nbsp; macOS / Linux: shasum -a 256 -c SHA256SUMS.txt (or sha256sum -c SHA256SUMS.txt) &nbsp; Windows (CMD): certutil -hashfile replication_package_jit_v2.zip SHA256 Expected SHA-256: 0d3aee8718c884221d86b3d7ca9e63fbcbe2b42164ea05de78aa839972b66c90 Quick offline verification (Python 3 standard library only, read-only): Unzip replication_package_jit_v2.zip into an empty directory and run from its root: &nbsp; python3 -B verify_package.py --checksums &nbsp; python3 -B verify_package.py --numbers",
+      "tags": [
+        "just-in-time defect prediction",
+        "probability calibration",
+        "model maintenance",
+        "delayed labels",
+        "verification latency",
+        "cost-sensitive evaluation",
+        "software analytics",
+        "replication package"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Replication Package for \"Recalibration vs. Retraining for Just-in-Time Defect Prediction under Limited and Delayed Labels: A Multi-Source Empirical Study\"",
+      "url": "https://zenodo.org/records/24995350"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "d0248cdff97fb6f598f17172",
+      "context_id": "79c482a11fc6e9b25f47bfb8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "zenodo",
+      "source_context_sha256": "220568c3e22174540711203dcfc066879e3c85828b2a98a87232994dc8763865",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "Reproducible archived observations and analysis data for a parameter-frozen molecular VQE energy-evaluation benchmark. The archive contains frozen circuits, calibration snapshots, molecular references, machine-readable results, figure-source data and provenance. Rendered article figures are reproducible outputs and are not part of the deposit. Data are licensed CC BY 4.0.",
+      "tags": [
+        "IBM Quantum",
+        "error mitigation",
+        "electronic structure",
+        "molecular VQE",
+        "superconducting quantum processors"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ErrorBudgetQC: data for Execution bias, repeatability and mitigation cost in parameter-frozen molecular VQE energy evaluation",
+      "url": "https://zenodo.org/records/24983511"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "1c7bb10ffcf16dc6cae0ed21",
+      "context_id": "fc293c34bba11972af215398",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "b272f32a14ea62cfee4b72302f1d02c2937fa6c66ed2a4a171ec90db3475acd5",
+      "source_published": "2026-12-08T13:46:56Z",
+      "source_updated": "2026-12-08T13:46:56Z",
+      "summary": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "url": "https://arxiv.org/abs/2612.13192v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7eab7b5166e8f8743c7cabb4",
+      "context_id": "750cf064275dc62c77a3077e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "55f8f2f16eeb9635f4366d530390816e19ac5e697e81dbf0881afc54cd8c8b61",
+      "source_published": "2026-11-22T10:10:15Z",
+      "source_updated": "2026-11-22T10:10:15Z",
+      "summary": "Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and validation. Reusing past workflows offers an alternative, but previously effective workflows may become counterproductive under new conditions. We investigate failure modes in RAG workflow reuse and identify three phenomena: Workflow Reversal, Success Mismatch, and Noise Amplification Loop. These findings motivate verifying whether a workflow provides a benefit under the evidence conditions in which it is applied. To avoid ineffective reuse, we propose REMEDY-RAG with three stages: Discover, Verify, and Assemble. It extracts workflows from past executions, learns evidence-conditioned assignments from paired gains over no intervention, and independently verifies these assignments. An external workflow map selects a verified workflow or no intervention based on the initial evidence state. With the same verified workflow, evidence-conditioned admission raises macro F1 from 47.0 to 50.3 across three QA benchmarks. Across five benchmarks, REMEDY-RAG with a frozen Qwen3-8B executor reaches 50.8 macro F1, surpassing the strongest baseline while using 80.1% less offline adaptation compute. The map complements policy training and improves the performance of Qwen3-32B and GPT-5.4 without target-side rediscovery, reverification, or tuning. These results highlight the value of learning and verifying when past experience improves agentic RAG.",
+      "tags": [
+        "cs.IR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "url": "https://arxiv.org/abs/2612.11788v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "881ec8ff0f1bd0dbd46bb4db",
+      "context_id": "5b1a7151f78454748986e161",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "arxiv",
+      "source_context_sha256": "fabe8b0f9d11f13743af840c009e90115ed9d01c765c74180c12868af78e2274",
+      "source_published": "2026-12-08T12:13:43Z",
+      "source_updated": "2026-12-08T12:13:43Z",
+      "summary": "Video world models rely on memory to keep the scenes they generate consistent. Addressable memories, which store past content under an address, are particularly effective for this purpose, but what they store grows with the length of the video. Controlling this growth requires merging the addresses that hold the same content. 2D memories take the camera pose of a whole frame as the address and merge at frame granularity; views from different poses differ in content, so a merge introduces error. 3D memories address each patch by a 3D point and merge at patch granularity, but the point is derived from depth estimated on generated frames, and the estimation error is written into the memory. In this work, we present RayMem, a depth-free memory whose unit is the ray--patch record: a latent patch addressed by the ray along which it was observed. The ray addresses each patch individually, yet follows exactly from the commanded camera pose, so neither writing nor reading estimates depth. At write time, a new observation merges into a stored record when their rays nearly coincide and their latents agree, so repeated content adds no storage. At read time, RayMem retrieves the records whose rays enter the view of the target camera. We compare RayMem with representative 2D and 3D memories on Wan2.1-1.3B. On revisit trajectories of equal generation length, RayMem achieves the highest revisit consistency, improving revisit PSNR by 1.1 dB over 2D memories and by 2.6 dB over 3D memories.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+      "url": "https://arxiv.org/abs/2612.13043v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0ad79fe0ae20fbc50ec4deeb",
+      "context_id": "40a66dd33b3d758a6be56b13",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0833,
+      "source": "zenodo",
+      "source_context_sha256": "096c0a4534faf57d305b1e5f154de2e26482873133d227777af5895ee0974df8",
+      "source_published": "2026-12-08",
+      "source_updated": "",
+      "summary": "SQL and Python code, synthetic tests and aggregated outputs for the manuscript Does help compound? Measuring the reproduction number of helping in online Q&amp;A communities. The package includes SQL queries, a Python implementation, aggregate exports, analysis scripts and code for Figures 2&ndash;4 across 92 Stack Exchange communities. Source content is observed through 31 March 2026 and was queried on 3 December 2026. Raw posts remain available from Stack Exchange Data Explorer and the source archives under CC BY-SA; this deposit preserves the aggregate outputs used in the paper. Re-running live queries may yield different counts after deletions. Code is licensed under MIT; aggregate results under CC BY 4.0, as detailed in the README. Claude (Anthropic; model version not recorded) assisted with code development and visualization.",
+      "tags": [
+        "generalized reciprocity",
+        "helping",
+        "online communities",
+        "Stack Exchange",
+        "branching process",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Does help compound? Measuring the reproduction number of helping in online Q&A communities - replication package",
+      "url": "https://zenodo.org/records/24979408"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "129f7d2ef0846131e7e48833",
+      "context_id": "ad1da7add6796f66ff118ada",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "arxiv",
+      "source_context_sha256": "0a41c78d4a5ff53c3e7cf6642a646c9b04985426e4f3a808d9f1e650dad4d49d",
+      "source_published": "2026-12-08T13:28:38Z",
+      "source_updated": "2026-12-08T13:28:38Z",
+      "summary": "World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully follow the given actions. To address this limitation, we propose ActRefiner, an efficient plug-and-play module that enables predicted futures to follow the given actions more faithfully. ActRefiner spatially reweights the model's existing action-conditioning signals, concentrating them in action-relevant regions. Implemented as a Transformer with at most 200M parameters, ActRefiner requires only a single training run and can then be deployed across diverse world models. Meanwhile, we introduce ActBench, the first trajectory-based benchmark for precise action following in action-conditioned world models. By comparing generated and simulator keypoint trajectories, ActBench directly evaluates action-following fidelity and sensitivity to action perturbations without relying on black-box VLM judges. Across 9 world models, ActBench reveals that existing models struggle to faithfully respond to subtle action changes, with average errors of 69.8% in direction and 108.8% in magnitude. Across 9 world models, the same ActRefiner improves the aggregate action-following score by 21.0% while preserving video quality in every setting. This improved action fidelity further translates into downstream utility, increasing the F1 score of VLA outcome prediction by 9.8% over the corresponding unrefined world models. Notably, ActRefiner also mitigates optimistic bias in world-model-based policy evaluation, reducing false-success predictions by 28.7% on average.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "url": "https://arxiv.org/abs/2612.13170v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6a4575da3c124914474d1fe2",
+      "context_id": "07e8b05b8e58af8ac6010a65",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "arxiv",
+      "source_context_sha256": "092549dbca5c7bc21855a1a0ca07e9293c5f88cac1d31cdc2d158ee4a7b59c9d",
+      "source_published": "2026-12-08T14:19:46Z",
+      "source_updated": "2026-12-08T14:19:46Z",
+      "summary": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet their relative strengths remain task-dependent. Foundation models rival specialized policies on selected manipulation tasks, while strong world understanding and planning do not necessarily translate into reliable physical execution. Similarly, high visual generation quality and strong single-task performance do not imply accurate physical dynamics or robust long-horizon execution. These findings highlight the importance of evaluating both world modeling capabilities and their utility for interaction and downstream task execution.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+      "url": "https://arxiv.org/abs/2612.13258v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "13b15e07048222415e2065f3",
+      "context_id": "baf1de7984c8f523f429b741",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "f15dc579545e67c0f75ce0ce85a9809b5d6e04f1a919904f92ce067d12847141",
+      "source_published": "2026-12-08T17:12:32Z",
+      "source_updated": "2026-12-08T17:12:32Z",
+      "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "url": "https://arxiv.org/abs/2612.13531v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "13b15e07048222415e2065f3",
+      "context_id": "885e2c5be84f3bc0214ef7db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "95c93af77f305038351518b08b0153c5360e27bbe1c201b6260219a23292286e",
+      "source_published": "2026-12-08T17:12:32Z",
+      "source_updated": "2026-12-08T17:12:32Z",
+      "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "url": "https://arxiv.org/abs/2612.13531v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "7eab7b5166e8f8743c7cabb4",
+      "context_id": "743bacc81607313404bcb191",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "d5a232bc48fb538b6a3e15022dacd4686d7c8be821f17b316875779e534a0437",
+      "source_published": "2026-11-22T10:10:15Z",
+      "source_updated": "2026-11-22T10:10:15Z",
+      "summary": "Agentic retrieval-augmented generation (RAG) uses workflows to retrieve and process evidence. However, training RAG policies is computationally expensive, while handcrafting workflows requires repeated case review and validation. Reusing past workflows offers an alternative, but previously effective workflows may become counterproductive under new conditions. We investigate failure modes in RAG workflow reuse and identify three phenomena: Workflow Reversal, Success Mismatch, and Noise Amplification Loop. These findings motivate verifying whether a workflow provides a benefit under the evidence conditions in which it is applied. To avoid ineffective reuse, we propose REMEDY-RAG with three stages: Discover, Verify, and Assemble. It extracts workflows from past executions, learns evidence-conditioned assignments from paired gains over no intervention, and independently verifies these assignments. An external workflow map selects a verified workflow or no intervention based on the initial evidence state. With the same verified workflow, evidence-conditioned admission raises macro F1 from 47.0 to 50.3 across three QA benchmarks. Across five benchmarks, REMEDY-RAG with a frozen Qwen3-8B executor reaches 50.8 macro F1, surpassing the strongest baseline while using 80.1% less offline adaptation compute. The map complements policy training and improves the performance of Qwen3-32B and GPT-5.4 without target-side rediscovery, reverification, or tuning. These results highlight the value of learning and verifying when past experience improves agentic RAG.",
+      "tags": [
+        "cs.IR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "url": "https://arxiv.org/abs/2612.11788v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "369860ff2535249bc1385417",
+      "context_id": "fb8f9de8c542234c98edb7dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "f344de488e2392465f5b5c5caa94d239fceca6cdaa9e74d8f3438fd04aea998a",
+      "source_published": "2026-12-08T14:17:32Z",
+      "source_updated": "2026-12-08T14:17:32Z",
+      "summary": "While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to a fixed semantic role (e.g., demonstration, execution history, or goal images) or require action-labeled trajectories, fragmenting how heterogeneous experience is accumulated for visuomotor control. Rather than engineering separate modules per visual role or source, we reframe task and state conditioning around a unified, purely image-based interface and hypothesize that supervising target action prediction over it induces interaction representations that transfer across information sources, conditioning roles, and embodiments. We serialize current views and task-relevant visual experience into a sequential visual experience stream and propose the Visual Experience Transformer (VET), which combines shared per-frame DINO encoding, causal temporal aggregation, and streaming key--value caching. Preliminary evaluations of our 0.5B VET-Policy across manipulation, perturbation, and memory-oriented benchmarks show promising multi-task competence and early-evidence memory retrieval. Pretraining on VITRA egocentric experience demonstrates representation transfer through both faster downstream adaptation and transfer across policy architectures, while feeding auxiliary depth images through the same visual pathway improves robustness without architectural changes.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Learning to Act from Unified Visual Experience",
+      "url": "https://arxiv.org/abs/2612.13253v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "882a360daad10aa76f7241be",
+      "context_id": "d978e64b3bd27216cb43d46f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "442328ef2dbf307f484893b4f6b229507397d0711afd79f6b5622f48af6edf3d",
+      "source_published": "2026-12-08T10:04:38Z",
+      "source_updated": "2026-12-08T10:04:38Z",
+      "summary": "Large language model (LLM)-based agents have demonstrated increasing capability in executing long-horizon tool-interaction tasks. However, existing agent supervision methods mainly rely on final task outcomes or explicit error detection, limiting their ability to determine whether intermediate actions genuinely advance the task before failures emerge. During execution, irrelevant actions, redundant exploration, and unverified action consequences may consume interaction budgets and allow local deviations to propagate into trajectory-level failures. To address this challenge, we introduce Task Progress Tracking, which evaluates whether an agent action establishes new task-relevant facts supported by environmental evidence while satisfying task constraints and preserving previously established progress. We formulate Task Progress Tracking as a consistency verification problem between action semantics and external task states, and propose ProSPECT, a lightweight online framework for progress tracking and error propagation control in LLM agents. ProSPECT maintains an external progress state independent of the actor and performs prospective and retrospective consistency verification before and after action execution. It combines rule-based risk screening with a structured LLM verifier to identify state inconsistencies and provides localized feedback to guide the original agent in correcting subsequent behaviors without requiring a dedicated recovery agent or full trajectory replanning. Furthermore, we construct ProSPECT-Diag, a diagnostic benchmark for task progress assessment and first-error localization. Experiments on WebShop, $τ^2$-bench, and AppWorld demonstrate that ProSPECT improves long-horizon task execution reliability while introducing limited computational overhead.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12854v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Janus_Genesis"
+}
