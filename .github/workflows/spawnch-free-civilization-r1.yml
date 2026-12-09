@@ -1,0 +1,73 @@
+name: GENESIS FREE CIVILIZATION R1 inherited policy exam
+on:
+  pull_request:
+    branches: [research/spawnch-agent-intellectual-evolution-r19]
+    paths:
+      - 'research/spawnch/free_civilization_r1.py'
+      - 'tests/test_free_civilization_r1.py'
+      - '.github/workflows/spawnch-free-civilization-r1.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: spawnch-free-civilization-r1
+  cancel-in-progress: false
+jobs:
+  exam:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/spawnch-free-civilization-r1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /research/spawnch/agent_intellectual_evolution_r19.py
+            /research/spawnch/free_civilization_r1.py
+            /tests/test_free_civilization_r1.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 996222e10ac7817e5580c8365d334de9722cc6ef
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            /*.py
+            /janus_genesis/
+            /janus_core/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: CPU runtime
+        run: |
+          python -m pip install --disable-pip-version-check numpy==1.26.4
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Verify source and policy
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = 996222e10ac7817e5580c8365d334de9722cc6ef
+          python tests/test_free_civilization_r1.py -v
+      - name: Read admitted R1.9 parent artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api repos/Hawkar-usls/Janus_Genesis/actions/runs/48292637478 --jq '.conclusion' | grep -x success
+          gh run download 48292637478 --repo Hawkar-usls/Janus_Genesis --name spawnch-agent-evolution-r19 --dir "$RUNNER_TEMP/civilization-parent"
+      - name: Bounded local Genesis world experiment
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/spawnch-r19" "$RUNNER_TEMP/spawnch-home" "$RUNNER_TEMP/spawnch-runtime"
+          PY="$(command -v python)"
+          sudo unshare --net -- runuser -u "$(id -un)" -- env -i PATH="$PATH" HOME="$RUNNER_TEMP/spawnch-home" \
+            JANUS_BASE_DIR="$RUNNER_TEMP/spawnch-runtime" GITHUB_RUN_ID="$GITHUB_RUN_ID" PYTHONUNBUFFERED=1 \
+            OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 \
+            timeout 165s "$PY" research/spawnch/free_civilization_r1.py --source _demiurge --parent "$RUNNER_TEMP/civilization-parent" --out "$RUNNER_TEMP/spawnch-r19"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spawnch-free-civilization-r1
+          path: ${{ runner.temp }}/spawnch-r19/
+          retention-days: 30
+          if-no-files-found: warn
