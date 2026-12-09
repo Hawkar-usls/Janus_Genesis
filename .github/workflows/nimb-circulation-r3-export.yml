@@ -1,0 +1,33 @@
+name: NIMB R3 cross-organ export
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-circulation-r3-export.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/nimb-buffer-r2
+          key: nimb-r2-linux-b149ff01db61c60165f9dcb929408b2c21575f556736b0bfadbc75ee1856a1e2
+          fail-on-cache-miss: true
+      - name: Verify restored source bundle
+        run: |
+          curl -fsSL --max-time 40 https://raw.githubusercontent.com/Hawkar-usls/Demi_Head/f6b94f0ebe86a8fbe2d37c5b820534107f05e4c9/tools/nimb_distributed_cache_r2.py -o "$RUNNER_TEMP/nimb_r2.py"
+          python3 "$RUNNER_TEMP/nimb_r2.py" verify
+      - name: Export exact first and final state
+        run: |
+          mkdir -p nimb-export
+          cp -r "$RUNNER_TEMP/nimb-buffer-r2/47861785077/1/." nimb-export/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimb-r3-genesis-47861785077-1
+          path: nimb-export/
+          retention-days: 3
+          if-no-files-found: error
