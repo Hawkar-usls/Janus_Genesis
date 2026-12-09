@@ -1,0 +1,14 @@
+name: NIMB repository-local metabolism R2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-cache-local-r2.yml']
+  schedule:
+    - cron: '12 8 */3 * *'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  buffer:
+    uses: Hawkar-usls/Demi_Head/.github/workflows/nimb-cache-buffer-r2.yml@7e2733871d73d31b7c61ac144ccaa3f62a9e93d5
