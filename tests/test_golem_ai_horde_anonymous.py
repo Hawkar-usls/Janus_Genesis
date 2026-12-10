@@ -140,43 +140,21 @@ class TestHordeAnonymous(unittest.TestCase):
                                            transport=self.fake, sleeper=lambda *_: None)
         self.assertEqual(self.calls, [])
 
-    def test_identifies_official_client_with_public_contact(self):
-        class Refused:
-            def open(self, req, timeout):
-                self.req = req
-                raise horde.error.HTTPError(req.full_url, 403, "Forbidden",
-                                            {}, io.BytesIO(b'{}'))
-        client = Refused()
-        with patch.object(horde.request, "build_opener", return_value=client):
-            with self.assertRaises(ConsumptionError):
-                horde._http("POST", "/generate/text/async", {"prompt": "public"})
-        agent = client.req.get_header("Client-agent")
-        self.assertTrue(agent.startswith("JANUS-AURA-GOLEM:0.2:"))
-        self.assertIn("github.com/Hawkar-usls/Janus_Genesis/issues", agent)
-        self.assertIn("JANUS-AURA-GOLEM/0.2", client.req.get_header("User-agent"))
+    def test_historical_direct_adapter_cannot_open_network(self):
+        with patch.object(horde.request,"build_opener",side_effect=AssertionError("network")) as net:
+            with self.assertRaisesRegex(ConsumptionError,"KEY_GATEWAY_REQUIRED"):
+                horde._http("POST","/generate/text/async",{"prompt":"public"})
+            net.assert_not_called()
 
-    def test_403_official_refusal_code_is_safely_classified(self):
-        class Refused:
-            def open(self, request, timeout):
-                raise horde.error.HTTPError(
-                    request.full_url, 403, "Forbidden", {},
-                    io.BytesIO(b'{"rc":"AnonForbidden","message":"DO_NOT_ECHO_MARKER"}'))
-        with patch.object(horde.request, "build_opener", return_value=Refused()):
-            with self.assertRaises(ConsumptionError) as caught:
-                horde._http("POST", "/generate/text/async", {"prompt": "public"})
-        self.assertEqual(str(caught.exception), "HORDE_HTTP_403_AnonForbidden")
-        self.assertNotIn("DO_NOT_ECHO_MARKER", str(caught.exception))
-
-    def test_403_untrusted_return_code_never_reaches_public_log(self):
-        class Refused:
-            def open(self, request, timeout):
-                raise horde.error.HTTPError(
-                    request.full_url, 403, "Forbidden", {},
-                    io.BytesIO(b'{"rc":"DO_NOT_ECHO_MARKER","message":"secret"}'))
-        with patch.object(horde.request, "build_opener", return_value=Refused()):
-            with self.assertRaises(ConsumptionError) as caught:
-                horde._http("POST", "/generate/text/async", {"prompt": "public"})
-        self.assertEqual(str(caught.exception), "HORDE_HTTP_403")
+    def test_live_entry_emits_only_central_card_request(self):
+        with patch.object(horde.request,"build_opener",side_effect=AssertionError("network")) as net:
+            result=horde.query_public(execute=True)
+            net.assert_not_called()
+        self.assertEqual(result["status"],"KEY_GATEWAY_REQUIRED__NO_NETWORK")
+        self.assertEqual(result["key_request"]["card_id"],"uncertainty")
+        self.assertEqual(result["attempts"],0)
+        self.assertFalse(result["prompt_sent"])
+        self.assertFalse(result["network_model_response_observed"])
 
     def test_strict_live_cli_rejects_false_green_without_second_attempt(self):
         refused = {
@@ -207,20 +185,6 @@ class TestHordeAnonymous(unittest.TestCase):
                     "horde", "--execute-public-demo", "--require-real-answer"]):
                 with redirect_stdout(io.StringIO()):
                     self.assertEqual(horde.main(), 0)
-
-
-    def test_http_403_may_have_disclosed_prompt_even_without_job(self):
-        class Refused:
-            def open(self, req, timeout):
-                raise horde.error.HTTPError(req.full_url, 403, "Forbidden",
-                                            {}, io.BytesIO(b'{}'))
-        with patch.object(horde.request, "build_opener", return_value=Refused()):
-            result = horde.query_public(execute=True)
-        self.assertEqual(result["failure_class"], "HORDE_HTTP_403")
-        self.assertEqual(result["status"], "PROVIDER_UNAVAILABLE__NO_RESPONSE")
-        self.assertIsNone(result["prompt_sent"])
-        self.assertEqual(result["attempts"], 1)
-        self.assertFalse(result["network_model_response_observed"])
 
 
     def test_whitespace_or_control_only_external_reply_cannot_pass_canary(self):

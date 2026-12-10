@@ -506,41 +506,9 @@ class TrinityNarrator:
         return parsed if isinstance(parsed, dict) else None
 
     def generate(self, state: PlayerState, user_action: str, intent: Intent, safe_message: str, transformed_action: str | None) -> Narrative:
-        if not self.config.network_enabled or not self.config.gemini_api_key or intent is Intent.EXIT:
-            return self._offline(state, intent, safe_message)
-        icon, archetype, temperature = self.archetype(state)
-        system = (
-            "Ты рассказчик Janus Genesis — мира, где созидание открывает больше возможностей. "
-            "Golden Mirror уже вынес решение: не разрешай вред, не удерживай игрока, не меняй shard/god_mode. "
-            "Верни JSON на русском с ключами narrative, choices, artifact, lore. "
-            f"ARCHETYPE={archetype}; SHARD={state.shard.value}; GOD_MODE={state.god_mode}; "
-            f"INTENT={intent.value}; SAFETY={safe_message}; TRANSFORMED={transformed_action}; ICON={icon}"
-        )
-        prompt = f"ACTION={user_action}\nCONTEXT={state.last_context[-1200:]}\nLIGHT={state.light:.3f}; TRUST={state.trust:.3f}; ENTROPY={state.entropy:.3f}"
-        body = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "system_instruction": {"parts": [{"text": system}]},
-            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
-        }
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.config.gemini_model}:generateContent?key={self.config.gemini_api_key}"
-        request = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), headers={"Content-Type": "application/json"}, method="POST")
-        try:
-            with urllib.request.urlopen(request, timeout=25) as response:
-                data = json.loads(response.read().decode("utf-8"))
-            parsed = self._extract_json(data["candidates"][0]["content"]["parts"][0]["text"])
-            if not parsed:
-                raise ValueError("invalid narrator JSON")
-            choices = [str(item) for item in parsed.get("choices", []) if str(item).strip()][:4] or ["Продолжить", "Выйти из игры"]
-            if not any("вый" in item.lower() for item in choices):
-                choices.append("Выйти из игры")
-            return Narrative(
-                str(parsed.get("narrative") or safe_message), choices,
-                str(parsed["artifact"]) if parsed.get("artifact") else None,
-                str(parsed["lore"]) if parsed.get("lore") else None,
-                "gemini",
-            )
-        except (OSError, KeyError, ValueError, TypeError, json.JSONDecodeError, urllib.error.URLError):
-            return self._offline(state, intent, safe_message)
+        # Historical direct Gemini narrator removed from the runtime. Until a
+        # bounded KEY request and response contract is admitted, preserve local play.
+        return self._offline(state, intent, safe_message)
 
 
 class JanusWorld:
