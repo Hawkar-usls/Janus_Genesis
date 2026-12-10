@@ -53,55 +53,12 @@ DEFAULT_PUBLIC_QUESTION = "What single observation would most reduce uncertainty
 
 
 def _http(method: str, path: str, body: dict | None = None) -> dict:
-    """A very small no-redirect HTTPS client with a fixed API prefix."""
-    if method not in {"GET", "POST", "DELETE"}:
+    """Keep method/path validation; the only live adapter resides inside KEY."""
+    if method not in {"GET","POST","DELETE"}:
         raise ConsumptionError("HORDE_UNREVIEWED_HTTP_METHOD")
-    if path != "/generate/text/async" and not re.fullmatch(
-        r"/generate/text/status/[0-9a-fA-F-]{36}", path
-    ):
+    if path!="/generate/text/async" and not re.fullmatch(r"/generate/text/status/[0-9a-fA-F-]{36}",path):
         raise ConsumptionError("HORDE_UNREVIEWED_ENDPOINT")
-    url = API + path
-    data = compact(body) if body is not None else None
-    headers = {
-        "Accept": "application/json",
-        # Official integration guidance requires name:version:contact_details.
-        # Identify this client truthfully; do not imitate a browser.
-        "Client-Agent": "JANUS-AURA-GOLEM:0.2:github.com/Hawkar-usls/Janus_Genesis/issues",
-        "User-Agent": "JANUS-AURA-GOLEM/0.2 (+https://github.com/Hawkar-usls/Janus_Genesis/issues)",
-        "apikey": ANON_KEY,
-    }
-    if data is not None:
-        headers["Content-Type"] = "application/json"
-    class NoRedirect(request.HTTPRedirectHandler):
-        def redirect_request(self, *args, **kwargs):
-            raise ConsumptionError("HORDE_REDIRECT_FORBIDDEN")
-    opener = request.build_opener(NoRedirect)
-    req = request.Request(url, data=data, headers=headers, method=method)
-    try:
-        with opener.open(req, timeout=12) as response:
-            content = response.read(32001)
-        if len(content) > 32000:
-            raise ConsumptionError("HORDE_RESPONSE_OVERSIZE")
-        decoded = json.loads(content)
-        if not isinstance(decoded, dict):
-            raise ConsumptionError("HORDE_BAD_JSON_OBJECT")
-        return decoded
-    except error.HTTPError as exc:
-        label = f"HORDE_HTTP_{exc.code}"
-        try:
-            # Bounded diagnostic read; never echo the provider's message.
-            raw_error = exc.read(2049)
-            if len(raw_error) <= 2048:
-                parsed = json.loads(raw_error)
-                if isinstance(parsed, dict) and parsed.get("rc") in SAFE_REJECTION_CODES:
-                    label += "_" + parsed["rc"]
-        except (ValueError, UnicodeError, OSError, TypeError):
-            pass
-        raise ConsumptionError(label) from exc
-    except error.URLError as exc:
-        raise ConsumptionError("HORDE_TRANSPORT_UNREACHABLE") from exc
-    except (TimeoutError, ValueError, UnicodeDecodeError) as exc:
-        raise ConsumptionError("HORDE_NETWORK_OR_JSON_FAILED") from exc
+    raise ConsumptionError("KEY_GATEWAY_REQUIRED__HORDE_DIRECT_PROVIDER_DISABLED")
 
 
 def _public_prompt(question: str) -> str:
@@ -141,6 +98,19 @@ def query_public(question: str = DEFAULT_PUBLIC_QUESTION, *,
         "auto_training_allowed": False,
     }
     if not execute:
+        return base
+    if transport is _http:
+        cards={"What single observation would most reduce uncertainty?":"uncertainty",
+               "What would a reasonable person who disagrees examine first?":"counterexample",
+               "Where is the first point where lineage becomes uncertain?":"lineage",
+               "Which assumption would change the reading most if it were false?":"assumption"}
+        card=cards.get(question)
+        base.update(status="KEY_GATEWAY_REQUIRED__NO_NETWORK",source="KEY_REQUEST_ONLY",
+                    failure_class=None,provider_free_no_account_documented=True,
+                    key_request={"organ":"AURA","route":"external-research","card_id":card,
+                                 "central_repository":"Hawkar-usls/Janus-Demiurge",
+                                 "workflow":"key-universal-gateway-r34.yml","paid_budget":0,
+                                 "status":"READY_FOR_CENTRAL_DISPATCH" if card else "HOLD_CARD_NOT_ADMITTED"})
         return base
     params = {"max_length": 64, "max_context_length": 256, "n": 1}
     payload = {"prompt": prompt, "params": params, "nsfw": False}

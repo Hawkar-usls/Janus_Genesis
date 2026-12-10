@@ -161,6 +161,9 @@ def receipt_path(home: Path, inquiry: dict) -> Path:
 
 def attest_receipt(home: Path, *, evidence_loader: Callable = load_aura_evidence) -> dict:
     """Offline recheck of the source-bound chain, not proof the API was genuine."""
+    if transport is request_free_provider:
+        return {"status":"KEY_GATEWAY_REQUIRED__NO_NETWORK","live_response_observed":False,
+                "paid_fallback":False,"key_route":"GOLEM/free-federation","training_admitted":False}
     evidence = evidence_loader(home)
     inquiry = challenge(evidence)
     path = receipt_path(home, inquiry)

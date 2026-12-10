@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       execute:
-        description: 'Explicitly call previously configured FREE-PLAN APIs (no paid fallback)'
+        description: 'Prepare central KEY request; direct provider calls disabled'
         type: boolean
         default: false
         required: true
@@ -68,20 +68,10 @@ jobs:
         run: |
           python _code/tools/golem_free_federation.py \
             --home-root _state/state/habitat_cloud_home
-      - name: Explicitly query only configured free-plan providers
+      - name: Request central KEY route without provider credentials
         id: golem_call
         if: ${{ inputs.execute }}
         continue-on-error: true
-        env:
-          JANUS_GOLEM_FREE_ENABLED: '1'
-          JANUS_GOLEM_OPENROUTER_TOKEN: ${{ secrets.JANUS_GOLEM_OPENROUTER_TOKEN }}
-          JANUS_GOLEM_GROQ_TOKEN: ${{ secrets.JANUS_GOLEM_GROQ_TOKEN }}
-          JANUS_GOLEM_GROQ_FREE_PLAN: ${{ vars.JANUS_GOLEM_GROQ_FREE_PLAN }}
-          JANUS_GOLEM_GEMINI_TOKEN: ${{ secrets.JANUS_GOLEM_GEMINI_TOKEN }}
-          JANUS_GOLEM_GEMINI_FREE_PLAN: ${{ vars.JANUS_GOLEM_GEMINI_FREE_PLAN }}
-          JANUS_GOLEM_CLOUDFLARE_TOKEN: ${{ secrets.JANUS_GOLEM_CLOUDFLARE_TOKEN }}
-          JANUS_GOLEM_CLOUDFLARE_ACCOUNT_ID: ${{ vars.JANUS_GOLEM_CLOUDFLARE_ACCOUNT_ID }}
-          JANUS_GOLEM_CLOUDFLARE_FREE_PLAN: ${{ vars.JANUS_GOLEM_CLOUDFLARE_FREE_PLAN }}
         run: |
           set -euo pipefail
           python _code/tools/golem_free_federation.py \

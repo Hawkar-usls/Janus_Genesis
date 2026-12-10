@@ -1,0 +1,20 @@
+name: GENESIS KEY R3.4 consumer egress boundary
+on:
+  push:
+    branches: ['feature/key-r34-golem-egress']
+  pull_request:
+    paths: ['tools/golem_free_federation.py','tools/golem_ai_horde_anonymous.py','tools/janus_corpus_aura_golem_live.py','janus_genesis.py','tests/test_key_r34_consumer.py']
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v tests.test_key_r34_consumer tests.test_golem_free_federation tests.test_golem_ai_horde_anonymous tests.test_janus_corpus_aura_golem_live

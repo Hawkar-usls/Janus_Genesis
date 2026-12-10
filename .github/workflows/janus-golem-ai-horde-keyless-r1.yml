@@ -32,7 +32,7 @@ jobs:
           python -m unittest -v tests.test_golem_ai_horde_anonymous
           python tools/golem_ai_horde_anonymous.py
 
-  one-public-anonymous-canary:
+  central-request-contract:
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     needs: offline-contract
@@ -43,20 +43,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      # Availability must not be reported as success after HTTP 403 or timeout.
-      # The always() artifact step below preserves sanitized failure evidence.
-      - name: Submit one public text job; require an actual model answer
-        env:
-          PYTHONDONTWRITEBYTECODE: '1'
+      - name: Verify request-only mode, never call anonymous provider from Genesis
         run: |
-          python tools/golem_ai_horde_anonymous.py --execute-public-demo \
-            --require-real-answer \
-            --out "$RUNNER_TEMP/golem-horde-anonymous-public-r1.json"
-      - name: Preserve real status including outage or timeout
-        if: ${{ always() }}
-        uses: actions/upload-artifact@v4
+          python tools/golem_ai_horde_anonymous.py --execute-public-demo --out "$RUNNER_TEMP/key-request.json"
+          python -c 'import json,os;d=json.load(open(os.environ["RUNNER_TEMP"]+"/key-request.json"));assert d["status"]=="KEY_GATEWAY_REQUIRED__NO_NETWORK" and d["attempts"]==0 and d["key_request"]["card_id"]=="uncertainty"'
+      - uses: actions/upload-artifact@v4
         with:
-          name: janus-horde-r1-public-observation
-          path: ${{ runner.temp }}/golem-horde-anonymous-public-r1.json
-          if-no-files-found: warn
-          retention-days: 14
+          name: key-request-no-network
+          path: ${{ runner.temp }}/key-request.json
