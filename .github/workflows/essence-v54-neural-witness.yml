@@ -192,6 +192,13 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install --disable-pip-version-check --no-cache-dir transformers==4.48.3 peft==0.13.2 safetensors==0.5.3
+      - name: TERMINAL ESSENCE runner witness start
+        if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+        continue-on-error: true
+        uses: Hawkar-usls/Janus-Demiurge/.github/actions/terminal-runner-witness@a635df64fcaba2c3a8a09375d7b69a227400714c
+        with:
+          slot: run-real-receiver-neural-inference
+          phase: start
       - name: Run real inherited Qwen inference in Genesis without mutation authority
         run: |
           python code/tools/essence_v54_neural_witness.py consume \
@@ -214,6 +221,14 @@ jobs:
           path: runtime/essence/v54/receipt.json
           retention-days: 90
           if-no-files-found: error
+
+      - name: TERMINAL ESSENCE runner witness end
+        if: github.ref == 'refs/heads/main' && github.event.repository.private == false && always()
+        continue-on-error: true
+        uses: Hawkar-usls/Janus-Demiurge/.github/actions/terminal-runner-witness@a635df64fcaba2c3a8a09375d7b69a227400714c
+        with:
+          slot: run-real-receiver-neural-inference
+          phase: end
 
   persist-receiver-ack-on-own-data-branch:
     needs: [inspect-producer-shadow-generation,run-real-receiver-neural-inference]
