@@ -1,0 +1,182 @@
+{
+  "accepted_local_generations": 1,
+  "claim_ceiling": "Single existing Ocean workflow; G2/G3 same-machine paired controls, reused validation, historical metadata task, no independent EGO/SNAP/MAAT/NIMB admission or CONDUCTOR linkage.",
+  "final_holdout": {
+    "initial": {
+      "accuracy": 0.175258,
+      "log_loss": 3.316968,
+      "multiclass_brier": 0.959726,
+      "n": 194,
+      "top3": 0.860825
+    },
+    "non_neural_baselines": {
+      "copy_last_accuracy": 0.865979,
+      "majority_accuracy": 0.927835,
+      "majority_label": 30,
+      "markov_accuracy": 0.917526
+    },
+    "selected": {
+      "accuracy": 0.92268,
+      "log_loss": 0.58563,
+      "multiclass_brier": 0.144055,
+      "n": 194,
+      "top3": 0.953608
+    }
+  },
+  "generation_attempts": 2,
+  "generations": [
+    {
+      "accepted_for_local_research_only": true,
+      "candidate_tensor_sha256": "0633b0caf3d315804c0616c6757cba0bf672141ef5c62030e6fb5f02f6a721dd",
+      "checkpoint_sha256": "0b1eb655bc401f579c8dff8adab6fd29bff875c4489f4dc1ef4e2db2b2946e6e",
+      "distributed_matrix": true,
+      "generation": 1,
+      "gradient_observation": {
+        "status": "ORIGINAL_MATRIX_GRADIENT_NORMS_UNAVAILABLE"
+      },
+      "parent_receipt_sha256": null,
+      "parent_tensor_sha256": "7b817ff08de02b66b7b489cc7174d9b366b6a85e35cd5fc5aa744e72c93df773",
+      "receipt_sha256": "fb5208bddea9f22cc5a8e302ca537e07711b6f2fcdf8fb97af97cb1c7a612977",
+      "reset_tensor_sha256": "7b817ff08de02b66b7b489cc7174d9b366b6a85e35cd5fc5aa744e72c93df773",
+      "same_budget_reset_control": false,
+      "status": "LOCAL_VALIDATION_ACCEPTED",
+      "validation": {
+        "candidate": {
+          "accuracy": 0.663212,
+          "log_loss": 1.814541,
+          "multiclass_brier": 0.519101,
+          "n": 193,
+          "top3": 0.777202
+        },
+        "parent": {
+          "accuracy": 0.300518,
+          "log_loss": 3.329262,
+          "multiclass_brier": 0.960314,
+          "n": 193,
+          "top3": 0.668394
+        },
+        "reset": {
+          "accuracy": 0.300518,
+          "log_loss": 3.329262,
+          "multiclass_brier": 0.960314,
+          "n": 193,
+          "top3": 0.668394
+        }
+      }
+    },
+    {
+      "accepted_for_local_research_only": false,
+      "candidate_tensor_sha256": "253a4f0412fc1055d4cbeb7aea1ac437e76f521c68193d2ff56806c25649629e",
+      "distributed_matrix": false,
+      "generation": 2,
+      "gradient_observation": {
+        "adaptive": [
+          {
+            "anchors": 240,
+            "gradient_norm_max": 6.45340633392334,
+            "gradient_norm_min": 1.0491806268692017,
+            "steps": 60,
+            "weight_digest": "b132d3fa0f6107d92df52a1386870a7a03cadd1c3a7e8883039508399a5c2b99",
+            "worker_id": 0
+          },
+          {
+            "anchors": 240,
+            "gradient_norm_max": 5.180488586425781,
+            "gradient_norm_min": 0.9448044300079346,
+            "steps": 60,
+            "weight_digest": "268dfcf35de240896ba780e4509fd394076dd0a562b9abfe2a8743206eef1833",
+            "worker_id": 1
+          },
+          {
+            "anchors": 240,
+            "gradient_norm_max": 4.527805805206299,
+            "gradient_norm_min": 1.3332351446151733,
+            "steps": 60,
+            "weight_digest": "93774a865ec384157aada600d7bdd0d90633b0b3c45bf15347f95d10b6d4680e",
+            "worker_id": 2
+          },
+          {
+            "anchors": 239,
+            "gradient_norm_max": 5.4894232749938965,
+            "gradient_norm_min": 1.2109146118164062,
+            "steps": 60,
+            "weight_digest": "3f7b0b6e466dd1155661e722be31fbb5ec6da24db768e4cf400f68d6675d41c4",
+            "worker_id": 3
+          }
+        ],
+        "reset": [
+          {
+            "anchors": 240,
+            "gradient_norm_max": 3.2035610675811768,
+            "gradient_norm_min": 1.1180574893951416,
+            "steps": 60,
+            "weight_digest": "be599003954cac41967c4d3c7054909feff0457429ddfcc5bc2a6c020a80be63",
+            "worker_id": 0
+          },
+          {
+            "anchors": 240,
+            "gradient_norm_max": 4.401922702789307,
+            "gradient_norm_min": 0.9444150328636169,
+            "steps": 60,
+            "weight_digest": "c73d4d3c701c07c4e7152c8acb31161e94506870a532afa231d1857119209567",
+            "worker_id": 1
+          },
+          {
+            "anchors": 240,
+            "gradient_norm_max": 4.252415657043457,
+            "gradient_norm_min": 1.1393778324127197,
+            "steps": 60,
+            "weight_digest": "bfbf5710594690a2bff491fc6be75310afd76d424dbd46b753a0484cc636247c",
+            "worker_id": 2
+          },
+          {
+            "anchors": 239,
+            "gradient_norm_max": 4.154075622558594,
+            "gradient_norm_min": 0.8189114928245544,
+            "steps": 60,
+            "weight_digest": "3eb40951ca1bed95b084905c91d5c18ffe1df8680c0abc42ca15369223d11fe9",
+            "worker_id": 3
+          }
+        ],
+        "status": "LOCAL_MEASUREMENTS_ONLY"
+      },
+      "parent_receipt_sha256": "fb5208bddea9f22cc5a8e302ca537e07711b6f2fcdf8fb97af97cb1c7a612977",
+      "parent_tensor_sha256": "0633b0caf3d315804c0616c6757cba0bf672141ef5c62030e6fb5f02f6a721dd",
+      "receipt_sha256": "f886ed81d097bc288c012dc857796ab6ba859eeec0ce453d0a5c31d40ad7c778",
+      "reset_tensor_sha256": "bb9620496c7afdec1a66e72ef56ccf42fddd6b711b5e323b8d505b2e2822bb63",
+      "same_budget_reset_control": true,
+      "status": "HOLD_LOCAL_VALIDATION",
+      "validation": {
+        "candidate": {
+          "accuracy": 0.663212,
+          "log_loss": 1.801108,
+          "multiclass_brier": 0.517251,
+          "n": 193,
+          "top3": 0.756477
+        },
+        "parent": {
+          "accuracy": 0.663212,
+          "log_loss": 1.814541,
+          "multiclass_brier": 0.519101,
+          "n": 193,
+          "top3": 0.777202
+        },
+        "reset": {
+          "accuracy": 0.689119,
+          "log_loss": 1.316821,
+          "multiclass_brier": 0.430663,
+          "n": 193,
+          "top3": 0.766839
+        }
+      }
+    }
+  ],
+  "morgan_status": "UNKNOWN",
+  "native_organ_admission": false,
+  "production_promotion": false,
+  "run_id": "48758456542",
+  "schema": "janus.river.heredity.r11.v1",
+  "snapshot_sha256": "ea8456af9bc69dd06ded0abe10222a26af58bfb23801b87ba5dc14ee875fa9b2",
+  "source_head": "73adbe4d5422703658927fc44f4f5929794fe0e4",
+  "status": "HOLD_INCOMPLETE_LOCAL_CHAIN"
+}
