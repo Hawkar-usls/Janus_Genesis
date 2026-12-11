@@ -1,0 +1,64 @@
+name: OSIRIS CROFT DQN inspection pilot
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/osiris_dqn_inspection_r1.py'
+      - '.github/workflows/osiris-croft-dqn-r1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: osiris-croft-dqn-r1
+  cancel-in-progress: false
+jobs:
+  inspection:
+    if: github.repository == 'Hawkar-usls/Janus_Genesis' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 419e1e2d2dfb9c9e570fe84e39812310d99c7234
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            /scout_swarm/outbox/runs/48772352663/OSIRIS_REASSEMBLY_RECEIPT.json
+            /scout_swarm/outbox/runs/48816547406/OSIRIS_REASSEMBLY_RECEIPT.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-meta-registry
+          ref: 88e8c28429ceea2df1037c80308d083413423eb3
+          path: _registry
+          persist-credentials: false
+          sparse-checkout: |
+            /data/JANUS-CROFT-GENESIS-DEMIURGE-OSIRIS-REASSEMBLY-R1-2026-12-11-v1.0.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU neural runtime
+        run: python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Inspect pinned public inventory and train bounded DQN policies
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          set -eu
+          test "$(git -C _demiurge rev-parse HEAD)" = 419e1e2d2dfb9c9e570fe84e39812310d99c7234
+          test "$(git -C _registry rev-parse HEAD)" = 88e8c28429ceea2df1037c80308d083413423eb3
+          python -m py_compile tools/osiris_dqn_inspection_r1.py
+          python tools/osiris_dqn_inspection_r1.py --demiurge _demiurge --registry _registry --out "$RUNNER_TEMP/osiris-dqn"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osiris-croft-dqn-${{ github.run_id }}
+          path: ${{ runner.temp }}/osiris-dqn/
+          retention-days: 14
+          if-no-files-found: warn
