@@ -69,7 +69,7 @@ jobs:
           test ! -d research/nimb_neural_population
           test ! -d janus_model/checkpoints
           python -c 'import torch; assert torch.__version__ == "2.6.0+cpu" and torch.version.cuda is None'
-          python -m janus_model.extensions.nimb_river_custody --verify-only --root ../.. | tee "$GITHUB_WORKSPACE/osiris-restoration.log"
+          python -m janus_model.extensions.nimb_river_custody --verify-only --root ../../.. | tee "$GITHUB_WORKSPACE/osiris-restoration.log"
           python - <<'PY'
           import json, os, hashlib
           from pathlib import Path
