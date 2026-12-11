@@ -1,0 +1,71 @@
+name: OSIRIS R2A native neural link replay
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/osiris_neural_native_link_r2a.py'
+      - '.github/workflows/osiris-neural-native-link-r2a.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: osiris-neural-native-link-r2a
+  cancel-in-progress: false
+jobs:
+  native-link-replay:
+    if: github.repository == 'Hawkar-usls/Janus_Genesis' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: beetle-memory
+          path: _inbox
+          persist-credentials: false
+          sparse-checkout: |
+            /data/beetle-inbox/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: beetle-state
+          path: _producer
+          persist-credentials: false
+          sparse-checkout: |
+            /data/beetle-state/mirrors/Hawkar-usls__Janus_Genesis/delivery.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: janus/habitat-cloud-state
+          path: _home
+          persist-credentials: false
+          sparse-checkout: |
+            /state/habitat_cloud_home/memory/beetle/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU neural runtime
+        run: python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Replay genuine ACKed data using original Genesis handler
+        env:
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          set -eu
+          python -m py_compile tools/osiris_neural_native_link_r2a.py
+          python tools/osiris_neural_native_link_r2a.py --inbox _inbox --producer _producer --home _home --out "$RUNNER_TEMP/osiris-r2a"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osiris-native-link-r2a-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/osiris-r2a/*.json
+            ${{ runner.temp }}/osiris-r2a/*.pt
+            ${{ runner.temp }}/osiris-r2a/*.html
+            ${{ runner.temp }}/osiris-r2a/*/receipt.json
+          if-no-files-found: warn
+          retention-days: 14
