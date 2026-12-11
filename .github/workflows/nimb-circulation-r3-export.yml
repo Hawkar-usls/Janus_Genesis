@@ -42,29 +42,9 @@ jobs:
       - name: Checkout exact durable GENESIS recovery copy
         uses: actions/checkout@v4
         with:
-          ref: 38133ea933ebe17e2b407a846ed6da969f38349e
+          ref: 38c0f810cba64cd8c3f5b7cffce34d5314a934d3
           path: survivor
           sparse-checkout: research/nimb_neural_population/river-r12a/48758456542
-          persist-credentials: false
-      - name: Checkout only pinned original native evaluator code
-        uses: actions/checkout@v4
-        with:
-          repository: Hawkar-usls/Janus-Demiurge
-          ref: dc366f61da871c9293ef736a1e720c532d76bc5e
-          path: evaluator
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /janus_model/__init__.py
-            /janus_model/model.py
-            /janus_model/checkpoint_admission.py
-            /janus_model/extensions/__init__.py
-            /janus_model/extensions/native_continuity.py
-            /janus_model/extensions/native_portable.py
-            /janus_model/extensions/nimb_river_custody.py
-            /experiments/__init__.py
-            /experiments/ocean_transformer/__init__.py
-            /experiments/ocean_transformer/meta_next_train.py
-            /experiments/ocean_transformer/ocean_r3_registry_bridge.py
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -72,21 +52,28 @@ jobs:
       - name: Install same native CPU evaluator dependency
         run: python -m pip install --disable-pip-version-check 'torch==2.6.0+cpu' --index-url https://download.pytorch.org/whl/cpu
       - name: Restore previously learned River research ability from GENESIS alone
-        working-directory: evaluator
+        working-directory: survivor/research/nimb_neural_population/river-r12a/48758456542/recovery-code
         env:
           PYTHONNOUSERSITE: '1'
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = dc366f61da871c9293ef736a1e720c532d76bc5e
-          test "$(git -C ../survivor rev-parse HEAD)" = 38133ea933ebe17e2b407a846ed6da969f38349e
+          test "$(git rev-parse HEAD)" = 38c0f810cba64cd8c3f5b7cffce34d5314a934d3
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          m=json.loads(Path('RECOVERY_CODE_PROVENANCE.json').read_text())
+          assert m['source_commit']=='dc366f61da871c9293ef736a1e720c532d76bc5e'
+          for row in m['files']:
+              assert subprocess.check_output(['git','hash-object',row['path']],text=True).strip()==row['git_blob']
+          PY
           test ! -d research/nimb_neural_population
           test ! -d janus_model/checkpoints
           python -c 'import torch; assert torch.__version__ == "2.6.0+cpu" and torch.version.cuda is None'
-          python -m janus_model.extensions.nimb_river_custody --verify-only --root ../survivor/research/nimb_neural_population | tee ../osiris-restoration.log
+          python -m janus_model.extensions.nimb_river_custody --verify-only --root ../.. | tee "$GITHUB_WORKSPACE/osiris-restoration.log"
           python - <<'PY'
           import json, os, hashlib
           from pathlib import Path
-          line = Path('../osiris-restoration.log').read_text().splitlines()[-1]
+          line = (Path(os.environ['GITHUB_WORKSPACE'])/'osiris-restoration.log').read_text().splitlines()[-1]
           assert line.startswith('NIMB_RIVER_CUSTODY=')
           m = json.loads(line.split('=',1)[1])
           assert m['restored_validation']['n'] == 193
@@ -94,14 +81,14 @@ jobs:
           assert m['production_promotion'] is False and m['native_admission'] is False
           r = {'schema':'janus.osiris.r12.clean_restore.v1','run_id':os.environ['GITHUB_RUN_ID'],
                'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'workflow_head':os.environ['GITHUB_SHA'],
-               'recovery_source':'Hawkar-usls/Janus_Genesis@38133ea933ebe17e2b407a846ed6da969f38349e',
+               'recovery_source':'Hawkar-usls/Janus_Genesis@38c0f810cba64cd8c3f5b7cffce34d5314a934d3',
                'evaluator_source':'Hawkar-usls/Janus-Demiurge@dc366f61da871c9293ef736a1e720c532d76bc5e',
-               'original_payload_archive_used':False,'cache_restore_used':False,'external_ai_calls':0,
+               'original_payload_archive_used':False,'original_demiurge_repository_accessed':False,'cache_restore_used':False,'external_ai_calls':0,
                'restored_validation':m['restored_validation'],'tensor_sha256':m['tensor_sha256'],
                'scope':'EXACT_PRIOR_RESEARCH_VALIDATION_REPLAY_NOT_NEW_GENERALIZATION',
                'status':'RESEARCH_ABILITY_RESTORED','production_promotion':False,'gs_delta':0}
           r['receipt_sha256']=hashlib.sha256(json.dumps(r,sort_keys=True,separators=(',',':')).encode()).hexdigest()
-          Path('../osiris-r12-receipt.json').write_text(json.dumps(r,sort_keys=True,indent=2)+'\n')
+          (Path(os.environ['GITHUB_WORKSPACE'])/'osiris-r12-receipt.json').write_text(json.dumps(r,sort_keys=True,indent=2)+'\n')
           print('OSIRIS_R12_RESEARCH_ABILITY_RESTORED')
           PY
       - uses: actions/upload-artifact@v4
