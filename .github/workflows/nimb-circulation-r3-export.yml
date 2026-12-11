@@ -169,3 +169,110 @@ jobs:
           path: osiris-r12-receipt.json
           retention-days: 30
           if-no-files-found: error
+
+  osiris-r14-learning-pilot:
+    needs: osiris-r12-restore
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 38c0f810cba64cd8c3f5b7cffce34d5314a934d3
+          path: survivor
+          sparse-checkout: research/nimb_neural_population/river-r12a/48758456542
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned CPU runtime
+        run: python -m pip install --disable-pip-version-check 'torch==2.6.0+cpu' --index-url https://download.pytorch.org/whl/cpu
+      - name: Read bounded immutable public chronology
+        run: |
+          set -euo pipefail
+          git init -q "$RUNNER_TEMP/registry"
+          git -C "$RUNNER_TEMP/registry" fetch -q --depth=250 --filter=blob:none https://github.com/Hawkar-usls/janus-meta-registry.git 6c5e48ff7ca197e0e569b8cb128dd30e1996ae19
+          git -C "$RUNNER_TEMP/registry" merge-base --is-ancestor 73adbe4d5422703658927fc44f4f5929794fe0e4 FETCH_HEAD
+          git -C "$RUNNER_TEMP/registry" log --first-parent --diff-filter=A --format='%x1e%H%x1f%cI' --name-only 73adbe4d5422703658927fc44f4f5929794fe0e4..FETCH_HEAD -- '*.json' > "$RUNNER_TEMP/new-events.txt"
+      - name: Run preregistered matched research-only neural learning
+        working-directory: survivor/research/nimb_neural_population/river-r12a/48758456542/recovery-code
+        env:
+          PYTHONNOUSERSITE: '1'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,random,statistics
+          from pathlib import Path
+          import torch
+          import torch.nn.functional as F
+          from janus_model.extensions import nimb_river_custody as n
+          from experiments.ocean_transformer import meta_next_train as o
+          assert torch.__version__ == '2.6.0+cpu'
+          src=Path('..')
+          baseline=n.verify({name:src/name for name in n.NAMES})
+          old=json.loads((src/'snapshot.json').read_bytes())
+          history=json.loads((src/'heredity.json').read_bytes())
+          assert old['source_head']=='73adbe4d5422703658927fc44f4f5929794fe0e4'
+          g2=history['generations'][1]
+          assert g2['receipt_sha256']==n.REJECTED and not g2['accepted_for_local_research_only']
+          assert max(x['gradient_norm_max'] for x in g2['gradient_observation']['adaptive'])>1.
+          checkpoint=torch.load(src/'weights.pt',map_location='cpu',weights_only=True)
+          parent=checkpoint['state']
+          assert o.tensor_digest(parent)==n.TENSOR
+          oldseq,_,val,test=o.split(old)
+          labels=old['labels']; c=len(labels); mapping={label:i for i,label in enumerate(labels)}
+          assert 'OTHER' in mapping
+          events=[]
+          for block in (Path(os.environ['RUNNER_TEMP'])/'new-events.txt').read_text().split(chr(30)):
+              if not block.strip(): continue
+              lines=block.strip().splitlines()
+              commit,stamp=lines[0].split(chr(31))
+              paths=sorted(set(p.strip() for p in lines[1:] if p.strip().lower().endswith('.json') and o.chronology_allowed(p.strip()) and 'OSIRIS' not in p.upper() and 'TARDIGRADE' not in p.upper()))
+              if paths:
+                  events.append({'commit':commit,'category':o.classify(paths[0])})
+          events.reverse()
+          assert len({e['commit'] for e in events})==len(events)
+          assert not ({e['commit'] for e in old['events']} & {e['commit'] for e in events})
+          seq=oldseq+[mapping.get(e['category'],mapping['OTHER']) for e in events]
+          start=len(oldseq); cut=start+len(events)//2
+          train=list(range(start,cut)); held=list(range(cut+o.CONTEXT,len(seq)))
+          result={'schema':'janus.osiris.r14.matched_learning_pilot.v1','run_id':os.environ['GITHUB_RUN_ID'],'head':os.environ['GITHUB_SHA'],'registry_head':'6c5e48ff7ca197e0e569b8cb128dd30e1996ae19','parent_tensor':n.TENSOR,'rejected_experience_receipt':n.REJECTED,'events':events,'train_n':len(train),'held_n':len(held),'scope':'ONE_CHRONOLOGICAL_TASK_MANUAL_HEURISTIC_RESEARCH_ONLY','production_promotion':False,'gs_delta':0}
+          if min(len(train),len(held))<16:
+              result['status']='HOLD_INSUFFICIENT_NEW_EVENTS'
+          else:
+              def model():
+                  m=o.make_model();m.load_state_dict(parent,strict=True);return m
+              def score(m):
+                  return {'new':o.metrics(o.model_logits(m,seq,held),seq,held,c),'old_validation':o.metrics(o.model_logits(m,oldseq,val),oldseq,val,c),'old_test':o.metrics(o.model_logits(m,oldseq,test),oldseq,test,c)}
+              frozen=score(model())
+              assert frozen['old_validation']==baseline['restored_validation']
+              rows=[]
+              for seed in (14001,14002,14003):
+                  rng=random.Random(seed); batches=[rng.choices(train,k=32) for _ in range(60)]
+                  row={'seed':seed,'batch_sha256':hashlib.sha256(json.dumps(batches).encode()).hexdigest()}
+                  for arm,lr in (('standard',.004),('experience',.002)):
+                      m=model();opt=torch.optim.AdamW(m.parameters(),lr=lr)
+                      for ids in batches:
+                          x,y=o.inputs(seq,ids);m.train();opt.zero_grad(set_to_none=True)
+                          loss=F.cross_entropy(m(x)[0][:,-1,:c],y)
+                          assert bool(torch.isfinite(loss));loss.backward()
+                          torch.nn.utils.clip_grad_norm_(m.parameters(),1.,error_if_nonfinite=True);opt.step()
+                      digest=o.tensor_digest(m.state_dict());assert digest!=n.TENSOR
+                      row[arm]={'learning_rate':lr,'tensor_sha256':digest,'scores':score(m)}
+                  rows.append(row)
+              mean=lambda arm:statistics.mean(row[arm]['scores']['new']['log_loss'] for row in rows)
+              retain=all(row['experience']['scores'][k]['accuracy']>=frozen[k]['accuracy'] and row['experience']['scores'][k]['log_loss']<=frozen[k]['log_loss'] for row in rows for k in ('old_validation','old_test'))
+              positive=mean('experience')<min(mean('standard'),frozen['new']['log_loss']) and retain
+              result.update({'status':'PILOT_CRITERIA_MET' if positive else 'PILOT_CRITERIA_NOT_MET','frozen':frozen,'rows':rows,'mean_held_log_loss':{'standard':mean('standard'),'experience':mean('experience')},'retention_pass':retain,'independent_task_families':1,'training_label_admitted':False})
+          assert o.tensor_digest(parent)==n.TENSOR
+          result['receipt_sha256']=hashlib.sha256(json.dumps(result,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+          (Path(os.environ['GITHUB_WORKSPACE'])/'osiris-r14-pilot.json').write_text(json.dumps(result,indent=2,sort_keys=True)+'\n')
+          print('OSIRIS_R14_PILOT='+json.dumps({k:v for k,v in result.items() if k!='events'},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osiris-r14-paired-learning-pilot
+          path: osiris-r14-pilot.json
+          if-no-files-found: error
+          retention-days: 30
