@@ -91,6 +91,78 @@ jobs:
           (Path(os.environ['GITHUB_WORKSPACE'])/'osiris-r12-receipt.json').write_text(json.dumps(r,sort_keys=True,indent=2)+'\n')
           print('OSIRIS_R12_RESEARCH_ABILITY_RESTORED')
           PY
+      - name: OSIRIS R1.3 controlled-copy fault and functional recovery exam
+        working-directory: survivor/research/nimb_neural_population/river-r12a/48758456542/recovery-code
+        env:
+          PYTHONNOUSERSITE: '1'
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, os, shutil, tempfile
+          from pathlib import Path
+          from janus_model.extensions import nimb_river_custody as n
+          source = Path('..').resolve()
+          names = ('weights.pt','snapshot.json','heredity.json')
+          paths = {name: source/name for name in names}
+          original = n.verify(paths)
+          original_hashes = {name:n.filehash(p) for name,p in paths.items()}
+          assert original['restored_validation']['n'] == 193
+          assert original['restored_validation']['accuracy'] == 0.663212
+          def bad_weight(p):
+              data = bytearray(p.read_bytes())
+              data[len(data)//2] ^= 1
+              p.write_bytes(data)
+          def bad_receipt(p):
+              obj = json.loads(p.read_bytes())
+              obj['generations'][0]['receipt_sha256'] = '0'*64
+              p.write_text(json.dumps(obj))
+          faults = (
+              ('WEIGHT_BYTE_CORRUPTION','weights.pt',bad_weight,'SOURCE_BYTES'),
+              ('WEIGHT_MISSING','weights.pt',lambda p:p.unlink(),'FILE_BOUND'),
+              ('LINEAGE_RECEIPT_CORRUPTION','heredity.json',bad_receipt,'RECEIPT_HASH'),
+          )
+          rows=[]
+          with tempfile.TemporaryDirectory(prefix='osiris-r13-copy-') as tmp:
+              for label, target, damage, expected in faults:
+                  copy = Path(tmp)/label
+                  copy.mkdir()
+                  for name,p in paths.items():
+                      shutil.copyfile(p,copy/name)
+                  copies = {name:copy/name for name in names}
+                  damage(copies[target])
+                  try:
+                      n.verify(copies)
+                  except ValueError as exc:
+                      assert str(exc) == expected, (label,str(exc))
+                  else:
+                      raise AssertionError('CORRUPTED_COPY_ADMITTED:'+label)
+                  for name,p in paths.items():
+                      shutil.copyfile(p,copies[name])
+                  recovered=n.verify(copies)
+                  assert recovered == original
+                  assert {name:n.filehash(p) for name,p in copies.items()} == original_hashes
+                  rows.append({'fault':label,'rejected_before_weight_load':True,
+                               'expected_gate':expected,'restored_validation':recovered['restored_validation'],
+                               'tensor_sha256':recovered['tensor_sha256'],'delta_accuracy':0.0,
+                               'byte_exact_recovery':True})
+          assert {name:n.filehash(p) for name,p in paths.items()} == original_hashes
+          result={'schema':'janus.osiris.r13.controlled_copy_exam.v1',
+                  'run_id':os.environ['GITHUB_RUN_ID'],'head':os.environ['GITHUB_SHA'],
+                  'prior_validation':original['restored_validation'],'faults':rows,
+                  'faults_passed':len(rows),'faults_expected':len(faults),
+                  'source_unchanged':True,'production_mutated':False,'external_ai_calls':0,
+                  'scope':'BOUNDED_RECOVERY_COPY_HISTORICAL_VALIDATION_ONLY',
+                  'new_generalization':False,'antifragility_proven':False,'gs_delta':0}
+          result['receipt_sha256']=hashlib.sha256(json.dumps(result,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+          (Path(os.environ['GITHUB_WORKSPACE'])/'osiris-r13-receipt.json').write_text(json.dumps(result,sort_keys=True,indent=2)+'\n')
+          print('OSIRIS_R13_COPY_FAULT_EXAM=3/3')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osiris-r13-controlled-copy-exam
+          path: osiris-r13-receipt.json
+          retention-days: 30
+          if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
           name: osiris-r12-clean-restore
