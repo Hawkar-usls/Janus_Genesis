@@ -1,0 +1,1881 @@
+{
+  "batch_id": "f7424e32e6e30827dde5",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "760fc61058be1282885c7fbb",
+      "context_id": "f2a1eb18ba39ab5aa057ebb8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "efbb2f3896137d7b1553e9c3c41ecd89e4a9b8521d29db7da58ea18458b7ad21",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This dataset provides the frozen input data, executable analysis code, exact numerical results, verification tests, and figures supporting the study &ldquo;Beyond specification agreement: exact joint robustness frontiers for bibliometric claims.&rdquo; The dataset contains 512,161 candidate work&ndash;marker associations representing 448,362 distinct works published between 1960 and 2025. It extends an earlier molecular-marker bibliometric measurement audit by incorporating previously excluded candidate works and evaluating structured perturbations of the frozen eligibility decisions. The framework computes exact joint robustness frontiers for classification edits and candidate-work admission under five edit models and three rational effect thresholds (0, 0.5, and 1 percentage points). The release includes 270 model&ndash;threshold frontiers, 4,389 frontier-step records, explicit deletion-only failure certificates, recovered candidate-generation dictionaries, and portable numerical verification procedures. Files FrozenFrontier_Zenodo_v1.2.0.zip: frozen input data, analysis code, numerical results, provenance records, and figures. FrozenFrontier_v1.2.0_FullReplay_Validation_v1.0.0.zip: self-contained validation workflow with the unchanged reproduction archive and execution instructions. FrozenFrontier_v1.2.0_Validation_Report_Linux_x86_64.zip: computational validation report documenting byte-for-byte agreement across 32 numerical and audit files and successful regeneration of nine figures in PDF and PNG formats. The validation workflow requires no access to the original bibliographic database or historical classifier. Numerical reproducibility is distinguished from environment-dependent graphical rendering. This release represents a methodological extension of the earlier molecular-marker crossover audit rather than a replacement of that dataset. The reported guarantees are conditional on the frozen corpus, specified perturbation models, and budget definitions. They do not establish semantic classification accuracy, empirical error rates, or validated dates of technological adoption. Licensing Derived data, documentation, and figures are distributed under CC BY 4.0. Software is distributed under the MIT License. OpenAlex source identifiers and metadata retain their original CC0 status. See the accompanying LICENSE.md files for component-specific terms.",
+      "tags": [
+        "Bibliometrics",
+        "Scientometrics",
+        "Robustness frontiers",
+        "Specification uncertainty",
+        "Sensitivity analysis",
+        "Fractional counting",
+        "Computational reproducibility",
+        "OpenAlex",
+        "Molecular markers"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Exact joint robustness frontiers for bibliometric claims: reproduction dataset",
+      "url": "https://zenodo.org/records/25080973"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "1f25fda3fe5f9478aa7ca6e0",
+      "context_id": "d2213c186b1e9e87fa648c32",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "ddd2845ebbcf08a4a69eb8a24f61e8a71f4463604e9dc4cf27f0851c3be58e92",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the revised research data, analytical software, source provenance, and reproducibility materials supporting the manuscript &ldquo;BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers,&rdquo; submitted to Biomedicines. About BioTranslate BioTranslate is a provenance-linked framework for integrating published extracellular vesicle (EV) molecular evidence across biological compartments, analytical platforms, and studies. The framework integrates 70,097 curated molecular records from 60 published studies spanning five molecular data types: Proteins: 10,600 records miRNAs: 2,607 records mRNAs: 39,755 records Lipids: 1,123 records DNA methylation: 16,012 records The operational protein assessment framework comprises 978 protein records, of which 952 receive substantive classifications and 26 have explicitly unresolved evidence outcomes. The revised deterministic classifier (version 2.0.0) generates all 978 outcomes without molecule-specific overrides. Contents of this release Corrected molecular master tables and framework-level integration index. Executable protein classifier and molecular query interface. Study registry, construction rules, source mappings, and correction provenance. Expanded source-audit records and reproducible audit sampling. External blood-EV repeat-identification analyses, including detectability and plasma-concentration sensitivity analyses. Statistical robustness, denominator, and abundance-sensitivity analyses. Five publication figures in PDF, SVG, and PNG formats, together with figure-generation scripts and source data. Supplementary Methods and Supplementary Workbook. Software requirements, reproduction instructions, verification records, and SHA-256 file-integrity checksums. Reproducibility The supported analysis-ready computational workflow has been successfully executed from a clean extraction of the release archive. Verification includes reconstruction of the protein classifier inputs and outputs, classifier unit tests, principal statistical analyses, and regeneration of all five publication figures. Native third-party source datasets are referenced through their original publications, repository accessions, version identifiers, and available checksums. Complete reconstruction from every original third-party source object has not been independently established. Version history This release (version 1.1) incorporates source corrections, methodological refinements, expanded auditing, additional external evaluations, and updated publication figures prepared during manuscript peer review. The original BioTranslate V1 deposit remains preserved at https://doi.org/10.5281/zenodo.21364994 . Scope and limitations BioTranslate describes cross-study molecular evidence patterns and provides rule-based suggestions for experimental follow-up. The operational classification and recommendation framework is demonstrated for proteins; the other four molecular data types provide structured evidence resources. The framework does not establish biological trafficking, clinical biomarker validity, or prospective recommendation effectiveness. Licensing Original research data and documentation are distributed under Creative Commons Attribution 4.0 International (CC BY 4.0), and original software is distributed under the MIT License, subject to the applicable third-party source terms documented within the archive.",
+      "tags": [
+        "Biomarker Translation",
+        "Multi-omics",
+        "BioTranslate",
+        "Computational Biology",
+        "Bioinformatics",
+        "Biomarker Discovery",
+        "Biomarker assessment",
+        "Evidence integration",
+        "Ovarian cancer",
+        "Data provenance",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers",
+      "url": "https://zenodo.org/records/25107252"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "cab45e84eded807bb272f81f",
+      "context_id": "80484bd774c0933259f55ee2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "b75f3ec2b1f0b3047a78fe2d74402051fdc7c90a1cdcca59242db80cf8394f07",
+      "source_published": "",
+      "source_updated": "2026-12-11T15:20:17Z",
+      "summary": "Human-in-the-loop PFC2D/PFC3D research workflow for AI agent hosts — five skills, one controlled MCP gateway, signed decisions, and explicit evidence status.",
+      "tags": [
+        "agent-plugin",
+        "calibration",
+        "itasca",
+        "mcp",
+        "numerical-simulation",
+        "particle-flow-code",
+        "pfc",
+        "pfc2d",
+        "pfc3d",
+        "provenance",
+        "reproducibility",
+        "scientific-research",
+        "scientific-visualization"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ywk20030521/pfc-scientific-research-agent",
+      "url": "https://github.com/ywk20030521/pfc-scientific-research-agent"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "a7a24d441c9dc7c3a36cf380",
+      "context_id": "33015195fa995bfcc76c5021",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "3de410f95cab690ab219e61213f52994929ec478729e8320434c788971bf3dad",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the experimental data, analysis code, figure source data, frozen classification models, and network modelling results supporting the manuscript entitled &ldquo;Chemical sensing through intrinsic collective dynamics in nanocluster networks&rdquo;. The archive includes raw electrical recordings, processed datasets, data-processing and statistical-analysis scripts, device and fabrication-batch metadata, model parameters, and figure-generation resources. Reproducibility documentation, training-data provenance checks, sensitivity analyses, and file integrity manifests are provided to facilitate independent verification of the reported results. The original frozen classification models and evaluation results are preserved separately from subsequent sensitivity analyses. For reliable transfer, the original ZIP archive (12,366,907,294 bytes) is distributed as 47 sequential binary parts. The archive can be reconstructed using the accompanying reassembly script and instructions. Individual part checksums and the SHA-256 checksum of the original archive are provided to verify data integrity and byte-for-byte reconstruction. This dataset corresponds to the initial public release of the associated study.",
+      "tags": [
+        "Nanocluster networks",
+        "Intrinsic electrical dynamics",
+        "Collective dynamics",
+        "Neuromorphic sensing",
+        "Hydrogen sensing",
+        "Palladium",
+        "Disordered networks",
+        "Chemical information decoding",
+        "Cross-device generalization",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Data and code for \"Chemical sensing through intrinsic collective dynamics in nanocluster networks\"",
+      "url": "https://zenodo.org/records/25079120"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "6bfcbe5475cfba2e093b9cf2",
+      "context_id": "4a3dad78d34d62c3dd9d6a10",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "fair data",
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "b7779e8f11c8688980640465b0a554d17300591b050dd5da2682d9d1935c0432",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Pilot dataset and reference benchmark supporting the development of AI agents for building a thermochemical heat-storage materials knowledge base. It contains material records extracted from a small corpus of peer-reviewed papers under a fixed schema, a set of bibliographic records screened against explicit inclusion criteria, and the protocols, manual reference annotation and validation workbooks used to measure how reliably the two underlying tasks &mdash; literature identification and data extraction &mdash; can be automated. The pilot benchmarks the language-model core on which such agents are built, in single-pass, schema-constrained runs; orchestration, tool use and self-verification belong to subsequent work. Every value keeps the unit used in its source publication and carries sentence-level provenance. Source article PDFs are not included (publisher copyright); the corpus is identified by DOI. Files are restricted while the associated research proposals are under evaluation. Produced at CETHIL (INSA Lyon / CNRS).",
+      "tags": [
+        "AI agents, large language models, information extraction, literature screening, benchmark, thermoche"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "TCM-BASE pilot dataset v0.1: reference benchmark for AI agents on thermochemical heat-storage literature",
+      "url": "https://zenodo.org/records/25082171"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "93921821fc8b45f840290de4",
+      "context_id": "be97964762211691c2f3243b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "1c3ebba0694264dc5bb72997de1e73f6187c333e7f8a42f6cab434ec6085367d",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "We are training Unison, a 52,142,336-parameter language model built on Smithian Fold Theory, from scratch on one Apple M3 Ultra Mac Studio using integer model arithmetic. Version 3.0 opens with ten principal findings from formal verification, native execution, memory, learning and multimodal experiments. It includes 49 audited Lean statements, reference vectors and the corrected training series through step 1,350. Across 11,059,200 processed positions, reported training cost fell from 10.375 bits per token at step 50 to 6.775 at step 1,350. Next-token accuracy rose from 9.2% to 22.5%. We will update this continuing report as training and evaluation progress.",
+      "tags": [
+        "Unison",
+        "Smithian Fold Theory",
+        "integer arithmetic",
+        "language modelling",
+        "Lean 4",
+        "Apple Metal",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unison: Smithian Fold Theory as a Computational Architecture for Exact-Integer Language Learning",
+      "url": "https://zenodo.org/records/25072119"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "4063a5f91262c28268cfe8dd",
+      "context_id": "840a7fe9fc448591d558bc21",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "61ec1fb3c09edc540e647b5d8d6f6b8a22799975bb9f667d0c5d8970fb238a58",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "Can the same arithmetic that describes a fold, its two preimages and its periodic orbits also support a trainable language model? We develop that construction from Smithian Fold Theory (SFT). We use the midpoint to encode opposing directions, preserve branch information when exact inversion matters, and use odd denominators to carry state through repeated doubling. Integer coupling supplies residual mixing and the two timescales of the learner. We follow these operations from 49 Lean declarations with empty axiom dependencies through controlled experiments in language, memory, adaptation and multimodal binding to C11 and Apple Metal. On one M3 Ultra Mac Studio we train 52,142,336 parameters from independent initialisation. The engine uses no floating-point model arithmetic, conventional learned LayerNorm, external machine-learning framework or inherited weights. At 8,601,600 processed positions, training cost has fallen from 10.375 bits per token at step 50 to 6.857 at step 1,050. An earlier run exposed a failure that simple range checks missed. We derive the correction and give the measurements by which later versions can judge it. This continuing research report will be updated as training and evaluation progress. Version 2.0 includes all five studies, the audited Lean statements, reference vectors and the corrected training series through step 1,050.",
+      "tags": [
+        "Unison",
+        "Smithian Fold Theory",
+        "integer arithmetic",
+        "language modelling",
+        "Lean 4",
+        "Apple Metal",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unison: Smithian Fold Theory as a Computational Architecture for Exact-Integer Language Learning",
+      "url": "https://zenodo.org/records/25071945"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "263bddc0403aff34b816acf3",
+      "context_id": "7944ef6f4efd5d6008d51d7b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "d8d75abed4257c00db1c23fd295d22414456c2be77f0502fea159a5a1281598a",
+      "source_published": "2026-12-05",
+      "source_updated": "",
+      "summary": "This supplementary material provides an overview of 22 Capture the Flag (CTF)-inspired learning tasks designed for cybersecurity education. Table S1 presents the task names, descriptions of the activities, visual and multimedia elements, and primary learning objectives. The tasks cover various competencies, including cryptographic reasoning, open-source intelligence (OSINT), information retrieval, visual and spatial reasoning, analytical thinking, and problem-solving. The material supports research transparency and reproducibility and provides a reference for researchers and educators interested in designing and implementing CTF-based cybersecurity learning activities.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary Material – Overview of CTF-Inspired Learning Tasks",
+      "url": "https://zenodo.org/records/24853309"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "3d0bd565d8a714c2eaf9fe33",
+      "context_id": "728f9dc5e79269045867a482",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "f1f8ed2abf4d040f254f0e3531df4935aa2fca2967a57cef07277e19cc9dda5f",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Paper, LaTeX source, audit and probe code, dataset catalog and per-dataset result files for the preprint \"Leak Rate Is Not Inflation\". README.md gives the exact commands. Abstract of the paper: In one copy of 20 Newsgroups on the Hugging Face Hub, every non-empty test text also appears in the training split. We audit 306 text-classification datasets from the Hub (1.6 million test texts against 11.8 million training texts) with exact hashing and MinHash near-duplicate search. 240 datasets leak at least one test item into training, 49 leak more than 10% of their test split, and 36 of the 90 MTEB classification configurations leak more than 1%, and 17 of those belong to MTEB's current default benchmarks, which do not use the corrected versions that exist for some tasks. The leak rate is a poor guide to how much a score changes. On 99 leaking datasets, with a classifier on sentence embeddings, the leak rate explains 11% of the variance of Δ, the gap between full-test and clean-part accuracy, while a rule that types each leak by label agreement, Δ ≈ m [f_es(1-a_clean) - f_ec a_clean], explains 78 to 79% for 1-nearest-neighbour and logistic regression. Here f_es and f_ec are the shares of test items with an exact training copy of the same or of another label, and m depends on the classifier: 1.05 [0.97, 1.29] for 1-nearest-neighbour, 0.75 [0.36, 0.93] for logistic regression on up to 5,000 training items, and 0.51 [0.05, 0.82] for MTEB's few-shot protocol, the last two falling to 0.48 and 0.16 without the most influential dataset. Near-duplicates count almost as much as exact copies for 1-nearest-neighbour (factor 0.94) and with a smaller factor for logistic regression (0.24 [0.16, 0.45]). Retraining without the copies shows that part of Δ is not caused by them: leaked items stay easier than clean ones. On the 29 MTEB datasets we probed, removing the copies changes the few-shot score (16 examples per label) by at most 2.2 points. We recommend reporting f_es, f_ec and the clean-part accuracy alongside any score.",
+      "tags": [
+        "train-test leakage",
+        "data contamination",
+        "Hugging Face",
+        "MTEB",
+        "text classification",
+        "near-duplicate detection",
+        "MinHash",
+        "benchmark evaluation",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Leak Rate Is Not Inflation: A Full-Corpus Audit of Train/Test Leakage in 306 Hugging Face Text-Classification Datasets (paper, code and results)",
+      "url": "https://zenodo.org/records/25079271"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "bec35db547a15c0756862d22",
+      "context_id": "be557ed24c47cae437aab3d1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "github_repository_search",
+      "source_context_sha256": "724edb67be58277c14525d04270710522a580b13c1c5f34f04e21a6469045fdc",
+      "source_published": "",
+      "source_updated": "2026-12-11T20:26:23Z",
+      "summary": "Doctoral research on GenAI-assisted Build, Release and Integration (BRI) engineering using PX4-Autopilot, Gazebo SITL, CI/CD, multi-agent workflows, SBOM provenance, reproducible experiments, automated testing and evidence-based release governance. Hardware-independent embedded systems case study.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "anne500/px4-bri-demo",
+      "url": "https://github.com/anne500/px4-bri-demo"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "feac478cc1cfaa4d0433dbba",
+      "context_id": "a63e861561d25e27857f8aca",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "zenodo",
+      "source_context_sha256": "ec47e9ac03c343b59f9eb6eb76307ecc3851b4c20e3ddf2261644a6122a82013",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "This research dataset documents public attribution and revision histories across 11 multilateral diplomatic statements published by the UK government between February 2025 and September 2026. It comprises 41 dated participant-related update notices, 62 named-actor references, cross-government source comparisons, and claim-specific evidentiary assessments. Particular attention is given to changes in publicly recorded participation, institutional representation, and official corrections. The Strait of Hormuz statement provides a detailed case of retrospective attribution uncertainty, examining the relationship between successive participant lists, official amendment notices, and corroborating government records. The archive contains structured event-level and actor-level datasets, source inventories, case studies, documentary evidence registers, coding protocols, data dictionaries, descriptive analyses, reproducible database queries, and methodological documentation. Qinlei Wang developed the dataset to support comparative research on diplomatic communication, governmental recordkeeping, documentary provenance, temporal information reliability, and the evidentiary assessment of institutional participation. By differentiating published participant records, subsequent revisions, and independently corroborated attribution claims, the collection provides a reusable empirical resource for examining how public institutions document and communicate multilateral political participation over time.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Public Attribution and Revision Histories in Multilateral Diplomatic Statements: UK Government Update Notices, Cross-Issuer Evidence, and Documentary Research Data (2025–2026)",
+      "url": "https://zenodo.org/records/25070494"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "941c394bcecbe4a0720df75a",
+      "context_id": "a21af7112f08abe966c957ae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4167,
+      "source": "zenodo",
+      "source_context_sha256": "5b1deebd511e93e43c1d9195f80a1cd3afc0e20541ff062001a876f79154e868",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This dataset accompanies Mano et al. (2026), Hierarchical processing and polarization encoding in the squid visual system. It contains processed data from a study of how the optic lobe of the bigfin reef squid (Sepioteuthis lessoniana) processes light intensity and polarization.&nbsp; The archive includes: 81 calcium-imaging trace files containing &Delta;F/F values in HDF5 format, with ROI definitions, available visual-stimulus and synchronization files, and selected response tables. 91 electrophysiology recordings with spike times, unit identifiers, probe channels, stimulus timing, and available stimulus definitions. Supporting files include probe tracks, selected quality-control measurements, and derived inputs for figure generation. Optic-lobe atlas v0.4 segmentations and meshes, plus processed underwater polarization and light-intensity measurements with fieldwork trial metadata. Start with README.md for the archive layout and file formats. CALCIUM_EXPERIMENTS.tsv and EPHYS_RECORDINGS.tsv identify recordings and available inputs. MANIFEST.tsv records file sizes, SHA-256 checksums, and provenance. Analysis code and figure-generation notebooks Raw imaging movies, raw SpikeGLX recordings, fieldwork images, and some intermediate files are outside the scope of this processed-data release. EXCLUDED_INPUTS.tsv documents omitted analysis inputs, including one gray-background drifting-grating trial CSV. Analyses that use these inputs require separate copies to rerun end to end.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Hierarchical processing and polarization encoding in the squid visual system: processed data files",
+      "url": "https://zenodo.org/records/25080039"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "760fc61058be1282885c7fbb",
+      "context_id": "2a24badc0ea23f38f2df0ec1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.3333,
+      "source": "zenodo",
+      "source_context_sha256": "3827d9ce86cff4410bb7e7f3d08a646f39b40ec27063d91aa3e4abd56434d697",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This dataset provides the frozen input data, executable analysis code, exact numerical results, verification tests, and figures supporting the study &ldquo;Beyond specification agreement: exact joint robustness frontiers for bibliometric claims.&rdquo; The dataset contains 512,161 candidate work&ndash;marker associations representing 448,362 distinct works published between 1960 and 2025. It extends an earlier molecular-marker bibliometric measurement audit by incorporating previously excluded candidate works and evaluating structured perturbations of the frozen eligibility decisions. The framework computes exact joint robustness frontiers for classification edits and candidate-work admission under five edit models and three rational effect thresholds (0, 0.5, and 1 percentage points). The release includes 270 model&ndash;threshold frontiers, 4,389 frontier-step records, explicit deletion-only failure certificates, recovered candidate-generation dictionaries, and portable numerical verification procedures. Files FrozenFrontier_Zenodo_v1.2.0.zip: frozen input data, analysis code, numerical results, provenance records, and figures. FrozenFrontier_v1.2.0_FullReplay_Validation_v1.0.0.zip: self-contained validation workflow with the unchanged reproduction archive and execution instructions. FrozenFrontier_v1.2.0_Validation_Report_Linux_x86_64.zip: computational validation report documenting byte-for-byte agreement across 32 numerical and audit files and successful regeneration of nine figures in PDF and PNG formats. The validation workflow requires no access to the original bibliographic database or historical classifier. Numerical reproducibility is distinguished from environment-dependent graphical rendering. This release represents a methodological extension of the earlier molecular-marker crossover audit rather than a replacement of that dataset. The reported guarantees are conditional on the frozen corpus, specified perturbation models, and budget definitions. They do not establish semantic classification accuracy, empirical error rates, or validated dates of technological adoption. Licensing Derived data, documentation, and figures are distributed under CC BY 4.0. Software is distributed under the MIT License. OpenAlex source identifiers and metadata retain their original CC0 status. See the accompanying LICENSE.md files for component-specific terms.",
+      "tags": [
+        "Bibliometrics",
+        "Scientometrics",
+        "Robustness frontiers",
+        "Specification uncertainty",
+        "Sensitivity analysis",
+        "Fractional counting",
+        "Computational reproducibility",
+        "OpenAlex",
+        "Molecular markers"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Exact joint robustness frontiers for bibliometric claims: reproduction dataset",
+      "url": "https://zenodo.org/records/25080973"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "1f25fda3fe5f9478aa7ca6e0",
+      "context_id": "bc860d2917ab647ce38e58eb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4583,
+      "source": "zenodo",
+      "source_context_sha256": "bb4425b3beadc68274964ee92e84fc2631807123d0e6e7e5205d9ddbe3b2a227",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the revised research data, analytical software, source provenance, and reproducibility materials supporting the manuscript &ldquo;BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers,&rdquo; submitted to Biomedicines. About BioTranslate BioTranslate is a provenance-linked framework for integrating published extracellular vesicle (EV) molecular evidence across biological compartments, analytical platforms, and studies. The framework integrates 70,097 curated molecular records from 60 published studies spanning five molecular data types: Proteins: 10,600 records miRNAs: 2,607 records mRNAs: 39,755 records Lipids: 1,123 records DNA methylation: 16,012 records The operational protein assessment framework comprises 978 protein records, of which 952 receive substantive classifications and 26 have explicitly unresolved evidence outcomes. The revised deterministic classifier (version 2.0.0) generates all 978 outcomes without molecule-specific overrides. Contents of this release Corrected molecular master tables and framework-level integration index. Executable protein classifier and molecular query interface. Study registry, construction rules, source mappings, and correction provenance. Expanded source-audit records and reproducible audit sampling. External blood-EV repeat-identification analyses, including detectability and plasma-concentration sensitivity analyses. Statistical robustness, denominator, and abundance-sensitivity analyses. Five publication figures in PDF, SVG, and PNG formats, together with figure-generation scripts and source data. Supplementary Methods and Supplementary Workbook. Software requirements, reproduction instructions, verification records, and SHA-256 file-integrity checksums. Reproducibility The supported analysis-ready computational workflow has been successfully executed from a clean extraction of the release archive. Verification includes reconstruction of the protein classifier inputs and outputs, classifier unit tests, principal statistical analyses, and regeneration of all five publication figures. Native third-party source datasets are referenced through their original publications, repository accessions, version identifiers, and available checksums. Complete reconstruction from every original third-party source object has not been independently established. Version history This release (version 1.1) incorporates source corrections, methodological refinements, expanded auditing, additional external evaluations, and updated publication figures prepared during manuscript peer review. The original BioTranslate V1 deposit remains preserved at https://doi.org/10.5281/zenodo.21364994 . Scope and limitations BioTranslate describes cross-study molecular evidence patterns and provides rule-based suggestions for experimental follow-up. The operational classification and recommendation framework is demonstrated for proteins; the other four molecular data types provide structured evidence resources. The framework does not establish biological trafficking, clinical biomarker validity, or prospective recommendation effectiveness. Licensing Original research data and documentation are distributed under Creative Commons Attribution 4.0 International (CC BY 4.0), and original software is distributed under the MIT License, subject to the applicable third-party source terms documented within the archive.",
+      "tags": [
+        "Biomarker Translation",
+        "Multi-omics",
+        "BioTranslate",
+        "Computational Biology",
+        "Bioinformatics",
+        "Biomarker Discovery",
+        "Biomarker assessment",
+        "Evidence integration",
+        "Ovarian cancer",
+        "Data provenance",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers",
+      "url": "https://zenodo.org/records/25107252"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "a7a24d441c9dc7c3a36cf380",
+      "context_id": "bd8afb87f836e8fb2c763feb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "771166c51121ec32a7caf23003bf26a93fe57641a1ac85b3cd1ef51d21df1c3c",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the experimental data, analysis code, figure source data, frozen classification models, and network modelling results supporting the manuscript entitled &ldquo;Chemical sensing through intrinsic collective dynamics in nanocluster networks&rdquo;. The archive includes raw electrical recordings, processed datasets, data-processing and statistical-analysis scripts, device and fabrication-batch metadata, model parameters, and figure-generation resources. Reproducibility documentation, training-data provenance checks, sensitivity analyses, and file integrity manifests are provided to facilitate independent verification of the reported results. The original frozen classification models and evaluation results are preserved separately from subsequent sensitivity analyses. For reliable transfer, the original ZIP archive (12,366,907,294 bytes) is distributed as 47 sequential binary parts. The archive can be reconstructed using the accompanying reassembly script and instructions. Individual part checksums and the SHA-256 checksum of the original archive are provided to verify data integrity and byte-for-byte reconstruction. This dataset corresponds to the initial public release of the associated study.",
+      "tags": [
+        "Nanocluster networks",
+        "Intrinsic electrical dynamics",
+        "Collective dynamics",
+        "Neuromorphic sensing",
+        "Hydrogen sensing",
+        "Palladium",
+        "Disordered networks",
+        "Chemical information decoding",
+        "Cross-device generalization",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Data and code for \"Chemical sensing through intrinsic collective dynamics in nanocluster networks\"",
+      "url": "https://zenodo.org/records/25079120"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "cab45e84eded807bb272f81f",
+      "context_id": "3945718c0c8aaa7cdec2af13",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "0c07e6fd6baf72795abfd2607f4a66625d9ca70d67b88d17fb256f4caaf64f0e",
+      "source_published": "",
+      "source_updated": "2026-12-11T15:20:17Z",
+      "summary": "Human-in-the-loop PFC2D/PFC3D research workflow for AI agent hosts — five skills, one controlled MCP gateway, signed decisions, and explicit evidence status.",
+      "tags": [
+        "agent-plugin",
+        "calibration",
+        "itasca",
+        "mcp",
+        "numerical-simulation",
+        "particle-flow-code",
+        "pfc",
+        "pfc2d",
+        "pfc3d",
+        "provenance",
+        "reproducibility",
+        "scientific-research",
+        "scientific-visualization"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ywk20030521/pfc-scientific-research-agent",
+      "url": "https://github.com/ywk20030521/pfc-scientific-research-agent"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "ca612e5d4970cdc4e231b62c",
+      "context_id": "3aba0a2073566366f8cf022c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "a1955bd0e2f4bde87ded44ec84ecd32317a93ad3539e9e26fd849ed273547146",
+      "source_published": "2026-12-10T17:42:03Z",
+      "source_updated": "2026-12-10T17:42:03Z",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "tags": [
+        "cs.GR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://arxiv.org/abs/2612.17181v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "6bfcbe5475cfba2e093b9cf2",
+      "context_id": "6449df37c104516c5d3de25b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "fair data",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "7d2dce9199d406e84d940ae81ec7a3bef150c0caa1ac2d27b37c35a171f15c48",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Pilot dataset and reference benchmark supporting the development of AI agents for building a thermochemical heat-storage materials knowledge base. It contains material records extracted from a small corpus of peer-reviewed papers under a fixed schema, a set of bibliographic records screened against explicit inclusion criteria, and the protocols, manual reference annotation and validation workbooks used to measure how reliably the two underlying tasks &mdash; literature identification and data extraction &mdash; can be automated. The pilot benchmarks the language-model core on which such agents are built, in single-pass, schema-constrained runs; orchestration, tool use and self-verification belong to subsequent work. Every value keeps the unit used in its source publication and carries sentence-level provenance. Source article PDFs are not included (publisher copyright); the corpus is identified by DOI. Files are restricted while the associated research proposals are under evaluation. Produced at CETHIL (INSA Lyon / CNRS).",
+      "tags": [
+        "AI agents, large language models, information extraction, literature screening, benchmark, thermoche"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "TCM-BASE pilot dataset v0.1: reference benchmark for AI agents on thermochemical heat-storage literature",
+      "url": "https://zenodo.org/records/25082171"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5b5c124be3cef90d72335d10",
+      "context_id": "55b50d81d5a06b13355cf7d0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "c53682a640b947a93b9ff09a1d651785feea34ea0e1d3dbfdb4ee9236f2766b8",
+      "source_published": "2026-12-10T16:48:38Z",
+      "source_updated": "2026-12-10T16:48:38Z",
+      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://arxiv.org/abs/2612.17071v1"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "8c73aa78c36a6d3dea6504bc",
+      "context_id": "edf8499ff5379a363244e4f3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::COUNTEREVIDENCE",
+      "direction_title": "Universal large-data ingestion methods [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "582ab62053c94e3f7efda36e0149eb4754455ddfa53412a7759e6770e9656fec",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Artifact for the paper \"Measurable but Inconsequential: A Negative Result on Partial Credit in the SWE-bench Verified Oracle\". Contents: the per-verdict table, the per-test outcome vectors (161,937 rows), every derived table, the scripts that produce each table and figure, the repetition-experiment archives (152 gold and 152 no-op reports), and the schema inventory needed to rebuild the corpus from the public bucket. To reproduce: python paper_tables.py prints the number behind every table; bootstrap.py and h3_split.py reproduce Sections VI and VII; figures.py regenerates the figures. No model inference and no API keys are needed.",
+      "tags": [
+        "SWE-bench",
+        "benchmark evaluation",
+        "test oracle",
+        "partial credit",
+        "replication"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Artifact for \"Partial Credit Moves the Score, Not the Ordering: A Measured Account of the SWE-bench Verified Oracle\"",
+      "url": "https://zenodo.org/records/25081274"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8c73aa78c36a6d3dea6504bc",
+      "context_id": "bb84a16be4f303ceddf17741",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "c2c58483a13dd8ff6223832e1f21e6227162c49caf3f02df898c54d4788c9469",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Artifact for the paper \"Measurable but Inconsequential: A Negative Result on Partial Credit in the SWE-bench Verified Oracle\". Contents: the per-verdict table, the per-test outcome vectors (161,937 rows), every derived table, the scripts that produce each table and figure, the repetition-experiment archives (152 gold and 152 no-op reports), and the schema inventory needed to rebuild the corpus from the public bucket. To reproduce: python paper_tables.py prints the number behind every table; bootstrap.py and h3_split.py reproduce Sections VI and VII; figures.py regenerates the figures. No model inference and no API keys are needed.",
+      "tags": [
+        "SWE-bench",
+        "benchmark evaluation",
+        "test oracle",
+        "partial credit",
+        "replication"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Artifact for \"Partial Credit Moves the Score, Not the Ordering: A Measured Account of the SWE-bench Verified Oracle\"",
+      "url": "https://zenodo.org/records/25081274"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "79ea30a03dac4624df2d14c2",
+      "context_id": "a505b704565df64b94132819",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::COUNTEREVIDENCE",
+      "direction_title": "Universal large-data ingestion methods [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "afe3554a558749865873a1c19b734501903fcd5585d517f01df586380168dc66",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "AVANT DE T&Eacute;L&Eacute;CHARGER &mdash; DONATIVO Avant de t&eacute;l&eacute;charger, veuillez lire la pr&eacute;sentation de Donativo ci-dessous. DONATIVO &mdash; 2027 Si vous lisez ceci, vous avez d&eacute;j&agrave; d&eacute;cid&eacute;. Ce cadre s&rsquo;adresse aux milliardaires et aux soci&eacute;t&eacute;s cot&eacute;es en bourse. Chaque trimestre, les transferts Donativo sont consign&eacute;s. Chaque ann&eacute;e, un classement des contributeurs est publi&eacute;. Le classement repose sur un seul ratio : Donativo / Capitaux propres Plus le ratio est &eacute;lev&eacute;, plus la visibilit&eacute; est grande. &Agrave; partir de 2027, les contributeurs, les montants et les universit&eacute;s b&eacute;n&eacute;ficiaires deviennent publics. 100 % des transferts vont aux universit&eacute;s publiques participantes. Chaque Donativo contribue &agrave; construire une part de l&rsquo;avenir avant qu&rsquo;il n&rsquo;arrive. 2027 : les chiffres parleront. Contact : spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Fonds re&ccedil;us par : SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Fonds g&eacute;r&eacute;s par des &eacute;tudiants universitaires en finance, assist&eacute;s par l&rsquo;IA COS45. Donativo est distinct du contenu scientifique de COS45. Il n&rsquo;influence ni les math&eacute;matiques, ni le code, ni les r&eacute;sultats, ni leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. Une contribution ne donne aucun droit sur les donn&eacute;es, le code, les r&eacute;sultats, leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. BEFORE DOWNLOADING &mdash; DONATIVO Before downloading, please read the Donativo presentation below. DONATIVO &mdash; 2027 If you are reading this, you have already decided. This framework addresses billionaires and publicly listed companies. Each quarter, Donativo transfers are recorded. Each year, a ranking of contributors is published. The ranking is based on one ratio: Donativo / Equity The higher the ratio, the higher the visibility. From 2027, contributors, amounts, and beneficiary universities become public. 100% of transfers go to participating public universities. Each Donativo contributes to building part of the future before it arrives. 2027: the numbers will speak. Contact: spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Funds received by: SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Funds managed by university finance students assisted by COS45 AI. Donativo is separate from the scientific content of COS45. It does not influence the mathematics, code, results, their interpretation, verification, or publication. A contribution gives no right over the data, code, results, their interpretation, verification, or publication. R&eacute;sum&eacute; fran&ccedil;ais Une identit&eacute; de projection exacte distingue deux baisses entre les blocs 128 &rarr; 256 et 256 &rarr; 512 du crit&egrave;re de B&aacute;ez-Duarte. Le gain optimal du bloc, mesur&eacute; en fraction du carr&eacute; de la norme du r&eacute;sidu, recule d&rsquo;au moins 4,39 points de pourcentage . La part de ce gain r&eacute;cup&eacute;r&eacute;e par la m&ecirc;me famille de quatre directions de M&ouml;bius recule d&rsquo;au moins 15,48 points . Ces constats portent sur les blocs et les t&eacute;moins &eacute;tudi&eacute;s. Dans le volet Hankel, COS45 mesure la rotation d&rsquo;un sous-espace estim&eacute; sous perturbation. Le d&eacute;p&ocirc;t r&eacute;unit les r&eacute;sultats th&eacute;oriques T1&ndash;T8 et des bancs simul&eacute;s reproductibles. COS45 multicanal d&eacute;tecte certains changements invisibles canal par canal. Un MAC de Fourier sur bande l&rsquo;&eacute;gale ou le d&eacute;passe dans certains r&eacute;gimes test&eacute;s, et un p&eacute;riodogramme &eacute;l&eacute;mentaire devance COS45 dans les essais monocanaux. Dans le volet B&aacute;ez-Duarte, soit r le r&eacute;sidu courant et w la composante d&rsquo;un t&eacute;moin orthogonale au sous-espace d&e",
+      "tags": [
+        "COS45",
+        "Báez-Duarte criterion",
+        "Nyman–Beurling",
+        "Hankel matrices",
+        "orthogonal projection",
+        "Modal Assurance Criterion",
+        "validated numerics",
+        "negative result"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "COS45 et le critère de Báez-Duarte — Stabilité des projections et capture dyadique certifiée",
+      "url": "https://zenodo.org/records/25103467"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "79ea30a03dac4624df2d14c2",
+      "context_id": "a0ebce0519983f6a6795dc43",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "896b24033a3b7e4f5fae6558d0ed6a25b0fe831aaa2dfa1c7aeb72ced89b95b2",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "AVANT DE T&Eacute;L&Eacute;CHARGER &mdash; DONATIVO Avant de t&eacute;l&eacute;charger, veuillez lire la pr&eacute;sentation de Donativo ci-dessous. DONATIVO &mdash; 2027 Si vous lisez ceci, vous avez d&eacute;j&agrave; d&eacute;cid&eacute;. Ce cadre s&rsquo;adresse aux milliardaires et aux soci&eacute;t&eacute;s cot&eacute;es en bourse. Chaque trimestre, les transferts Donativo sont consign&eacute;s. Chaque ann&eacute;e, un classement des contributeurs est publi&eacute;. Le classement repose sur un seul ratio : Donativo / Capitaux propres Plus le ratio est &eacute;lev&eacute;, plus la visibilit&eacute; est grande. &Agrave; partir de 2027, les contributeurs, les montants et les universit&eacute;s b&eacute;n&eacute;ficiaires deviennent publics. 100 % des transferts vont aux universit&eacute;s publiques participantes. Chaque Donativo contribue &agrave; construire une part de l&rsquo;avenir avant qu&rsquo;il n&rsquo;arrive. 2027 : les chiffres parleront. Contact : spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Fonds re&ccedil;us par : SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Fonds g&eacute;r&eacute;s par des &eacute;tudiants universitaires en finance, assist&eacute;s par l&rsquo;IA COS45. Donativo est distinct du contenu scientifique de COS45. Il n&rsquo;influence ni les math&eacute;matiques, ni le code, ni les r&eacute;sultats, ni leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. Une contribution ne donne aucun droit sur les donn&eacute;es, le code, les r&eacute;sultats, leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. BEFORE DOWNLOADING &mdash; DONATIVO Before downloading, please read the Donativo presentation below. DONATIVO &mdash; 2027 If you are reading this, you have already decided. This framework addresses billionaires and publicly listed companies. Each quarter, Donativo transfers are recorded. Each year, a ranking of contributors is published. The ranking is based on one ratio: Donativo / Equity The higher the ratio, the higher the visibility. From 2027, contributors, amounts, and beneficiary universities become public. 100% of transfers go to participating public universities. Each Donativo contributes to building part of the future before it arrives. 2027: the numbers will speak. Contact: spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Funds received by: SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Funds managed by university finance students assisted by COS45 AI. Donativo is separate from the scientific content of COS45. It does not influence the mathematics, code, results, their interpretation, verification, or publication. A contribution gives no right over the data, code, results, their interpretation, verification, or publication. R&eacute;sum&eacute; fran&ccedil;ais Une identit&eacute; de projection exacte distingue deux baisses entre les blocs 128 &rarr; 256 et 256 &rarr; 512 du crit&egrave;re de B&aacute;ez-Duarte. Le gain optimal du bloc, mesur&eacute; en fraction du carr&eacute; de la norme du r&eacute;sidu, recule d&rsquo;au moins 4,39 points de pourcentage . La part de ce gain r&eacute;cup&eacute;r&eacute;e par la m&ecirc;me famille de quatre directions de M&ouml;bius recule d&rsquo;au moins 15,48 points . Ces constats portent sur les blocs et les t&eacute;moins &eacute;tudi&eacute;s. Dans le volet Hankel, COS45 mesure la rotation d&rsquo;un sous-espace estim&eacute; sous perturbation. Le d&eacute;p&ocirc;t r&eacute;unit les r&eacute;sultats th&eacute;oriques T1&ndash;T8 et des bancs simul&eacute;s reproductibles. COS45 multicanal d&eacute;tecte certains changements invisibles canal par canal. Un MAC de Fourier sur bande l&rsquo;&eacute;gale ou le d&eacute;passe dans certains r&eacute;gimes test&eacute;s, et un p&eacute;riodogramme &eacute;l&eacute;mentaire devance COS45 dans les essais monocanaux. Dans le volet B&aacute;ez-Duarte, soit r le r&eacute;sidu courant et w la composante d&rsquo;un t&eacute;moin orthogonale au sous-espace d&e",
+      "tags": [
+        "COS45",
+        "Báez-Duarte criterion",
+        "Nyman–Beurling",
+        "Hankel matrices",
+        "orthogonal projection",
+        "Modal Assurance Criterion",
+        "validated numerics",
+        "negative result"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "COS45 et le critère de Báez-Duarte — Stabilité des projections et capture dyadique certifiée",
+      "url": "https://zenodo.org/records/25103467"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "79ea30a03dac4624df2d14c2",
+      "context_id": "628225c69d876e4c65364941",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "4693e6379c04ebedb31c9ee65e9d4d48160146b71b17d62f4cedb9c90b73c7f1",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "AVANT DE T&Eacute;L&Eacute;CHARGER &mdash; DONATIVO Avant de t&eacute;l&eacute;charger, veuillez lire la pr&eacute;sentation de Donativo ci-dessous. DONATIVO &mdash; 2027 Si vous lisez ceci, vous avez d&eacute;j&agrave; d&eacute;cid&eacute;. Ce cadre s&rsquo;adresse aux milliardaires et aux soci&eacute;t&eacute;s cot&eacute;es en bourse. Chaque trimestre, les transferts Donativo sont consign&eacute;s. Chaque ann&eacute;e, un classement des contributeurs est publi&eacute;. Le classement repose sur un seul ratio : Donativo / Capitaux propres Plus le ratio est &eacute;lev&eacute;, plus la visibilit&eacute; est grande. &Agrave; partir de 2027, les contributeurs, les montants et les universit&eacute;s b&eacute;n&eacute;ficiaires deviennent publics. 100 % des transferts vont aux universit&eacute;s publiques participantes. Chaque Donativo contribue &agrave; construire une part de l&rsquo;avenir avant qu&rsquo;il n&rsquo;arrive. 2027 : les chiffres parleront. Contact : spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Fonds re&ccedil;us par : SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Fonds g&eacute;r&eacute;s par des &eacute;tudiants universitaires en finance, assist&eacute;s par l&rsquo;IA COS45. Donativo est distinct du contenu scientifique de COS45. Il n&rsquo;influence ni les math&eacute;matiques, ni le code, ni les r&eacute;sultats, ni leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. Une contribution ne donne aucun droit sur les donn&eacute;es, le code, les r&eacute;sultats, leur interpr&eacute;tation, leur v&eacute;rification ou leur publication. BEFORE DOWNLOADING &mdash; DONATIVO Before downloading, please read the Donativo presentation below. DONATIVO &mdash; 2027 If you are reading this, you have already decided. This framework addresses billionaires and publicly listed companies. Each quarter, Donativo transfers are recorded. Each year, a ranking of contributors is published. The ranking is based on one ratio: Donativo / Equity The higher the ratio, the higher the visibility. From 2027, contributors, amounts, and beneficiary universities become public. 100% of transfers go to participating public universities. Each Donativo contributes to building part of the future before it arrives. 2027: the numbers will speak. Contact: spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Funds received by: SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141. Funds managed by university finance students assisted by COS45 AI. Donativo is separate from the scientific content of COS45. It does not influence the mathematics, code, results, their interpretation, verification, or publication. A contribution gives no right over the data, code, results, their interpretation, verification, or publication. R&eacute;sum&eacute; fran&ccedil;ais Une identit&eacute; de projection exacte distingue deux baisses entre les blocs 128 &rarr; 256 et 256 &rarr; 512 du crit&egrave;re de B&aacute;ez-Duarte. Le gain optimal du bloc, mesur&eacute; en fraction du carr&eacute; de la norme du r&eacute;sidu, recule d&rsquo;au moins 4,39 points de pourcentage . La part de ce gain r&eacute;cup&eacute;r&eacute;e par la m&ecirc;me famille de quatre directions de M&ouml;bius recule d&rsquo;au moins 15,48 points . Ces constats portent sur les blocs et les t&eacute;moins &eacute;tudi&eacute;s. Dans le volet Hankel, COS45 mesure la rotation d&rsquo;un sous-espace estim&eacute; sous perturbation. Le d&eacute;p&ocirc;t r&eacute;unit les r&eacute;sultats th&eacute;oriques T1&ndash;T8 et des bancs simul&eacute;s reproductibles. COS45 multicanal d&eacute;tecte certains changements invisibles canal par canal. Un MAC de Fourier sur bande l&rsquo;&eacute;gale ou le d&eacute;passe dans certains r&eacute;gimes test&eacute;s, et un p&eacute;riodogramme &eacute;l&eacute;mentaire devance COS45 dans les essais monocanaux. Dans le volet B&aacute;ez-Duarte, soit r le r&eacute;sidu courant et w la composante d&rsquo;un t&eacute;moin orthogonale au sous-espace d&e",
+      "tags": [
+        "COS45",
+        "Báez-Duarte criterion",
+        "Nyman–Beurling",
+        "Hankel matrices",
+        "orthogonal projection",
+        "Modal Assurance Criterion",
+        "validated numerics",
+        "negative result"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "COS45 et le critère de Báez-Duarte — Stabilité des projections et capture dyadique certifiée",
+      "url": "https://zenodo.org/records/25103467"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "043e4a9fdef0572968a3edf9",
+      "context_id": "bafa32de34bab7d923eae8c1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::CONTROL",
+      "direction_title": "Universal large-data ingestion methods [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.7917,
+      "source": "zenodo",
+      "source_context_sha256": "0f1a809cf17321b5fdddc8ff8f071c528d58ecd91e9541b7467733607bd0bf74",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "HELIX Project, a Python prototype for webcam-based driver-fatigue monitoring using facial landmarks, signal processing, and a multi-process alert pipeline on commodity hardware. The reported measurements are used to assess feasibility of that end-to-end architecture, not to optimise a standalone detector or to claim clinical validation. HELIX integrates a low-cost electronic sensing chain, DSP-oriented signal conditioning, automatic per-driver calibration when baseline capture succeeds (with fixed-threshold fallback otherwise), explicit control-stability mechanisms (EMA-conditioned signals, a two-state state-space Kalman guard, fuzzy hold/confirmation, asymmetric hysteresis, and recovery gating), and a Supervision Layer for local logging and optional escalation in one CPU-only runtime. The emphasis is on implementation structure and measured prototype behaviour rather than classifier novelty. Accordingly, the evidence is distributed across non-interchangeable blocks: detector benchmarks, architectural ablation, live closed-loop sessions, deployment/resource observations, and repository-level unit/static verification. Ten live proof-of-concept sessions (ages 20&ndash;76) document end-to-end CPU-only operation at 7.5&ndash;30.3 FPS together with functioning staged alerting, observed non-chattering transitions, recovery behavior, and supervisory notification within the intended frontal operating envelope. Within the reported ablation, SLCP/OPTC shows the largest measured effect among the tested architectural layers, with Mirror-subset Recall dropping by 38.6 percentage points when removed. Detection-engine benchmarks provide subsystem evidence for the sensing and measurement chain: on the YawDD Mirror subset (N=319), which includes both calibrated and fallback cases, HELIX reaches 94.04% Accuracy and 91.00% F1; on CEW, a fixed-threshold EAR baseline yields 92.92% Accuracy and 94.78% Recall, illustrating the cost of operating without personalisation. The repository's security, forensic, fuzzy, adaptive-security, feedback, and UX paths are implemented and partly unit-tested, but were not revalidated in a new camera-integrated campaign. Taken together, these results are consistent with architectural feasibility within that envelope, but they do not constitute clinical validation, safety certification, production cybersecurity, or large-scale in-vehicle deployment evidence.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HELIX: Multi-Process Webcam Driver-Fatigue Monitoring with Facial-Landmark Features, Fuzzy Logic, and State-Space Kalman Filtering",
+      "url": "https://zenodo.org/records/25107678"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "043e4a9fdef0572968a3edf9",
+      "context_id": "70ba814a9c3d336a95bcc49c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.7917,
+      "source": "zenodo",
+      "source_context_sha256": "d6668dbe088ccffd105c9ce0824b66837259b57d1569b366da0f1eafa4a15139",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "HELIX Project, a Python prototype for webcam-based driver-fatigue monitoring using facial landmarks, signal processing, and a multi-process alert pipeline on commodity hardware. The reported measurements are used to assess feasibility of that end-to-end architecture, not to optimise a standalone detector or to claim clinical validation. HELIX integrates a low-cost electronic sensing chain, DSP-oriented signal conditioning, automatic per-driver calibration when baseline capture succeeds (with fixed-threshold fallback otherwise), explicit control-stability mechanisms (EMA-conditioned signals, a two-state state-space Kalman guard, fuzzy hold/confirmation, asymmetric hysteresis, and recovery gating), and a Supervision Layer for local logging and optional escalation in one CPU-only runtime. The emphasis is on implementation structure and measured prototype behaviour rather than classifier novelty. Accordingly, the evidence is distributed across non-interchangeable blocks: detector benchmarks, architectural ablation, live closed-loop sessions, deployment/resource observations, and repository-level unit/static verification. Ten live proof-of-concept sessions (ages 20&ndash;76) document end-to-end CPU-only operation at 7.5&ndash;30.3 FPS together with functioning staged alerting, observed non-chattering transitions, recovery behavior, and supervisory notification within the intended frontal operating envelope. Within the reported ablation, SLCP/OPTC shows the largest measured effect among the tested architectural layers, with Mirror-subset Recall dropping by 38.6 percentage points when removed. Detection-engine benchmarks provide subsystem evidence for the sensing and measurement chain: on the YawDD Mirror subset (N=319), which includes both calibrated and fallback cases, HELIX reaches 94.04% Accuracy and 91.00% F1; on CEW, a fixed-threshold EAR baseline yields 92.92% Accuracy and 94.78% Recall, illustrating the cost of operating without personalisation. The repository's security, forensic, fuzzy, adaptive-security, feedback, and UX paths are implemented and partly unit-tested, but were not revalidated in a new camera-integrated campaign. Taken together, these results are consistent with architectural feasibility within that envelope, but they do not constitute clinical validation, safety certification, production cybersecurity, or large-scale in-vehicle deployment evidence.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HELIX: Multi-Process Webcam Driver-Fatigue Monitoring with Facial-Landmark Features, Fuzzy Logic, and State-Space Kalman Filtering",
+      "url": "https://zenodo.org/records/25107678"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "043e4a9fdef0572968a3edf9",
+      "context_id": "61a34cfe3092572954a6a805",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.7917,
+      "source": "zenodo",
+      "source_context_sha256": "cc558f06140b7cbf1d05fb358d5bca3c928d079e893801efb446f941cf39861e",
+      "source_published": "2026-12-12",
+      "source_updated": "",
+      "summary": "HELIX Project, a Python prototype for webcam-based driver-fatigue monitoring using facial landmarks, signal processing, and a multi-process alert pipeline on commodity hardware. The reported measurements are used to assess feasibility of that end-to-end architecture, not to optimise a standalone detector or to claim clinical validation. HELIX integrates a low-cost electronic sensing chain, DSP-oriented signal conditioning, automatic per-driver calibration when baseline capture succeeds (with fixed-threshold fallback otherwise), explicit control-stability mechanisms (EMA-conditioned signals, a two-state state-space Kalman guard, fuzzy hold/confirmation, asymmetric hysteresis, and recovery gating), and a Supervision Layer for local logging and optional escalation in one CPU-only runtime. The emphasis is on implementation structure and measured prototype behaviour rather than classifier novelty. Accordingly, the evidence is distributed across non-interchangeable blocks: detector benchmarks, architectural ablation, live closed-loop sessions, deployment/resource observations, and repository-level unit/static verification. Ten live proof-of-concept sessions (ages 20&ndash;76) document end-to-end CPU-only operation at 7.5&ndash;30.3 FPS together with functioning staged alerting, observed non-chattering transitions, recovery behavior, and supervisory notification within the intended frontal operating envelope. Within the reported ablation, SLCP/OPTC shows the largest measured effect among the tested architectural layers, with Mirror-subset Recall dropping by 38.6 percentage points when removed. Detection-engine benchmarks provide subsystem evidence for the sensing and measurement chain: on the YawDD Mirror subset (N=319), which includes both calibrated and fallback cases, HELIX reaches 94.04% Accuracy and 91.00% F1; on CEW, a fixed-threshold EAR baseline yields 92.92% Accuracy and 94.78% Recall, illustrating the cost of operating without personalisation. The repository's security, forensic, fuzzy, adaptive-security, feedback, and UX paths are implemented and partly unit-tested, but were not revalidated in a new camera-integrated campaign. Taken together, these results are consistent with architectural feasibility within that envelope, but they do not constitute clinical validation, safety certification, production cybersecurity, or large-scale in-vehicle deployment evidence.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HELIX: Multi-Process Webcam Driver-Fatigue Monitoring with Facial-Landmark Features, Fuzzy Logic, and State-Space Kalman Filtering",
+      "url": "https://zenodo.org/records/25107678"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "cab45e84eded807bb272f81f",
+      "context_id": "9ef8d97086c4f4a22d6817d1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.7917,
+      "source": "github_repository_search",
+      "source_context_sha256": "d9d05018c5f20ab6ec63f399cbb08bda4395448a0c017cf5f14ec798f4d4a777",
+      "source_published": "",
+      "source_updated": "2026-12-11T15:20:17Z",
+      "summary": "Human-in-the-loop PFC2D/PFC3D research workflow for AI agent hosts — five skills, one controlled MCP gateway, signed decisions, and explicit evidence status.",
+      "tags": [
+        "agent-plugin",
+        "calibration",
+        "itasca",
+        "mcp",
+        "numerical-simulation",
+        "particle-flow-code",
+        "pfc",
+        "pfc2d",
+        "pfc3d",
+        "provenance",
+        "reproducibility",
+        "scientific-research",
+        "scientific-visualization"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ywk20030521/pfc-scientific-research-agent",
+      "url": "https://github.com/ywk20030521/pfc-scientific-research-agent"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5b5c124be3cef90d72335d10",
+      "context_id": "7ca56a7c111fcad554dbbbae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.375,
+      "source": "arxiv",
+      "source_context_sha256": "dc58dbb23a08967c6cd775dde7e1aec9e25325d7277cdf171507db9f132d7826",
+      "source_published": "2026-12-10T16:48:38Z",
+      "source_updated": "2026-12-10T16:48:38Z",
+      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://arxiv.org/abs/2612.17071v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "dbd8555423cdfe45b2aea033",
+      "context_id": "f28ab795dbd81d766089b643",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "fd043bbb43499c4ae2b73e2489fe4d959759734ca5ad54aface66161a51d3904",
+      "source_published": "2026-12-10T17:13:33Z",
+      "source_updated": "2026-12-10T17:13:33Z",
+      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132v1"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "b9c13c65a1c5316fe6230e91",
+      "context_id": "e1eac4d892afd3fe99e111e4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::CONTROL",
+      "direction_title": "Universal large-data ingestion methods [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "8947d80c5baf7c5757fe9b9f4c8a876d8f8ede84403f4946696be590ba33b4c0",
+      "source_published": "2026-12-10T18:59:54Z",
+      "source_updated": "2026-12-10T18:59:54Z",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "url": "https://arxiv.org/abs/2612.17342v1"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "879d616005763a6d718e8295",
+      "context_id": "bbf2c28c437f3c61dea32d43",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::CONTROL",
+      "direction_title": "Universal large-data ingestion methods [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "124e51338970548502fa1860597889bb9d3d858b9dfd47c293ade25dc22c72bd",
+      "source_published": "2026-12-09T16:39:27Z",
+      "source_updated": "2026-12-09T16:39:27Z",
+      "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted computing base, and their rules force a hard choice. They block valid calls after the first untrusted read, ask the user about every call, or let a model judge each call over text the attacker controls. We observe that a tool call can be authorized on the model state from before the session read any untrusted data. Untrusted data may shape when the agent acts and what it writes, while the targets of a call, such as an email recipient or a file path, can be checked against the user's request alone. We build Escrow, a reference monitor in the LLM serving layer below untrusted agent frameworks. Escrow tags every input token with its source and holds each side-effecting call once the session has read untrusted data. It runs the call when a fork of the clean state names the same targets, and asks the user otherwise. The checks use token-level calls that serving engines already provide, so one controller runs unchanged on stock SGLang, vLLM, and llama.cpp. Optional engine extensions keep the clean state in GPU memory without deadlocks under memory pressure and let auditors replay each release decision. On the AgentDojo and AgentDyn benchmarks, including adaptive attacks, Escrow completes as many tasks as asking the user about every call, runs no attacker-supplied target without approval, and asks the user 15% to 19% less often. While the saved state fits in GPU memory, its throughput stays within 12% of the strongest tuned serving baseline.",
+      "tags": [
+        "cs.CR",
+        "cs.LG",
+        "cs.OS"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "url": "https://arxiv.org/abs/2612.15274v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b9c13c65a1c5316fe6230e91",
+      "context_id": "7cd12adab9e5b62feb575aaf",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "0335b64f84f91b2511ecac471117265fa79a4e3485e8915788f232a76ed5f791",
+      "source_published": "2026-12-10T18:59:54Z",
+      "source_updated": "2026-12-10T18:59:54Z",
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "url": "https://arxiv.org/abs/2612.17342v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "42c616c65c7334ee1b96395d",
+      "context_id": "7cb92595520337c2e34cf955",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.8333,
+      "source": "arxiv",
+      "source_context_sha256": "ba7edc0672944b1973dec671585552f5aa6afa0bccbef3039875a41e2b4fe7d1",
+      "source_published": "2026-12-10T08:36:47Z",
+      "source_updated": "2026-12-10T08:36:47Z",
+      "summary": "Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays measure exact-zero structural sparsity, degree heterogeneity, weighted reciprocity, spectral scale, intrinsic timescales, same-input visual alignment, and correlations between in-degree and timescale. We audit dense language models, visual Transformers, Transformer-equivalent Hopfield retrieval, independently trained static-memory Hopfield models, Brain Dragon Hatchling (BDH), and FORCE and topology-constrained recurrent networks, using biological references from C. elegans, mouse V1, MICrONS, and Allen Mouse resources. Dense weights fail basic anatomical tests. On shared visual stimuli, models show above-random representational alignment with mouse V1 and weak linear prediction of neural responses. Sparse recurrent baselines have sparser wiring, while their in-degree-timescale correlations remain weak or negative. BDH shows a learned positive correlation between effective in-degree and timescale across seeds and on held-out text, supported by permutation and random-initialization controls. Across language and vision, we analyze the retrieval matrix and retrieved content separately. HopfieldLM correlations vary across seeds, whereas ViTH consistently shows positive routing correlations and negative retrieved-content correlations. The audit makes biological plausibility claims testable at the level of individual measurements.",
+      "tags": [
+        "q-bio.NC",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+      "url": "https://arxiv.org/abs/2612.16348v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d3be41f9ed5f018dd8529d29",
+      "context_id": "d6534ea946290df6be8b4c40",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.25,
+      "source": "arxiv",
+      "source_context_sha256": "13990274c2b10834bc4bba415e7152d9edec37673bab0ec9443c08455d52c82c",
+      "source_published": "2026-12-10T17:09:35Z",
+      "source_updated": "2026-12-10T17:09:35Z",
+      "summary": "LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience is generated: it emerges from agent-owned structured records connected by communication, handoffs, feedback, and dependencies. We propose RoMem, a role-owned memory framework that aligns memory organization with this collaborative generation process. RoMem stores agent-produced records in owner-specific raw memory pools, represents collaboration traces with a SegmentGraph, and evolves recurring patterns into private, pairwise, and subteam insights. During retrieval, complete raw records remain directly accessible only to their owners, while graph-hop retrieval exposes controlled graph views and scoped insights for role-aware memory augmentation. Experiments on MARBLE/MultiAgentBench and G-Memory show that RoMem achieves the highest overall average score of 67.94, outperforming the strongest baseline by 5.69 points. Across nine framework-task settings under AutoGen, DyLAN, and MacNet, RoMem obtains the best result in eight cases while maintaining favorable runtime-token trade-offs. These results suggest that MAS memory should preserve record ownership, collaboration structure, and evidence-grounded reusable experience.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.17124v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "bd631930f3d336109540bb2c",
+      "context_id": "8e285f3e6cad12c750317c18",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.25,
+      "source": "arxiv",
+      "source_context_sha256": "057749b8d794f0e844928f39855a53d88fe5cda38c638c69b87832a9899e08fd",
+      "source_published": "2026-12-10T15:41:02Z",
+      "source_updated": "2026-12-10T15:41:02Z",
+      "summary": "Accurate wind power forecasting under extreme weather is essential for reliable grid operation and informed dispatch decisions. The relative accuracy of forecasting models varies across weather contexts and forecast hours, making it difficult for a single model to maintain consistently accurate forecasts and motivating adaptive expert fusion. However, existing fusion methods often adapt model weights within predefined workflows, limiting autonomous control over the fusion process. To address this limitation, we introduce WindSage, an agentic framework that leverages multiple forecasting models as tool experts and formulates their fusion as a sequential decision-making task. WindSage adopts a two-stage learning approach grounded in numerical forecast supervision, without external teacher-generated decision demonstrations. The first stage establishes foundational tool-use capabilities by teaching a large language model to assign hourly fusion weights from historical power, meteorological information, and expert forecasts. The second stage iteratively refines the policy using the agent's own execution outcomes, learning autonomous fusion decisions that integrate state awareness, historical memory retrieval, and candidate review. Experiments across six wind power stations show that WindSage achieves average MAE and RMSE reductions of 6.66% and 5.40% relative to the best single expert, and 5.79% and 4.88% relative to the best agentic baseline, respectively. WindSage also achieves lower inference latency and peak GPU memory usage than all evaluated agentic baselines.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+      "url": "https://arxiv.org/abs/2612.16954v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "ca612e5d4970cdc4e231b62c",
+      "context_id": "306a67e3b1a96f73e9e7e6a0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4167,
+      "source": "arxiv",
+      "source_context_sha256": "91717b40647df2cb99592a3f2afc0d8e05e472a87220f80a904405a3a7c49697",
+      "source_published": "2026-12-10T17:42:03Z",
+      "source_updated": "2026-12-10T17:42:03Z",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
+      "tags": [
+        "cs.GR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://arxiv.org/abs/2612.17181v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "6bfcbe5475cfba2e093b9cf2",
+      "context_id": "177fb5f2d572784eadae8ae5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "fair data",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "zenodo",
+      "source_context_sha256": "b02586f8a224257a329c027b5a37e1a24ff7f042bbfbdaf5cb421296330d81f8",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "Pilot dataset and reference benchmark supporting the development of AI agents for building a thermochemical heat-storage materials knowledge base. It contains material records extracted from a small corpus of peer-reviewed papers under a fixed schema, a set of bibliographic records screened against explicit inclusion criteria, and the protocols, manual reference annotation and validation workbooks used to measure how reliably the two underlying tasks &mdash; literature identification and data extraction &mdash; can be automated. The pilot benchmarks the language-model core on which such agents are built, in single-pass, schema-constrained runs; orchestration, tool use and self-verification belong to subsequent work. Every value keeps the unit used in its source publication and carries sentence-level provenance. Source article PDFs are not included (publisher copyright); the corpus is identified by DOI. Files are restricted while the associated research proposals are under evaluation. Produced at CETHIL (INSA Lyon / CNRS).",
+      "tags": [
+        "AI agents, large language models, information extraction, literature screening, benchmark, thermoche"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "TCM-BASE pilot dataset v0.1: reference benchmark for AI agents on thermochemical heat-storage literature",
+      "url": "https://zenodo.org/records/25082171"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "01af3a3382336697aa4e15bc",
+      "context_id": "663eb20d33fb02b71222ec0c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "d4b580f4fb8f0c70215f2fb7208619b0ef232bb1c5f41c6d7fe5cf5a9803f7e9",
+      "source_published": "2026-12-10T13:28:01Z",
+      "source_updated": "2026-12-10T13:28:01Z",
+      "summary": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context Protocol (KCP), a Model Context Protocol-based format that packages an ontology as a callable cartridge paired with search, query, and reasoning tools. This framework allows for assertions to be tracked and verified at inference time. We further pair KCP with automated natural language benchmark construction from the information in the ontologies. We evaluate nine open-weight and frontier models on 440 chemistry questions on acid base conjugation and reaction clas- sification. When evaluated on QA accuracy, access to the KCP cartridge shows clear improvement over the tested baselines. Tool use analysis shows that correct answers are predominantly those reaching the required ontological entities. While the KCP is only applied to chemistry in this case, we position it as a route to grounded, locally-deployable domain expertise for large language models.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The Knowledge-Context Protocol for Chemistry",
+      "url": "https://arxiv.org/abs/2612.16751v1"
+    },
+    {
+      "base_direction_id": "large_data_methods",
+      "candidate_id": "a2903c4538af545bdc21163b",
+      "context_id": "675019e9f2dff9296fc4e7ae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "large_data_methods::CONTROL",
+      "direction_title": "Universal large-data ingestion methods [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "1028069332fdcda68aea20b491918b0633b0f729076ce01190f8fc78b0cc0c49",
+      "source_published": "2026-12-09T03:25:25Z",
+      "source_updated": "2026-12-09T03:25:25Z",
+      "summary": "Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG retrieval as query-to-graph mapping, graph propagation, and graph-to-text projection, we identify a structural prompt-delivery vulnerability: the graph object that earns retrieval relevance need not be the text exposed to the large language model (LLM). The vulnerability allows query-aligned entries extracted from a routing block to gain graph access and propagate relevance, while projection returns their shared prompt-bearing document to the answer generator. To exploit this vulnerability, we design BadCarrier, a query-aware black-box document-injection attack that co-locates a query-aligned routing block and a prompt block in one document. Across Microsoft GraphRAG, HippoRAG 2, and PropRAG on HotpotQA and 2WikiMultiHopQA, BadCarrier elicits a harmless marker from GPT-4o-mini in 52.1-92.9% of answers, exceeding the strongest baseline by 3.8-45.8 percentage points. Against the graph-aware baseline, it gains 47.9-68.0 points while using 79.1-79.8% fewer words. Controlled ablations link graph entry, relevance transfer, and prompt exposure to distinct retrieval interfaces.",
+      "tags": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.14246v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "19f420c4be3d2a2e97a831d6",
+      "context_id": "38f35ec4de840a671bebf654",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "d7ed1794bc8f712d588a22cea3c62721be156511723fee7c4439e5625bb0b221",
+      "source_published": "2026-12-10T16:51:39Z",
+      "source_updated": "2026-12-10T16:51:39Z",
+      "summary": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.17080v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6f2ae8a9dd4890071a6e91ca",
+      "context_id": "620b56a72f3d1a2b3d649780",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "arxiv",
+      "source_context_sha256": "41e87be8940d52867882bb40645fc883343c352e91746acf50f4a7931e4c0384",
+      "source_published": "2026-12-10T15:07:23Z",
+      "source_updated": "2026-12-10T15:07:23Z",
+      "summary": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, implicitly assuming that everything should be memorized whenever capacity permits. We instead start from the premise that users may want some information forgotten while keeping other information in memory. We observe such behavior in the wild: in real-world user--ChatGPT conversations, users explicitly request that specific information be removed or disregarded, which we term Memory Control Instructions. Motivated by this observation, we introduce \\textbf{MemCtrl}, a benchmark for evaluating memory control across three common settings: Incognito (do not store newly disclosed information), Forget (remove previously stored information), and Withhold (temporarily disregard stored information). We evaluate six state-of-the-art memory systems and two production chatbots (ChatGPT and Claude). No system reliably follows all three types of instructions: high utility consistently comes at the cost of low control, and even ChatGPT and Claude surface restricted information in 39.4\\%--64.7\\% of controlled cases on average. Through thorough analysis and targeted interventions, we trace these violations to failure modes at different levels and distill our findings into two design guidelines for faithful memory control.",
+      "tags": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "url": "https://arxiv.org/abs/2612.16892v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f8af9e707fc5b4ee32e60800",
+      "context_id": "46a1e50701a31444041e3dd1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "arxiv",
+      "source_context_sha256": "9f091cb23be416ddd855798fa52baa73c6035689477a63dbab2bc8e326921f64",
+      "source_published": "2026-12-10T14:50:23Z",
+      "source_updated": "2026-12-10T14:50:23Z",
+      "summary": "Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data space. These workloads often contain queries that share procedures, depend on domain knowledge specific to the data space, and are affected by changes in it. Without learning capabilities, data agents may repeat costly exploration for each query, miss knowledge they have already found, and produce wrong answers from outdated experience. Existing data agent benchmarks evaluate each query independently and do not measure the learning capabilities of data agents. In this work, we introduce FDABench2, a benchmark that evaluates the learning capabilities of data agents through: (1) 15 real-world enterprise-level data spaces and 742 queries organized into 84 workloads that cover three complementary learning scenarios: procedural reuse, data space understanding, and data space changes; (2) a feedback-aware agentic construction framework, in which real enterprise feedback guides agents to build data spaces from public data and to verify by execution that each query needs this domain knowledge; (3) a controlled evaluation protocol that evaluates the learning capabilities of data agents under different experience conditions and reveals how much they gain from experience and at what cost; (4) extensive experiments across thirteen frontier LLMs, six agent harnesses, and four memory mechanisms. Our results show that reusing procedures cuts tool calls by 81% and cost by 60% on FDABench2-Full. Compared with unrelated experience from the same data space, experience that contains this domain knowledge raises accuracy by 15-28 points for twelve of thirteen models on FDABench2-Lite. Data space changes remain challenging. Few data agents answer correctly before and after a change, and most failures come from applying knowledge where it does not hold.",
+      "tags": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "url": "https://arxiv.org/abs/2612.16865v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7ad92aad6bae6b0fdd4945fb",
+      "context_id": "758b00c8cb38a96c924f4803",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.875,
+      "source": "arxiv",
+      "source_context_sha256": "9d8fd215fa2aa3ec08b01124700cd5daba070999ef42a3845e1c9ef7f929f95c",
+      "source_published": "2026-12-10T17:37:56Z",
+      "source_updated": "2026-12-10T17:37:56Z",
+      "summary": "Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the episode; nor does a pass say the edit helped, since a rerun may succeed with the original harness or along a path where the edit never activates. We introduce ASSAY, which treats each candidate edit as a hypothesis about what would happen if the harness intervened at a particular execution state. ASSAY organizes trajectories into a prefix tree to identify states where successful and failed runs diverge. It then branches from the same state and conducts paired counterfactual runs with and without the edit. Finally, a sequential test repeats these paired runs on held-out states unseen during proposal generation and keeps the edit only if it still helps. Across WebShop, ScienceWorld, AppWorld, and GAIA2 with Qwen3.8-27B and DeepSeek V4.1-Flash, ASSAY achieves the highest test score among the evolution methods in all eight settings we evaluate, on average 5.6 points above the strongest baseline under the same rollout budget.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "url": "https://arxiv.org/abs/2612.17171v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "bfa703ea57747ff2ae7ea94c",
+      "context_id": "6a8359ebd1eb1f95a45ae9fe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.875,
+      "source": "arxiv",
+      "source_context_sha256": "e062f56d161d0bcc06550defc1fcaeb7aca31e6447be3f1e1e34667f264292bc",
+      "source_published": "2026-12-10T17:52:21Z",
+      "source_updated": "2026-12-10T17:52:21Z",
+      "summary": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an architecture designed to govern candidate knowledge as admitted, deferred, rejected, abstained from, or quarantined before entering active memory. Heart QC evaluates candidate knowledge such as facts, rules, or inferences through a sequential six-stage pipeline: precision validation, contradiction detection, entropy gating, interference analysis, governance scoring, and spectral guard. The architecture combines these mechanisms through deterministic reasoning paths, symbolic features, high-entropy facts, and explicit provenance to enforce conclusions that are both reproducible and auditable. Instead of treating hallucination as a post-hoc filter, Heart QC mitigates safety as an architectural governance control; where safety is mathematical, not heuristic. Knowledge that is defined as uncertain or structurally unsafe is rejected from entering the active memory state. Evaluation reports a reduction in observed hallucinations from 24% in the Chat-GPT baseline to 0% observed in the Heart QC governance condition, with a reported latency below 1 ms. Heart QC additionally enforces formal safety guardrails designed to ensure component-wise monotonicity across all admitted knowledge. Deterministic Interference-Weighted Ensemble Reasoning (DIWER) works alongside Heart QC by maintaining multiple proof paths, modeling evidence agreement and conflict, and supplying reproducible confidence and interference signals to governance decisions.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
+      "url": "https://arxiv.org/abs/2612.17197v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "a7a24d441c9dc7c3a36cf380",
+      "context_id": "aa7313db8e55e250fca96d23",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "4faf50c9818a6cc18f697174622ea8c56424209b86ec8c83c472383bbf68712c",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the experimental data, analysis code, figure source data, frozen classification models, and network modelling results supporting the manuscript entitled &ldquo;Chemical sensing through intrinsic collective dynamics in nanocluster networks&rdquo;. The archive includes raw electrical recordings, processed datasets, data-processing and statistical-analysis scripts, device and fabrication-batch metadata, model parameters, and figure-generation resources. Reproducibility documentation, training-data provenance checks, sensitivity analyses, and file integrity manifests are provided to facilitate independent verification of the reported results. The original frozen classification models and evaluation results are preserved separately from subsequent sensitivity analyses. For reliable transfer, the original ZIP archive (12,366,907,294 bytes) is distributed as 47 sequential binary parts. The archive can be reconstructed using the accompanying reassembly script and instructions. Individual part checksums and the SHA-256 checksum of the original archive are provided to verify data integrity and byte-for-byte reconstruction. This dataset corresponds to the initial public release of the associated study.",
+      "tags": [
+        "Nanocluster networks",
+        "Intrinsic electrical dynamics",
+        "Collective dynamics",
+        "Neuromorphic sensing",
+        "Hydrogen sensing",
+        "Palladium",
+        "Disordered networks",
+        "Chemical information decoding",
+        "Cross-device generalization",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Data and code for \"Chemical sensing through intrinsic collective dynamics in nanocluster networks\"",
+      "url": "https://zenodo.org/records/25079120"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "1f25fda3fe5f9478aa7ca6e0",
+      "context_id": "7e9f199e3b6227ae341c4d2e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "e3bb6bf1bd456575faf126b70f8c80b0e19bcd8a8f2990b46c878c607df40f28",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This repository contains the revised research data, analytical software, source provenance, and reproducibility materials supporting the manuscript &ldquo;BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers,&rdquo; submitted to Biomedicines. About BioTranslate BioTranslate is a provenance-linked framework for integrating published extracellular vesicle (EV) molecular evidence across biological compartments, analytical platforms, and studies. The framework integrates 70,097 curated molecular records from 60 published studies spanning five molecular data types: Proteins: 10,600 records miRNAs: 2,607 records mRNAs: 39,755 records Lipids: 1,123 records DNA methylation: 16,012 records The operational protein assessment framework comprises 978 protein records, of which 952 receive substantive classifications and 26 have explicitly unresolved evidence outcomes. The revised deterministic classifier (version 2.0.0) generates all 978 outcomes without molecule-specific overrides. Contents of this release Corrected molecular master tables and framework-level integration index. Executable protein classifier and molecular query interface. Study registry, construction rules, source mappings, and correction provenance. Expanded source-audit records and reproducible audit sampling. External blood-EV repeat-identification analyses, including detectability and plasma-concentration sensitivity analyses. Statistical robustness, denominator, and abundance-sensitivity analyses. Five publication figures in PDF, SVG, and PNG formats, together with figure-generation scripts and source data. Supplementary Methods and Supplementary Workbook. Software requirements, reproduction instructions, verification records, and SHA-256 file-integrity checksums. Reproducibility The supported analysis-ready computational workflow has been successfully executed from a clean extraction of the release archive. Verification includes reconstruction of the protein classifier inputs and outputs, classifier unit tests, principal statistical analyses, and regeneration of all five publication figures. Native third-party source datasets are referenced through their original publications, repository accessions, version identifiers, and available checksums. Complete reconstruction from every original third-party source object has not been independently established. Version history This release (version 1.1) incorporates source corrections, methodological refinements, expanded auditing, additional external evaluations, and updated publication figures prepared during manuscript peer review. The original BioTranslate V1 deposit remains preserved at https://doi.org/10.5281/zenodo.21364994 . Scope and limitations BioTranslate describes cross-study molecular evidence patterns and provides rule-based suggestions for experimental follow-up. The operational classification and recommendation framework is demonstrated for proteins; the other four molecular data types provide structured evidence resources. The framework does not establish biological trafficking, clinical biomarker validity, or prospective recommendation effectiveness. Licensing Original research data and documentation are distributed under Creative Commons Attribution 4.0 International (CC BY 4.0), and original software is distributed under the MIT License, subject to the applicable third-party source terms documented within the archive.",
+      "tags": [
+        "Biomarker Translation",
+        "Multi-omics",
+        "BioTranslate",
+        "Computational Biology",
+        "Bioinformatics",
+        "Biomarker Discovery",
+        "Biomarker assessment",
+        "Evidence integration",
+        "Ovarian cancer",
+        "Data provenance",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "BioTranslate: Multi-Omics Evidence Integration and Protein-Level Assessment of Extracellular Vesicle Biomarkers",
+      "url": "https://zenodo.org/records/25107252"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "760fc61058be1282885c7fbb",
+      "context_id": "20c96a59a210d04466c1b588",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "2875906fbf4b101613e5fe718a84623a98a2aa583d442815f03739e2f09d49c0",
+      "source_published": "2026-12-11",
+      "source_updated": "",
+      "summary": "This dataset provides the frozen input data, executable analysis code, exact numerical results, verification tests, and figures supporting the study &ldquo;Beyond specification agreement: exact joint robustness frontiers for bibliometric claims.&rdquo; The dataset contains 512,161 candidate work&ndash;marker associations representing 448,362 distinct works published between 1960 and 2025. It extends an earlier molecular-marker bibliometric measurement audit by incorporating previously excluded candidate works and evaluating structured perturbations of the frozen eligibility decisions. The framework computes exact joint robustness frontiers for classification edits and candidate-work admission under five edit models and three rational effect thresholds (0, 0.5, and 1 percentage points). The release includes 270 model&ndash;threshold frontiers, 4,389 frontier-step records, explicit deletion-only failure certificates, recovered candidate-generation dictionaries, and portable numerical verification procedures. Files FrozenFrontier_Zenodo_v1.2.0.zip: frozen input data, analysis code, numerical results, provenance records, and figures. FrozenFrontier_v1.2.0_FullReplay_Validation_v1.0.0.zip: self-contained validation workflow with the unchanged reproduction archive and execution instructions. FrozenFrontier_v1.2.0_Validation_Report_Linux_x86_64.zip: computational validation report documenting byte-for-byte agreement across 32 numerical and audit files and successful regeneration of nine figures in PDF and PNG formats. The validation workflow requires no access to the original bibliographic database or historical classifier. Numerical reproducibility is distinguished from environment-dependent graphical rendering. This release represents a methodological extension of the earlier molecular-marker crossover audit rather than a replacement of that dataset. The reported guarantees are conditional on the frozen corpus, specified perturbation models, and budget definitions. They do not establish semantic classification accuracy, empirical error rates, or validated dates of technological adoption. Licensing Derived data, documentation, and figures are distributed under CC BY 4.0. Software is distributed under the MIT License. OpenAlex source identifiers and metadata retain their original CC0 status. See the accompanying LICENSE.md files for component-specific terms.",
+      "tags": [
+        "Bibliometrics",
+        "Scientometrics",
+        "Robustness frontiers",
+        "Specification uncertainty",
+        "Sensitivity analysis",
+        "Fractional counting",
+        "Computational reproducibility",
+        "OpenAlex",
+        "Molecular markers"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Exact joint robustness frontiers for bibliometric claims: reproduction dataset",
+      "url": "https://zenodo.org/records/25080973"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Janus_Genesis"
+}
