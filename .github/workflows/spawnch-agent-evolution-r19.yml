@@ -1,0 +1,64 @@
+name: SPAWNCH R1.9 Genesis free-choice intelligence exam
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/spawnch/agent_intellectual_evolution_r19.py'
+      - 'tests/test_spawnch_agent_r19.py'
+      - '.github/workflows/spawnch-agent-evolution-r19.yml'
+permissions:
+  contents: read
+concurrency:
+  group: spawnch-agent-evolution-r19
+  cancel-in-progress: false
+jobs:
+  exam:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/spawnch-agent-intellectual-evolution-r19'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /research/spawnch/agent_intellectual_evolution_r19.py
+            /tests/test_spawnch_agent_r19.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 996222e10ac7817e5580c8365d334de9722cc6ef
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            /*.py
+            /janus_genesis/
+            /janus_core/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: CPU runtime
+        run: |
+          python -m pip install --disable-pip-version-check numpy==1.26.4
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - name: Verify source and policy
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = 996222e10ac7817e5580c8365d334de9722cc6ef
+          python tests/test_spawnch_agent_r19.py -v
+      - name: Bounded local Genesis world experiment
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/spawnch-r19" "$RUNNER_TEMP/spawnch-home" "$RUNNER_TEMP/spawnch-runtime"
+          PY="$(command -v python)"
+          sudo unshare --net -- runuser -u "$(id -un)" -- env -i PATH="$PATH" HOME="$RUNNER_TEMP/spawnch-home" \
+            JANUS_BASE_DIR="$RUNNER_TEMP/spawnch-runtime" GITHUB_RUN_ID="$GITHUB_RUN_ID" PYTHONUNBUFFERED=1 \
+            OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 \
+            timeout 120s "$PY" research/spawnch/agent_intellectual_evolution_r19.py --source _demiurge --out "$RUNNER_TEMP/spawnch-r19"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spawnch-agent-evolution-r19
+          path: ${{ runner.temp }}/spawnch-r19/
+          retention-days: 30
+          if-no-files-found: warn
