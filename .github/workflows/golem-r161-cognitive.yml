@@ -1,0 +1,27 @@
+name: GOLEM R16.1 cognitive paired exam
+on:
+  push:
+    branches: [feature/golem-r161-cognitive-snap]
+    paths: ['.github/workflows/golem-r161-cognitive.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_golem_r161_cognitive.py' -v
+      - name: Reserve one trial before contacting provider
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/golem_r161_cognitive.py reserve
+      - name: One zero-price cognitive comparison
+        env:
+          JANUS_GOLEM_OPENROUTER_TOKEN: ${{ secrets.JANUS_GOLEM_OPENROUTER_TOKEN }}
+        run: python tools/golem_r161_cognitive.py
