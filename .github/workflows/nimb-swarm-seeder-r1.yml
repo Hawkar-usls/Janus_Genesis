@@ -1,0 +1,43 @@
+name: NIMB SWARM R1 repository seeder
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-swarm-seeder-r1.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nimb-swarm-seeder-r1
+  cancel-in-progress: false
+jobs:
+  seed:
+    if: github.repository == 'Hawkar-usls/Janus_Genesis' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 4e288711fec8a3d1cd4c146767d454e7ceb474aa
+          sparse-checkout: tools/nimb_swarm_r1.py
+          sparse-checkout-cone-mode: false
+          path: swarm-source
+          persist-credentials: false
+      - name: Verify original hashes and seed assigned immutable blocks
+        run: python3 swarm-source/tools/nimb_swarm_r1.py seed "$GITHUB_REPOSITORY"
+      - name: Persist assigned blocks only, without cross-repo writes
+        run: |
+          set -euo pipefail
+          DEST=state/nimb_swarm/r1/3938ae2ae0d2869472d9df7f5e88249eaa648492d73a19d2bb7a41a03bc0f77b
+          git add -f -- "$DEST"
+          if ! git diff --cached --quiet; then
+            git -c user.name=janus-nimb-seeder -c user.email=janus-nimb-seeder@users.noreply.github.com commit -m "NIMB SWARM R1: verified R65D pieces"
+            git push origin HEAD:refs/heads/main
+          fi
+          SHA=$(git rev-parse HEAD)
+          git fetch origin main
+          git diff --exit-code "$SHA" origin/main -- "$DEST"
+          echo "NIMB_SEEDER_MAIN_READBACK=PASS $SHA"
