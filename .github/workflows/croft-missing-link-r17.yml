@@ -1,0 +1,42 @@
+name: CROFT R1.7 missing link
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - tools/croft_missing_link_r17.py
+      - .github/workflows/croft-missing-link-r17.yml
+permissions:
+  contents: read
+jobs:
+  missing-link:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/croft-r17-missing-link'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Fundamentum
+          ref: 377668585178995217b681d5ddb1b34b0f8dc386
+          path: _fundamentum
+          persist-credentials: false
+          sparse-checkout: |
+            /experiments/direct/janus_unified_proof_carrying_akinator_jec.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify and run native Akinator evidence question exam
+        run: |
+          test "$(git -C _fundamentum rev-parse HEAD)" = 377668585178995217b681d5ddb1b34b0f8dc386
+          PY="$(command -v python)"
+          sudo unshare --net -- runuser -u "$(id -un)" -- env -i PATH="$PATH" HOME="$RUNNER_TEMP" GITHUB_RUN_ID="$GITHUB_RUN_ID" GITHUB_SHA="$GITHUB_SHA" "$PY" tools/croft_missing_link_r17.py _fundamentum/experiments/direct/janus_unified_proof_carrying_akinator_jec.py "$RUNNER_TEMP/croft"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: croft-missing-link-r17
+          path: ${{ runner.temp }}/croft/
+          retention-days: 14
+          if-no-files-found: error
