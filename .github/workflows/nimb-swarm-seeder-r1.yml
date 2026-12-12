@@ -48,18 +48,29 @@ jobs:
           persist-credentials: false
       - name: Seed two original individual agent archives
         run: python3 swarm-agents/tools/nimb_swarm_r2b_agents.py seed "$GITHUB_REPOSITORY"
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 4c7e5b8ce80b481463b4244b40bcbe9da37aea3a
+          sparse-checkout: tools/nimb_swarm_r2c_successor.py
+          sparse-checkout-cone-mode: false
+          path: swarm-successor
+          persist-credentials: false
+      - name: Seed one sealed R2B successor generation within combined capacity
+        run: python3 swarm-successor/tools/nimb_swarm_r2c_successor.py seed "$GITHUB_REPOSITORY"
       - name: Persist assigned blocks only, without cross-repo writes
         run: |
           set -euo pipefail
           DEST=state/nimb_swarm/r1/3938ae2ae0d2869472d9df7f5e88249eaa648492d73a19d2bb7a41a03bc0f77b
           GEN66=state/nimb_swarm/r1/0cebf8b94564802d67afb62688d40208ca8ad469158728913a6e95d419f645f4
           AGENTS=state/nimb_swarm/r2b/c315d70804548b8c3e5dbb07d678fdf7eb52407b1c39cfbcaba8d3e6dbf0422b
-          git add -f -- "$DEST" "$GEN66" "$AGENTS"
+          NEXT=state/nimb_swarm/r2c/664a92909f279db1cd86d42aacf4c8c7d10e932b8a74f68c22e183d8fa9cf173
+          git add -f -- "$DEST" "$GEN66" "$AGENTS" "$NEXT"
           if ! git diff --cached --quiet; then
             git -c user.name=janus-nimb-seeder -c user.email=janus-nimb-seeder@users.noreply.github.com commit -m "NIMB SWARM R1: verified R65D pieces"
             git push origin HEAD:refs/heads/main
           fi
           SHA=$(git rev-parse HEAD)
           git fetch origin main
-          git diff --exit-code "$SHA" origin/main -- "$DEST" "$GEN66" "$AGENTS"
+          git diff --exit-code "$SHA" origin/main -- "$DEST" "$GEN66" "$AGENTS" "$NEXT"
           echo "NIMB_SEEDER_MAIN_READBACK=PASS $SHA"
