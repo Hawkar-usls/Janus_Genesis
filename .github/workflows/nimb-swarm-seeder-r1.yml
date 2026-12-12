@@ -26,18 +26,29 @@ jobs:
           sparse-checkout-cone-mode: false
           path: swarm-source
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 88fa867d5f5b230c9f0d7ae282d43da33e493c4c
+          sparse-checkout: tools/nimb_swarm_r12_generation66.py
+          sparse-checkout-cone-mode: false
+          path: swarm-generation66
+          persist-credentials: false
+      - name: Seed exact promoted generation 66 memory
+        run: python3 swarm-generation66/tools/nimb_swarm_r12_generation66.py seed "$GITHUB_REPOSITORY"
       - name: Verify original hashes and seed assigned immutable blocks
         run: python3 swarm-source/tools/nimb_swarm_r1.py seed "$GITHUB_REPOSITORY"
       - name: Persist assigned blocks only, without cross-repo writes
         run: |
           set -euo pipefail
           DEST=state/nimb_swarm/r1/3938ae2ae0d2869472d9df7f5e88249eaa648492d73a19d2bb7a41a03bc0f77b
-          git add -f -- "$DEST"
+          GEN66=state/nimb_swarm/r1/0cebf8b94564802d67afb62688d40208ca8ad469158728913a6e95d419f645f4
+          git add -f -- "$DEST" "$GEN66"
           if ! git diff --cached --quiet; then
             git -c user.name=janus-nimb-seeder -c user.email=janus-nimb-seeder@users.noreply.github.com commit -m "NIMB SWARM R1: verified R65D pieces"
             git push origin HEAD:refs/heads/main
           fi
           SHA=$(git rev-parse HEAD)
           git fetch origin main
-          git diff --exit-code "$SHA" origin/main -- "$DEST"
+          git diff --exit-code "$SHA" origin/main -- "$DEST" "$GEN66"
           echo "NIMB_SEEDER_MAIN_READBACK=PASS $SHA"
