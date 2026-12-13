@@ -18,6 +18,7 @@ from tools.genesis_beetle_memory_bridge import (
     BeetleBridgeError,
     fetch_producer_queue,
     sync,
+    _extend_chain,
 )
 
 
@@ -111,6 +112,38 @@ class BeetleMemoryBridgeTests(unittest.TestCase):
         previous = (self.home / 'memory/beetle/CURSOR.json').read_bytes()
         self.assertEqual(sync(self.inbox, self.home, self.queue)['status'], 'UP_TO_DATE')
         self.assertEqual((self.home / 'memory/beetle/CURSOR.json').read_bytes(), previous)
+
+    def test_real_ack_114_chain_continues_home_113(self):
+        # Genesis HOME commit 0d61816a and durable inbox commit d140c1be.
+        entry = {'sequence': 114, 'sha256': '2c21da31ef39825dca0e05f14ca22ac69f5c1f75cf264e56c92a8753639e51dc'}
+        self.assertEqual(
+            _extend_chain('14beb9049da89d381b25d74582c2c0316c1b86a3eff5f78bbaab1566e9aba32e', entry),
+            'd3fe04f14060ba7d125b3d3852b84fb6656e0f552b214be7f5b5deebc72ff67f')
+
+    def test_cursor_verifies_earlier_entries_before_noop_and_resume(self):
+        first = self.packet(1)
+        second = self.packet(2)
+        self.ack(second)
+        sync(self.inbox, self.home, self.queue)
+        before = self.cursor(), self.context()
+        first['sha256'] = second['sha256']
+        for entry in (second, self.packet(3)):
+            self.ack(entry)
+            with self.assertRaisesRegex(BeetleBridgeError, 'prefix integrity'):
+                sync(self.inbox, self.home, self.queue)
+            self.assertEqual((self.cursor(), self.context()), before)
+
+    def test_duplicate_batch_at_new_sequence_cannot_advance(self):
+        first = self.packet(1)
+        self.ack(first)
+        sync(self.inbox, self.home, self.queue)
+        before = self.cursor(), self.context()
+        replay = self.packet(2)
+        replay.update(batch_id=first['batch_id'], sha256=first['sha256'])
+        self.ack(replay)
+        with self.assertRaisesRegex(BeetleBridgeError, 'replayed producer batch'):
+            sync(self.inbox, self.home, self.queue)
+        self.assertEqual((self.cursor(), self.context()), before)
 
     def test_missing_ack_does_not_create_files(self):
         self.packet(1)

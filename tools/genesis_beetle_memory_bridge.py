@@ -100,6 +100,11 @@ def _project(item: dict, batch_id: str) -> dict:
     }
 
 
+def _extend_chain(previous: str, entry: dict) -> str:
+    return _hash(bytes.fromhex(previous) + entry['sequence'].to_bytes(8, 'big')
+                 + bytes.fromhex(entry['sha256']))
+
+
 def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict:
     if max_batches < 1 or max_batches > 256:
         raise BeetleBridgeError('invalid max_batches')
@@ -118,11 +123,17 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
         queue.get('target_repository') != REPOSITORY or
         not isinstance(entries, list) or queue.get('next_sequence') != len(entries) + 1):
         raise BeetleBridgeError('untrusted producer queue')
+    batch_ids = set()
     for seq, row in enumerate(entries, 1):
-        if (not isinstance(row, dict) or row.get('sequence') != seq or
-            not re.fullmatch(r'[0-9a-f]{20}', str(row.get('batch_id', ''))) or
-            not re.fullmatch(r'[0-9a-f]{64}', str(row.get('sha256', '')))):
+        if (not isinstance(row, dict) or type(row.get('sequence')) is not int or
+            row['sequence'] != seq or not isinstance(row.get('batch_id'), str) or
+            not re.fullmatch(r'[0-9a-f]{20}', row['batch_id']) or
+            not isinstance(row.get('sha256'), str) or
+            not re.fullmatch(r'[0-9a-f]{64}', row['sha256'])):
             raise BeetleBridgeError(f'broken queue sequence {seq}')
+        if row['batch_id'] in batch_ids:
+            raise BeetleBridgeError(f'replayed producer batch at sequence {seq}')
+        batch_ids.add(row['batch_id'])
     ack_seq = ack.get('last_sequence')
     if type(ack_seq) is not int or ack_seq < 0 or ack_seq > len(entries):
         raise BeetleBridgeError('receiver ACK not covered by producer queue')
@@ -135,7 +146,10 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
     projection_path = root / 'CONTEXT.json'
     cursor = _load(cursor_path, {})
     projection = _load(projection_path, {})
-    if cursor:
+    rolling = ZERO
+    if cursor_path.exists():
+        if not isinstance(cursor, dict) or not cursor:
+            raise BeetleBridgeError('invalid durable cursor')
         current = cursor.get('last_sequence')
         if (cursor.get('schema') != CURSOR_SCHEMA or
             cursor.get('target_repository') != REPOSITORY or
@@ -146,7 +160,14 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
             cursor.get('unverified_research_only') is not True or
             cursor.get('scientific_authority_delta') != 0):
             raise BeetleBridgeError('durable cursor conflicts with producer/receiver')
-        if (not projection or projection.get('schema') != PROJECTION_SCHEMA or
+        # Verify the complete committed prefix, even when ACK == cursor.
+        # Only use the already fetched queue. No old packet is loaded again.
+        for i in range(current):
+            rolling = _extend_chain(rolling, entries[i])
+        if rolling != cursor['rolling_sha256']:
+            raise BeetleBridgeError('committed producer prefix integrity failed')
+        if (not isinstance(projection, dict) or projection.get('schema') != PROJECTION_SCHEMA or
+            projection.get('source_batch_id') != cursor['batch_id'] or
             projection.get('last_sequence') != current or
             projection.get('target_repository') != REPOSITORY or
             projection.get('untrusted_research_only') is not True or
@@ -157,7 +178,7 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
             raise BeetleBridgeError('durable context projection integrity failed')
     else:
         current = 0
-        if projection:
+        if projection_path.exists():
             raise BeetleBridgeError('unpaired context projection')
 
     recent = list(projection.get('recent_items', [])) if projection else []
@@ -178,7 +199,6 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
     if current == ack_seq:
         return {'status': 'UP_TO_DATE', 'loaded': 0,
                 'last_sequence': current, 'scientific_authority_delta': 0}
-    rolling = cursor.get('rolling_sha256', ZERO)
     selected = entries[current:min(ack_seq, current + max_batches)]
     # Validate *all* selected payloads before advancing the durable cursor.
     new_items = []
@@ -223,7 +243,7 @@ def sync(inbox: Path, home: Path, queue: dict, *, max_batches: int = 96) -> dict
                 re.fullmatch(r'[0-9a-f]{64}', str(item['source_context_sha256']))):
                 raise BeetleBridgeError('invalid Beetle source context fingerprint')
             new_items.append(_project(item, entry['batch_id']))
-        rolling = _hash(bytes.fromhex(rolling) + entry['sequence'].to_bytes(8, 'big') + bytes.fromhex(entry['sha256']))
+        rolling = _extend_chain(rolling, entry)
     # Only a bounded read-only projection is duplicated. Original full batches
     # remain durably archived in beetle-memory and referenced by SHA-256.
     by_context = {item['context_id']: item for item in recent}
