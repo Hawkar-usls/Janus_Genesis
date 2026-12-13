@@ -17,6 +17,11 @@ import fnmatch
 import json
 from pathlib import Path
 
+if __package__:
+    from .armor_research_inventory import REVIEWED, reviewed_label
+else:
+    from armor_research_inventory import REVIEWED, reviewed_label
+
 ROOT = Path(__file__).resolve().parents[1]
 
 DIRECT_EFFECT_CALLS = {
@@ -168,16 +173,20 @@ def scan(path: Path) -> list[dict[str, object]]:
     if excluded(rel):
         return []
     try:
-        tree = ast.parse(path.read_text(encoding="utf-8"), filename=rel)
+        raw = path.read_bytes()
+        tree = ast.parse(raw.decode("utf-8"), filename=rel)
     except (OSError, UnicodeDecodeError, SyntaxError):
+        if rel in REVIEWED:
+            raise
         return []
-    label = classification(rel)
+    default_label = classification(rel)
     rows: list[dict[str, object]] = []
     for node in ast.walk(tree):
         if not isinstance(node, ast.Call):
             continue
         name = dotted(node.func)
         if name in DIRECT_EFFECT_CALLS:
+            label = reviewed_label(rel, raw, name) if rel in REVIEWED else default_label
             rows.append(
                 {
                     "path": rel,

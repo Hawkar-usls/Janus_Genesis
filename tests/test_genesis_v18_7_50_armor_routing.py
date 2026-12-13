@@ -114,5 +114,26 @@ class CanonicalArmorRoutingTests(unittest.TestCase):
             )
 
 
+class ResearchInventoryTests(unittest.TestCase):
+    def test_both_audits_bind_only_the_reviewed_source_and_call(self):
+        from tools import audit_armor_effect_drift_v18_7_50 as audit50
+        from tools import audit_armor_effect_drift_v18_7_51 as audit51
+        from tools.armor_research_inventory import REVIEWED, reviewed_label
+
+        root = Path(__file__).resolve().parents[1]
+        for rel, (_, primitive, label) in REVIEWED.items():
+            with self.subTest(path=rel):
+                path = root / rel
+                raw = path.read_bytes()
+                self.assertTrue(label.endswith("NOT_ARMOR_ADMITTED"))
+                self.assertIsNone(reviewed_label(rel, raw + b"\n", primitive))
+                self.assertIsNone(reviewed_label(rel, raw, "subprocess.Popen"))
+                self.assertIsNone(reviewed_label(rel + ".new", raw, primitive))
+                for audit in (audit50, audit51):
+                    rows = audit.scan(path)
+                    self.assertEqual([(r["call"], r["classification"]) for r in rows],
+                                     [(primitive, label)])
+
+
 if __name__ == "__main__":
     unittest.main()
