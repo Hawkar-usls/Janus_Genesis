@@ -1,0 +1,44 @@
+name: CROFT R1.9 broken cycle
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - tools/croft_broken_cycle_r19.py
+      - .github/workflows/croft-broken-cycle-r19.yml
+permissions:
+  contents: read
+jobs:
+  historical-controls:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/croft-r19-broken-cycle'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            /janus_genesis/agent.py
+            /janus_genesis/inventory.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run native agents and counterfactual controls offline
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          python -m py_compile tools/croft_broken_cycle_r19.py
+          PY="$(command -v python)"
+          sudo unshare --net -- runuser -u "$(id -un)" -- env -i PATH="$PATH" HOME="$RUNNER_TEMP" GITHUB_RUN_ID="$GITHUB_RUN_ID" GITHUB_SHA="$GITHUB_SHA" "$PY" tools/croft_broken_cycle_r19.py _demiurge "$RUNNER_TEMP/croft"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: croft-broken-cycle-r19
+          path: ${{ runner.temp }}/croft/
+          retention-days: 14
+          if-no-files-found: error
