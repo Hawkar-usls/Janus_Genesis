@@ -1,0 +1,106 @@
+name: GENESIS R1.2 Demiurge resident continuity
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths: ['research/demiurge-residence/**', '.github/workflows/demiurge-resident-r12.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: demiurge-resident-r12
+  cancel-in-progress: false
+jobs:
+  residence:
+    if: github.run_attempt == 1 && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/demiurge-resident-r12'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      digest: ${{ steps.seed.outputs.digest }}
+      python: ${{ steps.py.outputs.python-version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/demiurge-residence/
+            tools/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 566f09ee78f935a71d2fbf59d2626182fe46ad1a
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            janus_genesis/agent.py
+            janus_genesis/inventory.py
+            research/ancestral/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        id: py
+        with:
+          python-version: '3.11'
+      - id: seed
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = 566f09ee78f935a71d2fbf59d2626182fe46ad1a
+          python research/demiurge-residence/residence.py seed
+          echo "digest=$(sha256sum .janus-organ-residence/state.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Guard local cache quota
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          usage=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)
+          size=$(du -sb .janus-organ-residence | cut -f1)
+          [[ "$usage" =~ ^[0-9]+$ ]]
+          test "$size" -lt 1000000
+          test "$((usage+size+1000000))" -le 9000000000
+      - uses: actions/cache/save@v4
+        with:
+          path: .janus-organ-residence/state.json
+          key: demiurge-resident-r12-${{ github.run_id }}-${{ steps.py.outputs.python-version }}-${{ steps.seed.outputs.digest }}
+  wake:
+    needs: residence
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/demiurge-residence/
+            tools/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 566f09ee78f935a71d2fbf59d2626182fe46ad1a
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            janus_genesis/agent.py
+            janus_genesis/inventory.py
+            research/ancestral/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ needs.residence.outputs.python }}
+      - run: test ! -e .janus-organ-residence/state.json
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: .janus-organ-residence/state.json
+          key: demiurge-resident-r12-${{ github.run_id }}-${{ needs.residence.outputs.python }}-${{ needs.residence.outputs.digest }}
+          fail-on-cache-miss: true
+      - env:
+          DIGEST: ${{ needs.residence.outputs.digest }}
+          HIT: ${{ steps.cache.outputs.cache-hit }}
+        run: |
+          test "$HIT" = true
+          python research/demiurge-residence/residence.py restore "$DIGEST"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demiurge-resident-reference-receipt
+          path: resident-report.json
+          retention-days: 7
