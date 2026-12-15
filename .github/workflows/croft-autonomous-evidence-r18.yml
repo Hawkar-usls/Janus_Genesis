@@ -1,0 +1,64 @@
+name: CROFT R1.8 evidence acquisition
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - tools/croft_autonomous_evidence_r18.py
+      - .github/workflows/croft-autonomous-evidence-r18.yml
+permissions:
+  contents: read
+jobs:
+  bounded-research:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/croft-r18-autonomous-evidence'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: a7df8f1cb787a6760c9c77c06f49dbd4485e8d6e
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            /tools/key_resource_immunity.py
+            /tools/key_smartkeyring.py
+            /tools/key_cat_log_daily.py
+            /tools/beacon_external_receiver.py
+            /tools/demiurge_beetle_director.py
+            /tools/essence_beetle_core_bridge.py
+            /protocol/KEY_RESOURCE_IMMUNITY_R35.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/janus-lapis
+          ref: ec25e78a8e570c55e940838e426e3d2cc8a4d632
+          path: _lapis
+          persist-credentials: false
+          sparse-checkout: |
+            /tools/universal_beetle.py
+            /tools/beetle_shard_store.py
+            /tools/beetle_chronosync.py
+            /tools/wolfram_public_sources.py
+            /tools/wolfram_mcp_one_shot.py
+            /tools/wolfram_mcp_numeric_verify.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests==2.32.5
+      - name: Verify pins and run bounded public-source exam
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = a7df8f1cb787a6760c9c77c06f49dbd4485e8d6e
+          test "$(git -C _lapis rev-parse HEAD)" = ec25e78a8e570c55e940838e426e3d2cc8a4d632
+          PY="$(command -v python)"
+          env -i PATH="$PATH" HOME="$RUNNER_TEMP" GITHUB_RUN_ID="$GITHUB_RUN_ID" GITHUB_SHA="$GITHUB_SHA" "$PY" tools/croft_autonomous_evidence_r18.py _demiurge _lapis "$RUNNER_TEMP/croft"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: croft-autonomous-evidence-r18
+          path: ${{ runner.temp }}/croft/
+          retention-days: 14
+          if-no-files-found: error
