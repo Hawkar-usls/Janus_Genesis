@@ -1,534 +1,13 @@
 {
-  "batch_id": "e49e06a1e016a04a0683",
+  "batch_id": "a214e203e8d081d25f09",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "cbb6869084315dc20739753b",
-      "context_id": "ff2edd42f2e957c75e9b4f33",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "5dea0acbdba1c50f6f69049b1167ac2b71c57fdd723b3055169da073c5411606",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/IlluminaGenotypingArray",
-      "url": "https://zenodo.org/records/25265532"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "397e1d56a48be091ec98d006",
-      "context_id": "f54e904a5583335b23be34ef",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "16c221343f76e93d5a0ab5d160f58a7ccbbd80606f932f68c8d24017b87b1c80",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/JointGenotyping",
-      "url": "https://zenodo.org/records/25265550"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "879fda4ed15dcf9a182240e2",
-      "context_id": "c6c0541a41a48a390c84df21",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "6991ae260a27f31c531d52c50b3b69b94ca34bbd8647bb2b70d07147308e77ac",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "Pycrograph is a GPLv3 Python desktop application for building publication figures from fluorescence microscopy images. Raw files (TIFF, including ImageJ and MetaMorph TIFF/STK) are registered by reference and never modified; every display setting (per-channel window, gamma, colour lookup table, orientation) is re-applied at render time. Provenance follows PysternBlot: SHA-256 source verification, hash-chained operation log and integrity reports.",
-      "tags": [
-        "microscopy",
-        "immunofluorescence",
-        "figure",
-        "provenance",
-        "PySide6",
-        "Python",
-        "fluorescence microscopy",
-        "TIFF",
-        "MetaMorph",
-        "bioimaging",
-        "scientific software",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Pycrograph",
-      "url": "https://zenodo.org/records/25291806"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "1ab37a7857d21da092945f6c",
-      "context_id": "b5231270d53a274bdaf945ab",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "8f848e88363eabdfd58f903d9caa09f41ffbd2afa09c8d7c4936834e13a43623",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "High-performance geospatial analysis library, CLI and dynamic tile server in Rust: 221 algorithms (a subset also runs in the browser through 58 WebAssembly functions), streaming I/O for arbitrarily large DEMs, native CRS reprojection, windowed GeoTIFF and Cloud Optimized GeoTIFF reads (including ZSTD, band-interleaved, bottom-up and BigTIFF files such as the AlphaEarth Foundations embedding tiles), a native ECW decoder, an end-to-end satellite composite pipeline, foundation-model embeddings as first-class rasters (similarity maps, PCA false colour), embedded verifiable provenance in every output with a bit-exact determinism contract, and SurtGIS Server (`surtgis serve`), an analysis-first XYZ tile server with materialisation jobs where terrain operators, spectral formulas and embedding operators are tile-URL parameters. Covers terrain analysis, hydrology and remote sensing from a single dependency-free binary. This record archives the source of release v1.11.0.",
-      "tags": [
-        "GIS",
-        "raster",
-        "terrain analysis",
-        "hydrology",
-        "remote sensing",
-        "digital elevation model",
-        "tile server",
-        "Cloud Optimized GeoTIFF",
-        "Rust",
-        "WebAssembly",
-        "embeddings",
-        "provenance",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "SurtGIS: a high-performance raster geospatial analysis library, CLI and dynamic tile server in Rust",
-      "url": "https://zenodo.org/records/25291997"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "bc845a6802c4e50f88d366c9",
-      "context_id": "6ac088c8727392199396851a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "06c48633719e988d2cc98a20a6527bd4f418361baa5456fdeac841889b0bcffe",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "This dataset supports the study Gene selection shapes the apparent enrichment of PFOS annotations in colorectal cancer transcriptomes . We evaluated how reusing chemical annotations during gene selection affects enrichment estimates. We also assessed collagen expression in colorectal cancer using bulk, single-cell and spatial data. The human cohorts lacked individual PFOS measurements. The analyses do not establish an exposure effect. Version 1.2.0. Start with README.md in Selection_and_Fibroblast_Analyses_v1.2.0.zip . It provides the 16 scripts in the Supplementary Information, sections S2.20&ndash;S2.35, along with processed inputs, grouped chemical counts, results and replay tools for Fig. 4, Figs. S21&ndash;S22 and Tables S13&ndash;S21. The release covers conditional randomization, a 96-chemical comparison, cross-cohort enrichment and paired fibroblast analyses under alternative cell definitions. Read SOURCES.md for data provenance and terms. The full CTD report and the additional chemical-by-gene lists are excluded. Grouped statistics support verification of the corresponding tests. Earlier files. For a complete replay of the extension, retain Supplementary_Analysis.zip from version 1.1.0 . This archive contains the earlier 19 scripts, spatial and mouse analyses, and two inputs reused in the extension. Its Fig. 4 corresponds to Fig. S20 in the updated study. The original analysis, docking and four molecular dynamics trajectories are retained from version 1.0.0 . README_COL11A1_split.md describes the seven-part trajectory archive. Reuse. The included analyses start from the processing stages described in the documentation. The original public studies and third-party databases retain their own terms. Credit those sources as well as the version of this dataset used.",
-      "tags": [
-        "Perfluorooctane sulfonate",
-        "Colorectal cancer",
-        "Toxicogenomics",
-        "Fibroblasts",
-        "Spatial transcriptomics",
-        "Gene set enrichment",
-        "Coexpression networks",
-        "Conditional randomization",
-        "Single-cell transcriptomics"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility data and code for gene selection and enrichment of PFOS annotations in colorectal cancer transcriptomes",
-      "url": "https://zenodo.org/records/25262429"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "205d9ac69767fab67065b331",
-      "context_id": "4e37fca231a24fcdc13823df",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "7dd708a922512c2cc3f2c029b3759464c26b63815e7aea5dd6fbb0f3afc51940",
-      "source_published": "2026-12-02",
-      "source_updated": "",
-      "summary": "This deposit provides the frozen evaluation inputs and result records for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors . The primary manifest lists 98 evaluation cases: 50 retained comparisons, 30 independently fitted pipeline cases, 17 synthetic boundary fixtures, and one public WDBC pilot. The archive includes auxiliary fixtures, benchmark results, verification certificates, and ONNX #1226 replay results. The cold-chain evaluation uses frozen arrays derived from project CSVs generated with AI assistance. DATA_PROVENANCE.md documents the external IoT and logistics references and the available provenance. The saved simulation CSVs served as inputs to the verified feature-engineering replay. The frozen evaluation arrays in this deposit support reproduction of the reported selector experiments. To run the checks, extract IST_Zenodo_Dataset.zip into the root of the companion GitHub checkout at commit 97860c2b12e8c65be870c043bc6cd8fd1c1832fa and follow the repository README. SHA256SUMS_DATASET lists the checksums of the deposited files. Project-owned materials are released under the MIT License as described in LICENSE_DATASET . Third-party materials remain subject to their applicable upstream terms, as documented in DATA_PROVENANCE.md .",
-      "tags": [
-        "regression diagnosis",
-        "threshold selection",
-        "precision constraints",
-        "cold-chain simulation"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility Dataset for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors",
-      "url": "https://zenodo.org/records/24753078"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "1504529925aa8467c796b58c",
-      "context_id": "1df51d7e9985de4d1ba94913",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "7f50a1388247122805fa52d23bb28d3bc0b9602d5dea1f0c216dbb84f2d3edfd",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/IlluminaGenotypingArray",
-      "url": "https://zenodo.org/records/25265155"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "8605a92d8fd1ac2fdd3b8274",
-      "context_id": "166e76d6fd647eca0c97efb9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "95646e0ccf8369ec4f3bac2f26a04bd3da79851ca8ad55e58ac93d6592da0968",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/JointGenotyping",
-      "url": "https://zenodo.org/records/25265168"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "8a9a52e3d73678d86ee4741e",
-      "context_id": "cad8966ed4d0023957b5a1e7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "fair data",
-        "provenance"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "a8b398b685e6a36d0b4e8b4eb0b7f3fe699118c723347428dae995b60fdd4cc8",
-      "source_published": "2026-12-14",
-      "source_updated": "",
-      "summary": "APS E-LabNotebook (ELN) Community edition, release 2.5.0.98 (GitHub tag v2.5.0.98 , commit a801c9c2c55c67bc9027a77c894f9794022d0a9f ): Windows 64-bit desktop client, headless Model Context Protocol (MCP) server ( ELNCommunityMCP.exe ), and 26 public parser/viewer plugins for local SQLite notebooks. Key value-level provenance features in the 2.5 series include explicit file-to-file lineage links ( SourceFileId ), server-side write-time parser replay verification, MCP client/model/session attribution, append-only value revision history, version metadata across all 26 public parser/viewer plugins, replicate standard-deviation and first-order quadrature uncertainty propagation on derived values, per-value-type tolerance overrides, non-blocking specimen-code mismatch warnings, and RO-Crate 1.1 / W3C PROV-O JSON-LD archive export. Release 2.5.0.98 upgrades the optical-profilometry viewer/parser ( aps.fibps ) with wear-track recovery fixes, OpenGL 3D preview, and surface recovery. Archived files: ELN-Community-v2.5.0.98.zip (source code of GitHub tag v2.5.0.98 ), ELN-Community-v2.5.0.98-win64.zip (self-contained 64-bit Windows binary bundle containing ELNCommunity.exe , ELNCommunityMCP.exe , compiled parser plugins, sqlite3.dll , and runtime packages), ELNCommunitySetup-2.5.0.98.exe (Windows 64-bit installer), and SHA256SUMS.txt . GitHub release: https://github.com/APS-Techno/ELN-Community/releases/tag/v2.5.0.98 . Source repository: https://github.com/APS-Techno/ELN-Community .",
-      "tags": [
-        "electronic laboratory notebook",
-        "data provenance",
-        "research data management",
-        "FAIR data",
-        "Model Context Protocol",
-        "RO-Crate",
-        "W3C PROV"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "ELN Community 2.5.0.98",
-      "url": "https://zenodo.org/records/25223495"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "d30da06087c4a58e30e43356",
-      "context_id": "91fb55c723e4fb0c570eb928",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.625,
-      "source": "arxiv",
-      "source_context_sha256": "72ebfdde9bb618cf40818e038c054497a5b865e8128e58d894a57ef0e1c44579",
-      "source_published": "2026-12-15T16:24:27Z",
-      "source_updated": "2026-12-15T16:24:27Z",
-      "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
-      "tags": [
-        "cs.GT"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
-      "url": "https://arxiv.org/abs/2612.24805v1"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "7d2d014c487263fe5d5d3cfa",
-      "context_id": "8d39ac56c8d2db7098c32173",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.625,
-      "source": "zenodo",
-      "source_context_sha256": "f71a5107d11da7e8d4f27e7303d4108fac0f746fe8095c966b706a8bbf2869e4",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "This repository contains the reproducibility package accompanying the manuscript entitled \"Spectral Classification and Inverse Design of Finite Effective Vacuum Potentials\", submitted to Acta Physica Polonica B. The package includes Python source code, synthetic numerical datasets, computational results, figures, execution logs, supplementary analytical and numerical documentation, and reproduction instructions for experiments PUB-E4&ndash;PUB-E31. The experiments investigate spectral moment compensation, ultraviolet convergence, sign classification, inverse spectral design, numerical conditioning, and local spectral feasibility boundaries. The study is restricted to finite one-loop vacuum contributions in a prescribed scalar background. No external empirical datasets are required. A SHA-256 manifest is included to verify file integrity.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Spectral Classification and Inverse Design of Finite Effective Vacuum Potentials – Reproducibility Package",
-      "url": "https://zenodo.org/records/25291465"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "9dbd09884ef1acc7ca6ec2ed",
-      "context_id": "8871eb8d87ecee0056e79beb",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::FORWARD",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reproducibility"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.625,
-      "source": "arxiv",
-      "source_context_sha256": "8dcfe5579622c64cb2d89c0444ae0b75406d6acf1c97a5ceb744059344be3984",
-      "source_published": "2026-12-15T08:16:54Z",
-      "source_updated": "2026-12-15T08:16:54Z",
-      "summary": "Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or parametric. External approaches commonly rely on retrieval-augmented generation (RAG), which injects large amounts of retrieved CPGs into the model context, following a \"Guideline as Context\" paradigm. Parametric approaches encode guideline knowledge into model parameters, yet still fail to transform guidelines into explicit, traceable, and easily updatable decision control logic. To address these limitations, we propose CPGAgent, a guideline-grounded framework that introduces a \"Guidelines as Control Logic\" paradigm for multimodal sequential clinical decision-making. Our main idea is to encode CPGs as latent guideline memory slots and dynamically activate relevant slots according to evolving patient states, enabling guideline-guided trajectory planning. For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. We further develop a guideline-grounded evaluation framework with trajectory-planning rubrics, assessing guideline-consistent planning across the entire clinical trajectory. Experiments show that CPGAgent achieves the best overall trajectory performance across three cancer types, performing comparably to the strongest baseline on LUAD and outperforming the strongest baselines by 4.1 and 3.6 points on UCEC and NPC, respectively. Anonymized code is provided in the reproducibility statement.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
-      "url": "https://arxiv.org/abs/2612.23986v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "135aa44396cf0e6275483cf6",
-      "context_id": "f59c6354e1b5dcdefe10f9f2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "memory consolidation",
-        "reconstruction",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.9583,
-      "source": "arxiv",
-      "source_context_sha256": "bba3c5a016fb605f740d69ab4b7c149bd9d5b48b97749b0233433c10d5e1d0bc",
-      "source_published": "2026-12-15T17:38:39Z",
-      "source_updated": "2026-12-15T17:38:39Z",
-      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-      "url": "https://arxiv.org/abs/2612.24958v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "692bdde937f5334b52e9fab2",
-      "context_id": "db69af63cc4a6d020d45e8ab",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "reconstruction",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.125,
-      "source": "arxiv",
-      "source_context_sha256": "b11fe81a5800306abed68691cf43b14569f1f856f89c6c5ceeca04a4f8f822d3",
-      "source_published": "2026-12-15T05:23:52Z",
-      "source_updated": "2026-12-15T05:23:52Z",
-      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
-      "tags": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
-      "url": "https://arxiv.org/abs/2612.23758v1"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "397e1d56a48be091ec98d006",
-      "context_id": "b29e5dbd2affb93810a6e703",
+      "candidate_id": "bb092882f49117f393dffbd6",
+      "context_id": "b10140875d5c975dd2012069",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::REVERSE",
@@ -549,178 +28,23 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 9.0417,
       "source": "zenodo",
-      "source_context_sha256": "d044077e41ee6a5062d079d5585debfa77f1a35a16b416882495b504e7f0923b",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/JointGenotyping",
-      "url": "https://zenodo.org/records/25265550"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "1ab37a7857d21da092945f6c",
-      "context_id": "9dafae94cda5c2460227ad9e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "d2b1fafed0a62e4492daa5de9fd6993f7761015c68a231bb19b12c927968c13b",
+      "source_context_sha256": "0208414fcb7e6493ce0e60c37b901deef604a98c8447bb3985e11983e3f46a6d",
       "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "High-performance geospatial analysis library, CLI and dynamic tile server in Rust: 221 algorithms (a subset also runs in the browser through 58 WebAssembly functions), streaming I/O for arbitrarily large DEMs, native CRS reprojection, windowed GeoTIFF and Cloud Optimized GeoTIFF reads (including ZSTD, band-interleaved, bottom-up and BigTIFF files such as the AlphaEarth Foundations embedding tiles), a native ECW decoder, an end-to-end satellite composite pipeline, foundation-model embeddings as first-class rasters (similarity maps, PCA false colour), embedded verifiable provenance in every output with a bit-exact determinism contract, and SurtGIS Server (`surtgis serve`), an analysis-first XYZ tile server with materialisation jobs where terrain operators, spectral formulas and embedding operators are tile-URL parameters. Covers terrain analysis, hydrology and remote sensing from a single dependency-free binary. This record archives the source of release v1.11.0.",
+      "summary": "Declarative, unprivileged experiment-execution and measurement harness that compiles a Compose-like specification into an inspectable Slurm batch script with schema-stable run provenance, self-verifying artifact bundles, and degradation-aware multi-node telemetry.",
       "tags": [
-        "GIS",
-        "raster",
-        "terrain analysis",
-        "hydrology",
-        "remote sensing",
-        "digital elevation model",
-        "tile server",
-        "Cloud Optimized GeoTIFF",
-        "Rust",
-        "WebAssembly",
-        "embeddings",
-        "provenance",
+        "slurm",
+        "hpc",
+        "compose",
+        "containers",
+        "enroot",
+        "apptainer",
+        "performance-engineering",
         "reproducibility"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "SurtGIS: a high-performance raster geospatial analysis library, CLI and dynamic tile server in Rust",
-      "url": "https://zenodo.org/records/25291997"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "205d9ac69767fab67065b331",
-      "context_id": "270e3ad9d31a02983c453cc8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "f2a3e055b5379eb78191caf0f67390bc8848cf63b07b39a2efd7f0ee635a151f",
-      "source_published": "2026-12-02",
-      "source_updated": "",
-      "summary": "This deposit provides the frozen evaluation inputs and result records for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors . The primary manifest lists 98 evaluation cases: 50 retained comparisons, 30 independently fitted pipeline cases, 17 synthetic boundary fixtures, and one public WDBC pilot. The archive includes auxiliary fixtures, benchmark results, verification certificates, and ONNX #1226 replay results. The cold-chain evaluation uses frozen arrays derived from project CSVs generated with AI assistance. DATA_PROVENANCE.md documents the external IoT and logistics references and the available provenance. The saved simulation CSVs served as inputs to the verified feature-engineering replay. The frozen evaluation arrays in this deposit support reproduction of the reported selector experiments. To run the checks, extract IST_Zenodo_Dataset.zip into the root of the companion GitHub checkout at commit 97860c2b12e8c65be870c043bc6cd8fd1c1832fa and follow the repository README. SHA256SUMS_DATASET lists the checksums of the deposited files. Project-owned materials are released under the MIT License as described in LICENSE_DATASET . Third-party materials remain subject to their applicable upstream terms, as documented in DATA_PROVENANCE.md .",
-      "tags": [
-        "regression diagnosis",
-        "threshold selection",
-        "precision constraints",
-        "cold-chain simulation"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility Dataset for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors",
-      "url": "https://zenodo.org/records/24753078"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "879fda4ed15dcf9a182240e2",
-      "context_id": "0c3c0d33a40f46cd7d2ba636",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "90077597abba0f68081ec067c6ecd8686da6cbd9d5c30e4e26c24fba5140f26c",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "Pycrograph is a GPLv3 Python desktop application for building publication figures from fluorescence microscopy images. Raw files (TIFF, including ImageJ and MetaMorph TIFF/STK) are registered by reference and never modified; every display setting (per-channel window, gamma, colour lookup table, orientation) is re-applied at render time. Provenance follows PysternBlot: SHA-256 source verification, hash-chained operation log and integrity reports.",
-      "tags": [
-        "microscopy",
-        "immunofluorescence",
-        "figure",
-        "provenance",
-        "PySide6",
-        "Python",
-        "fluorescence microscopy",
-        "TIFF",
-        "MetaMorph",
-        "bioimaging",
-        "scientific software",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Pycrograph",
-      "url": "https://zenodo.org/records/25291806"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "7d2d014c487263fe5d5d3cfa",
-      "context_id": "949d9cb753bbd2b2d83bca69",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.9167,
-      "source": "zenodo",
-      "source_context_sha256": "618e2b540a50e746800aa0f4c9cecae4d4de980c904664f50e872af6e80df7ef",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "This repository contains the reproducibility package accompanying the manuscript entitled \"Spectral Classification and Inverse Design of Finite Effective Vacuum Potentials\", submitted to Acta Physica Polonica B. The package includes Python source code, synthetic numerical datasets, computational results, figures, execution logs, supplementary analytical and numerical documentation, and reproduction instructions for experiments PUB-E4&ndash;PUB-E31. The experiments investigate spectral moment compensation, ultraviolet convergence, sign classification, inverse spectral design, numerical conditioning, and local spectral feasibility boundaries. The study is restricted to finite one-loop vacuum contributions in a prescribed scalar background. No external empirical datasets are required. A SHA-256 manifest is included to verify file integrity.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Spectral Classification and Inverse Design of Finite Effective Vacuum Potentials – Reproducibility Package",
-      "url": "https://zenodo.org/records/25291465"
+      "title": "hpc-compose: Compose-like specs for single-allocation Slurm jobs across HPC runtime backends",
+      "url": "https://zenodo.org/records/25294789"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -756,41 +80,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
       "url": "https://arxiv.org/abs/2612.24958v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "cced66c38ae99e51c15381cd",
-      "context_id": "d8309aae56cabd0e8a4c1ae4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "b1a4e32aa405c2214dcf8c7183db3711eeec63a85b05ae1adf156f3d9900d276",
-      "source_published": "2026-12-15T13:34:48Z",
-      "source_updated": "2026-12-15T13:34:48Z",
-      "summary": "We study the inverse problem of recovering the potential of a Sturm-Liouville operator from finitely many eigenvalues associated with two families of boundary conditions. As a baseline, we consider a supervised neural network trained on simulated spectra. Our main approach is an unsupervised variable-projection physics-informed neural network (VP-PINN). It represents the potential in a cosine basis and the eigenfunctions by neural networks satisfying the boundary conditions exactly. The method alternates two blocks, the approximation of the eigenfunctions and the reconstruction of the potential, which reduces to a linear least-squares problem. No eigenvalue solver, damping or regularization parameter is required. We show that the minimum of the network loss coincides with the squared spectral residual up to the network approximation error. We derive the Jacobian of the reference problem at zero potential in closed form, which determines the truncation order. We also bound the reconstruction error in terms of the mismatch between the truncated model and the spectral data. Numerical experiments examine the truncation order, the conditioning, the number of eigenvalues and noise in the data, with all reconstructions reported against an information ceiling.",
-      "tags": [
-        "math.NA"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "A variable-projection physics-informed neural network for the inverse Sturm-Liouville problem with two spectra",
-      "url": "https://arxiv.org/abs/2612.24471v1"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -864,13 +153,13 @@
       "url": "https://arxiv.org/abs/2612.23758v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "382102f62dd7598ab4b6a28d",
-      "context_id": "3e49e8d3d7ab7fa94cc8e230",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "999f0dbd1fa74683afaef48e",
+      "context_id": "6fb02fbbbeae10667de84e36",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -880,36 +169,65 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "memory",
-        "reconstruction",
-        "retrieval"
+        "inverse",
+        "inversion"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.2083,
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "e94974a8688f9b86bdc1c3f9e213fdbb64c3cd26ad09f51fd802a025091dc703",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "This dataset contains monthly nitrous oxide (N 2 O) flux estimates and simulated mixing ratios from atmospheric inversions over Europe using CIF-FLEXPART. Fluxes are provided on a 0.5&deg; grid for 2005-2023 and on a 0.2&deg; grid for 2018-2023. The dataset includes monthly gridded fluxes and country-level totals. &nbsp; N 2 O flux uncertainty for 2022 at 0.5&deg; The uncertainty file provides three levels of uncertainty. The annual values below are for the combined EU27+3 total. Level 1 ( ) &nbsp; - Monte Carlo uncertainty: Level 1 is the sample standard deviation of the posterior flux estimates from 50 ( ) Monte Carlo inversion realizations. The mean annual values for EU27+3 countries are as below The mean of the posteriors &nbsp; = 861.8 Gg N2O (the 50 values &nbsp; range from 839.3 to 886.9 Gg). &nbsp; &nbsp; = 9.08 Gg. &nbsp; Level 2 ( ) &ndash; Background mixing ratio uncertainty: Level 2 is the absolute difference between two inversions that use the same GAINS prior and different background N 2 O mixing ratios. Compare the two background inversions with the REF prior (GAINS): CAMS background (REF) 908.0 and FPCTM background 977.0 Gg N2O. The annual values for EU27+3 countries are as below &nbsp; = 68.964 Gg Take the whole difference as 1 sigma, as it measures how much the REF changes with the other background). &nbsp; Level 3 - Combined uncertainty: Level 3 is the quadratic sum of the Level 1 and Level 2 uncertainties, giving an annual combined uncertainty of &nbsp; &nbsp; = 69.559 Gg &nbsp; The uncertainties describe the completeness of the uncertainty characterization, not the quality of the inversion, and they are not related to the tiers of the IPCC inventory guidelines.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Monthly European N2O fluxes, uncertainties and simulated mixing ratios quantified by inverse modeling using FLEXPART and CIF",
+      "url": "https://zenodo.org/records/25277848"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "5d9695e7704f09f75cc50ea5",
+      "context_id": "d9b8e9a945013305503b7f83",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.125,
       "source": "arxiv",
-      "source_context_sha256": "60c8ed18ca334ec9e9e6610916800cd773ffad0966090ea192c69524e8e169d6",
-      "source_published": "2026-12-15T18:42:20Z",
-      "source_updated": "2026-12-15T18:42:20Z",
-      "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced networks with severe size and connectivity constraints remains unclear. We investigate associative memory and pattern completion in CA3-inspired spiking neural networks with three cell types, reduced by scale factors of 1:100, 1:1,000 and 1:10,000 and compare them with a full-scale model of 84,053 neurons. We propose a joint optimization of resting activity, firing rates and memory, and use it to tune the network parameters. We evaluate retrieval with a correlation-based reconstruction score. We also report other memory measures precision, recall, and the specificity of recall to the cued assembly. When half of an assembly was cued, the reduced networks completed patterns on held-out random seeds at least as accurately as the full-scale network and almost no cell outside the cued assembly fired. Even when only 30% of the assembly was cued, recall stayed accurate, failing only in cases of severe pattern degradation or insufficient training. One recall in the reduced networks required 51 to 904 times fewer synaptic operations than in the full-scale network, in which most synaptic operations were due to background activity and interneuron types not included in the reduced networks. These results indicate that core CA3-like associative-memory properties can persist under strong structural and activity constraints and motivate compact, biologically grounded approaches to neuromorphic memory.",
+      "source_context_sha256": "05c98d2e6bbf7bce186601a4b4b54dcd17d9a9ce5d50f25fee114b17041b3da6",
+      "source_published": "2026-11-10T07:45:00Z",
+      "source_updated": "2026-12-15T08:59:31Z",
+      "summary": "Grid mismatch in wideband underwater acoustic channel estimation leaves structured strong-path cancellation residuals that spawn spurious peaks or mask weak arrivals, converting parameter errors into model-order errors. We propose RC-SAGE--Brent, a residual-closed-loop estimator coupling continuous delay--scale refinement with bidirectional support revision. Each cycle alternates ambiguity-constrained Brent searches with candidate validation, resolution-constrained pruning, and residual redetection, while an observable signal-to-residual penalty suppresses ambiguity-ridge overfitting on linear frequency modulation probes. Theory links off-grid errors to residual curvature, conditional Fisher information, and weak-path detectability. Ablations, paired benchmarks, measured-IR analyses, and measurement-informed replays verify improved order stability, channel reconstruction, and multicarrier equalization performance.",
       "tags": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG",
         "eess.SP"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-      "url": "https://arxiv.org/abs/2612.25084v1"
+      "title": "Residual-Closed-Loop SAGE-Brent Estimation for Unknown-Order Wideband Underwater Acoustic Channels",
+      "url": "https://arxiv.org/abs/2611.13699v2"
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "397e1d56a48be091ec98d006",
-      "context_id": "d70a5dcbe9b90bf81c7443d1",
+      "candidate_id": "653d346a621678bb37e2b9bd",
+      "context_id": "747e2dc2a7682026a37219cc",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -920,29 +238,29 @@
       ],
       "keyword_hits": [
         "provenance",
-        "reproducibility"
+        "research object"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
+      "score": 6.0417,
       "source": "zenodo",
-      "source_context_sha256": "324b87f2c4b4a58a7c6c6857afb394a1765f7fbbc101ce5ae88e473e91f8deea",
-      "source_published": "2026-12-15",
+      "source_context_sha256": "50b5bd3ca94aa20e418c77612d4fe4152fbe8a782c941f9afa87e20a3edf8988",
+      "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "Welcome to WARP WARP (WDL Analysis Research Pipelines) repository is a collection of cloud-optimized pipelines for processing biological data from the Broad Institute Data Sciences Platform and collaborators. The contents of this repository are open source and released under the BSD 3-Clause license . Table of Contents WARP Overview Navigating WARP Using WARP WARP Versioning and Releasing Testing in WARP Feedback Acknowledgements WARP Overview WARP pipelines provide robust, standardized data analysis for the Broad Institute Genomics Platform and large consortia like the Human Cell Atlas and the BRAIN Initiative. You can count on WARP for rigorously scientifically validated, high scale, reproducible and open source pipelines. Our pipelines are written as \"workflows\" using the Workflow Description Language (WDL) and they process a broad spectrum of \"omic\" and array-related datasets (see the overview table below). | Pipeline Category | Data Types | | --- | --- | | Germline Variant Discovery | Genomes, Exomes | | Genotyping Arrays | Variant discovery, Chip validation, Joint array analysis | | Single-cell/nuclei Transcriptomics | Droplet based (10x Genomics), Smartseq2 | | Single-cell Epigenomics | Single nuclei ATAC-seq, Single nuclei MethylC-seq | | Joint Genotyping | Genomes, Exomes | | Somatic Alignment (beta) | Exomes | Try our pipelines in Terra , a platform for collaborative cloud analysis! Learn how in the Using WARP section. Navigating WARP All versioned and released pipelines are in one of the three pipelines subdirectories: broad (pipelines for the Broad Institute's Genomics Platform), cemba (pipelines for the BRAIN Initiative) or skylab (pipelines for the Human Cell Atlas Project). Each pipeline directory hosts a main workflow WDL that includes a pipeline version number and a corresponding changelog file. Workflows may call additional WDLs, referred to as tasks, that are located in the tasks directory. Pipelines that are in progress or have not yet been validated are in the beta-pipelines folder. Using WARP There are three ways to use WARP pipelines: 1. Download the workflow and run on a WDL-compatible execution engine WDL workflows run on multiple systems, including Cromwell , miniWDL , and dxWDL (see the openwdl documentation ). To run a pipeline's latest release, first navigate to WARP Releases , search for your pipeline's tag, and download the pipeline's assets (the WDL workflow, the JSON, and the ZIP with accompanying dependencies; see Optimus example below). You can also access a pipeline's release page by selecting the pipeline version number at the top of the pipeline's README. After downloading the pipeline's assets, launch the workflow following your execution engine's instructions. 2. Run the pipeline in Terra Several WARP pipelines are available in public workspaces on the Terra cloud platform. These workspaces include both the WDL workflow and downsampled data so that you can test the pipeline at low-cost. If you are new to Terra, you can get started by registering with your Google account and visiting Terra Support . After registration, search for WARP-related workspaces with the \"warp-pipelines\" tag. To test the pipeline, clone (make a copy of) the workspace following the instructions in this Terra Support guide . 3. Run or export the pipeline from Dockstore Dockstore is a GA4GH compliant open platform for sharing Docker-based tools like WDL workflows. You can find WARP pipelines in Dockstore and run them on the Dockstore platform or export them to other platforms (including Terra). To view all available pipelines, just search \"warp\" in the Dockstore search and browse the workflow list. See Dockstore documentation for details on launching the workflow. WARP Versioning and Releasing Pipelines in WARP are versioned semantically to support reproducibility in scientific analysis and provide clearer analysis provenance. Version numbers allow researchers to confirm their data has all been processed in a compati",
+      "summary": "his study presents a non-destructive archaeometric investigation of a monumental openwork white nephrite Bi disc provisionally attributed to the Liangzhu culture of Late Neolithic China (3300&ndash;2300 BCE). The object is distinguished by its monumental character, elaborate openwork composition, sophisticated carving, predominantly white nephrite material and pronounced heterogeneity of surface alteration. Micro-Raman spectroscopy, optical microscopy and comparative mineralogical analysis were employed to investigate the mineralogical composition and structural preservation of a visibly altered, opaque white surface zone. The experimental Raman spectra exhibit reproducible bands at approximately 222, 325, 371, 684, 1038, 1095, 3668 and 3693 cm⁻&sup1;. The principal spectral features are consistent with a calcium-magnesium amphibole belonging to the tremolite series, the principal mineral constituent of many archaeological nephrite artifacts associated with the Liangzhu culture. Particular scientific significance is assigned to the preservation of pronounced hydroxyl-related Raman bands within the altered white surface. This observation indicates the survival of hydroxyl-bearing mineral structures despite substantial changes in the optical appearance of the material. A complementary archaeometric criterion is proposed based on the integrated investigation of structural hydroxyl preservation, surface alteration, mineralogical composition and archaeological typology. Comparative analysis with published investigations of excavated Liangzhu jades, including specimens from Fanshan, Yaoshan and Sidun, establishes meaningful mineralogical and methodological correspondences. Geological studies of Xiaomeiling nephrite in Jiangsu Province provide an additional framework for investigating the potential geographical provenance of the raw material. The results support the scientific relevance of evaluating the investigated Bi disc within the jade-working traditions of the lower Yangtze River region. Hydroxyl preservation is proposed as a complementary indicator of material transformation history rather than an independent chronological measurement. Keywords: Liangzhu culture; Bi disc; white nephrite; Raman spectroscopy; structural hydroxyl groups; OH preservation; chronological attribution; archaeometry; surface alteration; tremolite; Xiaomeiling; Chinese Neolithic; jade provenance. 1. Introduction The Liangzhu culture represents one of the most sophisticated jade-producing societies of prehistoric East Asia. Developing in the lower Yangtze River region between approximately 3300 and 2300 BCE, it established highly specialized traditions of jade craftsmanship, ritual expression and monumental artistic production. Nephrite artifacts, including Bi discs, Cong tubes, Yue axes and ceremonial ornaments, constitute a fundamental component of Liangzhu material culture. The mechanical toughness of nephrite, resulting from its characteristic interlocking mineral aggregates, requires considerable technical expertise in cutting, drilling, grinding and polishing. Monumental nephrite objects incorporating complex openwork compositions are particularly significant for investigations of specialized craftsmanship, raw material selection and technological organization. Archaeometric investigations of excavated Liangzhu jades have demonstrated the widespread use of tremolite and amphiboles belonging to the tremolite&ndash;actinolite series (Gan et al., 2010). Recent mineralogical studies have further emphasized the importance of combining Raman spectroscopy, infrared spectroscopy, microstructural observations and geological provenance analysis when investigating archaeological nephrite (Li et al., 2021; Li et al., 2022). The present investigation develops this multidisciplinary approach by assigning particular importance to the preservation of structural hydroxyl groups within visibly altered nephrite surfaces. The principal research objectives are to chara",
       "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "github.com/broadinstitute/warp/JointGenotyping",
-      "url": "https://zenodo.org/records/25265550"
+      "title": "Archaeometric Investigation of a Monumental Openwork White Nephrite Bi Disc Attributed to the Liangzhu Culture: Raman Spectroscopy, Surface Alteration and Hydroxyl Group Preservation as a Complementary Criterion for Chronological Attribution",
+      "url": "https://zenodo.org/records/25295019"
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "879fda4ed15dcf9a182240e2",
-      "context_id": "b6c45ecdcfbfeca6161b0f45",
+      "candidate_id": "27cf8fb4c7cb6c29e3ef4fdb",
+      "context_id": "758de714b96ca3f9c6dc6fdb",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -952,43 +270,30 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "provenance",
-        "reproducibility"
+        "reconstruction",
+        "recovery"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
+      "score": 5.9167,
       "source": "zenodo",
-      "source_context_sha256": "911fc60b885507706848d30466a48aed16ff7a63cda677fb32356d3d322e2d3d",
+      "source_context_sha256": "0492256eaa665aa557ce4a8dce37fd204fcd8eb85dc4eb2731c0e00f6f702222",
       "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "Pycrograph is a GPLv3 Python desktop application for building publication figures from fluorescence microscopy images. Raw files (TIFF, including ImageJ and MetaMorph TIFF/STK) are registered by reference and never modified; every display setting (per-channel window, gamma, colour lookup table, orientation) is re-applied at render time. Provenance follows PysternBlot: SHA-256 source verification, hash-chained operation log and integrity reports.",
-      "tags": [
-        "microscopy",
-        "immunofluorescence",
-        "figure",
-        "provenance",
-        "PySide6",
-        "Python",
-        "fluorescence microscopy",
-        "TIFF",
-        "MetaMorph",
-        "bioimaging",
-        "scientific software",
-        "reproducibility"
-      ],
+      "summary": "How can an artificial intelligence recognize a valuable self-modification when that modification makes its immediate performance worse, changes its future learning capabilities, and determines which subsequent improvements become accessible? Ŋeul&iacute;xa II ∿ Hae&uacute;rim investigates this fundamental obstacle to autonomous recursive self-improvement (RSI) through a mathematical formulation of the credit-assignment problem discussed by Marvin Minsky, one of the founders of artificial intelligence, in his foundational 1961 publication Steps Toward Artificial Intelligence . The research introduces a framework in which a self-modifying program can reconstruct the consequences of ordered modifications using terminal evaluations, discover otherwise hidden opportunities for improvement, identify globally optimal modification sequences under explicit structural assumptions, and redesign the experiments through which it evaluates its subsequent versions. The central principle is that the value of a self-modification can depend on the future capabilities it makes attainable. An apparently detrimental modification may enable a sequence of subsequent modifications that produces a substantially superior system. Conventional attribution methods can assign negative credit to precisely those changes that are necessary for reaching a globally optimal outcome. 1. Mathematical foundations of autonomous recursive self-improvement The manuscript presents 12 theorems with proposed mathematical proofs, integrating ideas from credit assignment, weighted automata, experimental design, information recovery, dynamic programming and sequential decision theory. The principal contributions include: Exact identification of the minimum number of distinguishable future-response states required to represent a self-modifying program. Reconstruction of complete terminal-response functions from limited black-box evaluations under explicit identification conditions. Globally optimal modification-sequence recovery through continuation-dependent credit assignment. Mathematical conditions determining when previously acquired knowledge can be reused after an objective changes. Matching upper and lower bounds on adaptive experimentation complexity. Minimax-optimal prediction design over exponentially large families of modification sequences. Exact characterization of evidence loss and corruption thresholds under the specified sampling model. Constructive mechanisms for improving the experimental strategy used by the self-improvement controller itself. 2. Discovery of improvements invisible to averaged credit assignment One of the most consequential results is a mathematical construction demonstrating that an optimal modification sequence can remain completely invisible to an extensive family of averaged attribution measurements. The construction permits every pinned expectation through a prescribed interaction order to vanish identically, across all common independent sampling probabilities, while an optimal sequence remains recoverable through carefully selected ordered experiments. In a synthetic demonstration involving 1,024 modification commands and 894 hidden search bits , all associated averaged measurements through interaction order 64 provided zero information about the hidden solution. Nevertheless, the proposed method recovered a maximizing sequence using 13,529 terminal evaluations across 1,024 adaptive rounds. This establishes a rigorous separation between the information available through these averaged credit measurements and the information recoverable through structured sequential experimentation. 3. Exact recovery across an exponentially large modification space The principal applied experiment investigates a self-modifying prediction program operating on 1,797 handwritten-digit images. The system executes 67 binary commands, producing a theoretical space of: \\[ 2^{67}=147,573,952,589,676,412,928 \\] possible modification sequences. Using only 1,02",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Pycrograph",
-      "url": "https://zenodo.org/records/25291806"
+      "title": "Ŋeulíxa II ∿ Haeúrim - Credit Assignment for Recursive Self-Improvement from Terminal Feedback, Exact Recovery of Optimal Edit Sequences, and Robust Experimental Design",
+      "url": "https://zenodo.org/records/25306974"
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "205d9ac69767fab67065b331",
-      "context_id": "b26e25f8217308900937b50b",
+      "candidate_id": "61bc703966a1ed732f43cc80",
+      "context_id": "d609814e758c0ace1f8d9d30",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -998,78 +303,179 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "provenance",
         "reproducibility"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
+      "score": 4.625,
       "source": "zenodo",
-      "source_context_sha256": "5555b1f731ab60925f0ff8a30f54e8f12f64dc5efb8ae191117237f17396dd35",
-      "source_published": "2026-12-02",
-      "source_updated": "",
-      "summary": "This deposit provides the frozen evaluation inputs and result records for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors . The primary manifest lists 98 evaluation cases: 50 retained comparisons, 30 independently fitted pipeline cases, 17 synthetic boundary fixtures, and one public WDBC pilot. The archive includes auxiliary fixtures, benchmark results, verification certificates, and ONNX #1226 replay results. The cold-chain evaluation uses frozen arrays derived from project CSVs generated with AI assistance. DATA_PROVENANCE.md documents the external IoT and logistics references and the available provenance. The saved simulation CSVs served as inputs to the verified feature-engineering replay. The frozen evaluation arrays in this deposit support reproduction of the reported selector experiments. To run the checks, extract IST_Zenodo_Dataset.zip into the root of the companion GitHub checkout at commit 97860c2b12e8c65be870c043bc6cd8fd1c1832fa and follow the repository README. SHA256SUMS_DATASET lists the checksums of the deposited files. Project-owned materials are released under the MIT License as described in LICENSE_DATASET . Third-party materials remain subject to their applicable upstream terms, as documented in DATA_PROVENANCE.md .",
-      "tags": [
-        "regression diagnosis",
-        "threshold selection",
-        "precision constraints",
-        "cold-chain simulation"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility Dataset for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors",
-      "url": "https://zenodo.org/records/24753078"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "1ab37a7857d21da092945f6c",
-      "context_id": "1569049a4911913d12d1abef",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "0c79ad1304ea5d956f8bfcd27bb848722f3f5bbdfd5c7ba85366d80395ddd8c8",
+      "source_context_sha256": "06063f3e17c6df9617e623958589f62e97cdee19ac97ba148c597982ac716aee",
       "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "High-performance geospatial analysis library, CLI and dynamic tile server in Rust: 221 algorithms (a subset also runs in the browser through 58 WebAssembly functions), streaming I/O for arbitrarily large DEMs, native CRS reprojection, windowed GeoTIFF and Cloud Optimized GeoTIFF reads (including ZSTD, band-interleaved, bottom-up and BigTIFF files such as the AlphaEarth Foundations embedding tiles), a native ECW decoder, an end-to-end satellite composite pipeline, foundation-model embeddings as first-class rasters (similarity maps, PCA false colour), embedded verifiable provenance in every output with a bit-exact determinism contract, and SurtGIS Server (`surtgis serve`), an analysis-first XYZ tile server with materialisation jobs where terrain operators, spectral formulas and embedding operators are tile-URL parameters. Covers terrain analysis, hydrology and remote sensing from a single dependency-free binary. This record archives the source of release v1.11.0.",
+      "summary": "Supplementary Material and reproducibility package for the manuscript \"A Transferable Exact Multi-Objective Framework for Zone-Based Slum Upgrading under Life-Safety, Decanting and Funding Constraints\" by A.G. Gadallah, M. Al-Gendy and M. Farouk. Supplementary_Material.pdf contains the framework diagram, benchmark settings and distributions, Monte Carlo distributions, zone attributes, strategy parameters, plausibility checks against published data for Makkah, settlement typologies and scaled instances, the price of planning constraints and abbreviations. slum_upgrading_code_and_results.zip contains the Python code (time-indexed MILP solved with HiGHS, augmented epsilon-constraint method, NSGA-II/NSGA-III/SMS-EMOA benchmark, Monte Carlo simulation and SMAA-2) and the saved results. All data are synthetic; no field, household or personal data were collected.",
       "tags": [
-        "GIS",
-        "raster",
-        "terrain analysis",
-        "hydrology",
-        "remote sensing",
-        "digital elevation model",
-        "tile server",
-        "Cloud Optimized GeoTIFF",
-        "Rust",
-        "WebAssembly",
-        "embeddings",
-        "provenance",
+        "slum upgrading",
+        "mixed-integer linear programming",
+        "multi-objective optimization",
+        "informal settlements"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary Material, code and results for: A Transferable Exact Multi-Objective Framework for Zone-Based Slum Upgrading under Life-Safety, Decanting and Funding Constraints",
+      "url": "https://zenodo.org/records/25306470"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "5ba3b27f1a7f554e5142dd4f",
+      "context_id": "8c6bae8df9679552f63e9cd9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "1456516b66e432cbfeabe2d816287078632a0ce7286cb699abe7f851bf8e6ac9",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Reproducibility package for the manuscript \"Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization\" by Oleksandr Kuznetsov and Vito Gagliano. The manuscript is under review and is not included. Version 1.2.0 contains the numerical inputs, scripts, generated tables and figures, checksums, a short reviewer guide and the record of an independent pre-submission reproduction (offline check, public replay and optional FGLL checks, all matching). The offline check rebuilds the reported outputs from the supplied inputs. The public workflow reconstructs 142 Net3 development events from 100 LeakG3PD scenarios, checks nine Hanoi variants from LeakDB and evaluates sensitivity to rekeying for four others, and repeats the Modena measurement audit. The FGLL graph and pilot use a separate environment. Public benchmark files are retrieved from their original providers. The original Hanoi custody key and sealed files are excluded. The pressure bootstraps start from paired scenario counts. These checks do not constitute independent validation on new data. Authors' code: MIT. Authors' documentation, figures and aggregate data: CC BY 4.0. Third-party materials retain their own terms.",
+      "tags": [
+        "water distribution networks",
+        "leak localization",
+        "sensor placement",
+        "observability",
+        "benchmark design",
         "reproducibility"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "SurtGIS: a high-performance raster geospatial analysis library, CLI and dynamic tile server in Rust",
-      "url": "https://zenodo.org/records/25291997"
+      "title": "Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization: Reproducibility Package",
+      "url": "https://zenodo.org/records/25164762"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "9dbd09884ef1acc7ca6ec2ed",
+      "context_id": "39c05e799275ef4488ef4157",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "780c637e4faeecb8b7785e372c3ff8c5ffb6595a99b0612424d4a23673f10fe9",
+      "source_published": "2026-12-15T08:16:54Z",
+      "source_updated": "2026-12-15T08:16:54Z",
+      "summary": "Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or parametric. External approaches commonly rely on retrieval-augmented generation (RAG), which injects large amounts of retrieved CPGs into the model context, following a \"Guideline as Context\" paradigm. Parametric approaches encode guideline knowledge into model parameters, yet still fail to transform guidelines into explicit, traceable, and easily updatable decision control logic. To address these limitations, we propose CPGAgent, a guideline-grounded framework that introduces a \"Guidelines as Control Logic\" paradigm for multimodal sequential clinical decision-making. Our main idea is to encode CPGs as latent guideline memory slots and dynamically activate relevant slots according to evolving patient states, enabling guideline-guided trajectory planning. For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. We further develop a guideline-grounded evaluation framework with trajectory-planning rubrics, assessing guideline-consistent planning across the entire clinical trajectory. Experiments show that CPGAgent achieves the best overall trajectory performance across three cancer types, performing comparably to the strongest baseline on LUAD and outperforming the strongest baselines by 4.1 and 3.6 points on UCEC and NPC, respectively. Anonymized code is provided in the reproducibility statement.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+      "url": "https://arxiv.org/abs/2612.23986v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "d30da06087c4a58e30e43356",
+      "context_id": "17529cbb0270191ff14d03de",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "4a8ccbc9f0184943425a1d1e6a6ddc86154dbbb50bf34da7a484b05fb476cf46",
+      "source_published": "2026-12-15T16:24:27Z",
+      "source_updated": "2026-12-15T16:24:27Z",
+      "summary": "Cloud services increasingly collect and prioritize unmanned aerial vehicle (UAV) telemetry for fleet maintenance, mission assurance, and incident response. Window-level benchmarks can overestimate deployment performance when neighboring windows or complete flight logs cross evaluation splits. This paper presents LACT, a leakage-audited protocol that evaluates an auditable temporal-statistical scorer under strict log-disjoint splits and converts window scores into cloud-side flight-log rankings. In a historical local cache, all 1,238 available log identifiers occur in every partition; using the same compact LightGBM model, AUPRC falls from 0.6822 on this leaked split to 0.5027 after strict resplitting. Across five strict splits, LACT reaches 0.6592 +/- 0.0851 window AUPRC and remains statistically comparable to the strongest evaluated tree control. Top-tail aggregation reaches 0.8020 +/- 0.1058 log AUPRC and recovers 0.6340 +/- 0.0818 of anomalous logs within a 20 percent review budget, a 3.15-fold lift over random review. Five replays of 209 held-out logs from a UAV-mounted Jetson Orin NX preserve the offline review set while reducing p95 payload from 11.23 to 1.87 MB and p95 LAN latency from 3.38 to 0.84 seconds. A separate trace-driven simulation estimates 0.93 seconds p95 latency at 240 logs/minute with four workers; this estimate is not a production service-level agreement. The open-source reproducibility package is available at https://anonymous.4open.science/r/LACT-6DEC/README.md.",
+      "tags": [
+        "cs.GT"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "LACT: A Leakage-Audited Cloud Log Triage Protocol for UAV State-Estimation Anomaly and Reliability Logs",
+      "url": "https://arxiv.org/abs/2612.24805v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "bb092882f49117f393dffbd6",
+      "context_id": "6fa077183172385ace546aa7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "6e7019fd3906e25a75de2de6cef579b25989e78fdfcc0ddca3641523e7c08647",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Declarative, unprivileged experiment-execution and measurement harness that compiles a Compose-like specification into an inspectable Slurm batch script with schema-stable run provenance, self-verifying artifact bundles, and degradation-aware multi-node telemetry.",
+      "tags": [
+        "slurm",
+        "hpc",
+        "compose",
+        "containers",
+        "enroot",
+        "apptainer",
+        "performance-engineering",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "hpc-compose: Compose-like specs for single-allocation Slurm jobs across HPC runtime backends",
+      "url": "https://zenodo.org/records/25294789"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "7225a6f5271f11c34bd7bc1e",
-      "context_id": "2fed149dae370ef71320bb1d",
+      "candidate_id": "58e510b719689bb4be60cfc5",
+      "context_id": "6206ccb8ced2926d85f0c2cf",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
@@ -1084,25 +490,69 @@
       ],
       "keyword_hits": [
         "failure",
-        "memory",
-        "representation"
+        "world model"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.125,
-      "source": "arxiv",
-      "source_context_sha256": "108b4748dd87fc541719f50df2065ad9e51eb3b2b1a5dec3a22df54f2c5cd7e2",
-      "source_published": "2026-12-15T18:36:47Z",
-      "source_updated": "2026-12-15T18:36:47Z",
-      "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies must be designed together, and local modifications interact through downstream trajectories. We introduce AnchorOpt, a structured runtime optimization framework that decomposes this coupled runtime-control problem into tractable local decisions within a fixed agent loop. First, backward localization identifies consequential decisions from residual failures, while runtime boundaries constrain observable signals and feasible interventions. Second, the optimizer searches for local policies under available signals and expands the signal representation when search stalls. Third, accepted controllers are installed sequentially, with residuals re-mined and candidates evaluated against the evolving incumbent by their downstream task value. The resulting controllers have explicit runtime activation and execution semantics. Experiments on BFCL Agent Memory and AppWorld demonstrate improvements across multiple host models and environments. We further show that local runtime optimization can complement global prompt optimization, yielding additional gains when composed with GEPA. Finally, we evaluate optimization and deployment costs, cross-host transfer, repeated-execution reliability, and constraint-mitigation trade-offs.",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "2a269346d8824b339ef3c1f67573787cf65ba11cd8471ecfe8b3d3d40368c1ca",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "EHR2Trace converts local hospital EHR extracts (delimited text and spreadsheets) into OMOP CDM 5.4 and MEDS. The two targets are derived independently from a single canonical layer rather than one from the other, every published row carries a link back to the source rows it came from, and fifty-five checks encode the properties a conversion must satisfy before it can be used as training data, including the leakage failures that are invisible to schema validation. Where the data does not answer a question, the converter blocks and says so instead of substituting a default. Companion paper: EHR2Trace: Auditable EHR Data Infrastructure for Patient World Models and Clinical Agents (arXiv:2609.38193).",
       "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
+        "OMOP CDM",
+        "MEDS",
+        "electronic health records",
+        "data provenance",
+        "ETL validation",
+        "clinical machine learning",
+        "MIMIC-IV"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.25069v1"
+      "title": "EHR2Trace: a deterministic converter from local EHR exports to OMOP CDM 5.4 and MEDS, with row-level lineage",
+      "url": "https://zenodo.org/records/25307088"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "58e510b719689bb4be60cfc5",
+      "context_id": "db0e0399399750c364c8e9f8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "9d6a57b9adbc7d73c4c697192bac654c80ea4e8dd200d81c9f9a0193c4d774a9",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "EHR2Trace converts local hospital EHR extracts (delimited text and spreadsheets) into OMOP CDM 5.4 and MEDS. The two targets are derived independently from a single canonical layer rather than one from the other, every published row carries a link back to the source rows it came from, and fifty-five checks encode the properties a conversion must satisfy before it can be used as training data, including the leakage failures that are invisible to schema validation. Where the data does not answer a question, the converter blocks and says so instead of substituting a default. Companion paper: EHR2Trace: Auditable EHR Data Infrastructure for Patient World Models and Clinical Agents (arXiv:2609.38193).",
+      "tags": [
+        "OMOP CDM",
+        "MEDS",
+        "electronic health records",
+        "data provenance",
+        "ETL validation",
+        "clinical machine learning",
+        "MIMIC-IV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "EHR2Trace: a deterministic converter from local EHR exports to OMOP CDM 5.4 and MEDS, with row-level lineage",
+      "url": "https://zenodo.org/records/25307088"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1138,6 +588,39 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
       "url": "https://arxiv.org/abs/2612.24958v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "653d346a621678bb37e2b9bd",
+      "context_id": "f4c5e91cf50a5c64047c782b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "research object"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "zenodo",
+      "source_context_sha256": "ab902b2a698b76f5a03bbc3e9390fbca59cdab3d4b9de0d2e30027d05d8a056e",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "his study presents a non-destructive archaeometric investigation of a monumental openwork white nephrite Bi disc provisionally attributed to the Liangzhu culture of Late Neolithic China (3300&ndash;2300 BCE). The object is distinguished by its monumental character, elaborate openwork composition, sophisticated carving, predominantly white nephrite material and pronounced heterogeneity of surface alteration. Micro-Raman spectroscopy, optical microscopy and comparative mineralogical analysis were employed to investigate the mineralogical composition and structural preservation of a visibly altered, opaque white surface zone. The experimental Raman spectra exhibit reproducible bands at approximately 222, 325, 371, 684, 1038, 1095, 3668 and 3693 cm⁻&sup1;. The principal spectral features are consistent with a calcium-magnesium amphibole belonging to the tremolite series, the principal mineral constituent of many archaeological nephrite artifacts associated with the Liangzhu culture. Particular scientific significance is assigned to the preservation of pronounced hydroxyl-related Raman bands within the altered white surface. This observation indicates the survival of hydroxyl-bearing mineral structures despite substantial changes in the optical appearance of the material. A complementary archaeometric criterion is proposed based on the integrated investigation of structural hydroxyl preservation, surface alteration, mineralogical composition and archaeological typology. Comparative analysis with published investigations of excavated Liangzhu jades, including specimens from Fanshan, Yaoshan and Sidun, establishes meaningful mineralogical and methodological correspondences. Geological studies of Xiaomeiling nephrite in Jiangsu Province provide an additional framework for investigating the potential geographical provenance of the raw material. The results support the scientific relevance of evaluating the investigated Bi disc within the jade-working traditions of the lower Yangtze River region. Hydroxyl preservation is proposed as a complementary indicator of material transformation history rather than an independent chronological measurement. Keywords: Liangzhu culture; Bi disc; white nephrite; Raman spectroscopy; structural hydroxyl groups; OH preservation; chronological attribution; archaeometry; surface alteration; tremolite; Xiaomeiling; Chinese Neolithic; jade provenance. 1. Introduction The Liangzhu culture represents one of the most sophisticated jade-producing societies of prehistoric East Asia. Developing in the lower Yangtze River region between approximately 3300 and 2300 BCE, it established highly specialized traditions of jade craftsmanship, ritual expression and monumental artistic production. Nephrite artifacts, including Bi discs, Cong tubes, Yue axes and ceremonial ornaments, constitute a fundamental component of Liangzhu material culture. The mechanical toughness of nephrite, resulting from its characteristic interlocking mineral aggregates, requires considerable technical expertise in cutting, drilling, grinding and polishing. Monumental nephrite objects incorporating complex openwork compositions are particularly significant for investigations of specialized craftsmanship, raw material selection and technological organization. Archaeometric investigations of excavated Liangzhu jades have demonstrated the widespread use of tremolite and amphiboles belonging to the tremolite&ndash;actinolite series (Gan et al., 2010). Recent mineralogical studies have further emphasized the importance of combining Raman spectroscopy, infrared spectroscopy, microstructural observations and geological provenance analysis when investigating archaeological nephrite (Li et al., 2021; Li et al., 2022). The present investigation develops this multidisciplinary approach by assigning particular importance to the preservation of structural hydroxyl groups within visibly altered nephrite surfaces. The principal research objectives are to chara",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Archaeometric Investigation of a Monumental Openwork White Nephrite Bi Disc Attributed to the Liangzhu Culture: Raman Spectroscopy, Surface Alteration and Hydroxyl Group Preservation as a Complementary Criterion for Chronological Attribution",
+      "url": "https://zenodo.org/records/25295019"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1210,77 +693,6 @@
       "url": "https://arxiv.org/abs/2612.23753v1"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "74b2bbd7a2f73b7859d9e79f",
-      "context_id": "48612de0afea787dcf90e411",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "limitation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "arxiv",
-      "source_context_sha256": "a7f3679b8544dd61e4522c83e8090cd6fff3f3bd97cd40a48a484b62168bb0f3",
-      "source_published": "2026-12-15T05:20:14Z",
-      "source_updated": "2026-12-15T05:20:14Z",
-      "summary": "Reliable customer relationship management (CRM) voice agents must translate spoken requests into correct, authorized actions and accurately report their outcomes. We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. A grounded dynamic caller synthesizes each utterance on demand and adapts to the agent's returned dialogue, while agents operate a persistent CRM through a shared public tool contract. Evaluation combines the complete interaction, committed state, and transaction audit history in one whole-case judgment supplemented by deterministic checks. We evaluate 11 configurations across six capability metrics and first-audio response waiting time. Under the recorded evaluation protocols, current systems fall short of reliable task completion: every configuration leaves at least one quarter of scenarios unsuccessful, and policy violations are recorded for every configuration. High partial completion of business requirements does not translate into dependable completion of the full workflow. Our analysis identifies failures in record manipulation, policy adherence, spoken reporting, and cross-call consistency, alongside substantial variation in response waiting time. Source-bound evidence and preserved protocol history support investigation of these failures while making evaluator limitations explicit. The findings expose substantial remaining challenges for CRM voice agents and motivate evaluating complete business outcomes rather than fluent replies or isolated successful actions.",
-      "tags": [
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
-      "url": "https://arxiv.org/abs/2612.23753v1"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "48515fb97ebfdd778cc0f850",
-      "context_id": "c41752b9e21c3516d5fc8160",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bias",
-        "provenance"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5833,
-      "source": "arxiv",
-      "source_context_sha256": "e445505b64b669ee93fba205d20a49b2c47ecbaa4391715f064d46efe3f1a705",
-      "source_published": "2026-12-15T08:57:38Z",
-      "source_updated": "2026-12-15T08:57:38Z",
-      "summary": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the framework to five commercial tools. Teacher-facing and teacher-mediated AIEdTech tools can shape the information, feedback, and educational experiences received by children even where the child is not independently operating the systems. No existing framework was identified with the systematic literature review, following the PRISMA protocol, that operationalized these dimensions into a single repeatable protocol for AIEdTech tools. The study aimed to answer the research question: To what extent do AIEdTech tools demonstrate reliable, age-appropriate, and rights-respecting behavior when assessed against child-rights and AI-governance criteria? Five commercial AIEdTech tools (Brisk, Askie for Schools, Curipod, Khanmigo and SchoolAI) were assessed through the proposed framework which includes documentation analysis, systematic product walkthroughs and repeated structured behavioral testing. Overall, all five AIEdTech tools demonstrated comparatively reliable behavior within the controlled factual and uncertainty tests and generally adapted outputs appropriately to age. However, findings were less consistent across cultural neutrality, child-facing AI transparency, privacy defaults and human oversight. Several underlying governance processes, such as model-data provenance and bias governance, also could not be independently verified. No publicly verifiable evidence of meaningful child participation in design or governance was identified for any tool.",
-      "tags": [
-        "cs.CY",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
-      "url": "https://arxiv.org/abs/2612.24037v1"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "40462c45aee03e257236ab35",
       "context_id": "e41c665f8acd81e5d62c8a39",
@@ -1350,6 +762,147 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
       "url": "https://arxiv.org/abs/2612.24061v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "5a7505043f3fd7dd6f784ce4",
+      "context_id": "36f219383200d6e54ac8d585",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5417,
+      "source": "zenodo",
+      "source_context_sha256": "567bea2690188c0d496e496cdb526820d3cd89eadcb7209e90965126e5e9a881",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Abstract Extending Satellitium&rsquo;s theory of institutional founding and renewal, Satellitium II solves the problem of escape from the historical cycle of political rule in finite event games with mutable public oversight. It introduces Structsynthesis, a methodology for generating new theories and constructive solutions by composing complementary structures from different disciplines, each indispensable to the joint solution. Exact enumeration and independent calculations test the constructions across 39,808 authorized-capacity instances and 262,144 administrative systems matched across four regimes. A single memoryless policy minimizes worst-case breakdowns simultaneously from every escapable state, even without a deadline for the last breakdown. Sharp resource thresholds determine protection and recovery, while perpetual timely succession can coexist with exponentially vanishing resistance to obstruction. A common capacity law unifies oversight funding with successor training and appointment repair. Successful corrections can finance the deterioration of their own oversight. Opposite political interests can induce identical information purchases, yet two reservation prices under distinct correctness rewards identify the return to error. Improving every individual without spoiling any correct answer can shorten the expected time to the first collective error by an arbitrary factor under optimal decisions. We derive the sharp cost of sustained accuracy with machine evidence and a nonnormal limit for quota-constrained repair. Matched comparisons identify joint failure mechanisms concealed by aggregate outcomes. As survival histories become indistinguishable in total variation, conditional failure risks can approach zero and one. Structsynthesis makes the renewal of public control a constructive problem by linking reliable knowledge to the means of action across generations. Principal Results Structsynthesis as a methodology of theoretical creation. Satellitium II introduces Structsynthesis, a constructive methodology in which complementary disciplinary structures perform indispensable functions within a common solution. Indispensability is characterized through the preservation of mathematical guarantees and exact optima. Their composition generates new mathematical theories, unifying political authority, economic production, information acquisition, educational transmission and institutional execution. Constructive resolution of the historical cycle. Satellitium II characterizes the complete set of escapable states in finite event games and constructs, in polynomial time for explicitly represented games, a single memoryless policy simultaneously minimizing worst-case breakdowns from every such state. It establishes the sharp bound of N &minus; 1 breakdowns in N states, even without a deadline for the last breakdown, and determines the exact economic thresholds for breaking recurrent institutional failure. Under full exchange in the constructed economy, all 29,400 matched initial states attain uninterrupted service. Dynamic political constraints and institutional resilience. Satellitium II establishes sharp resource thresholds for preserving public control under endogenous changes in political authority and institutional rules. Minimum protection budgets permit complete recovery within two quiet terms, while guaranteeing one-term recovery asymptotically doubles the required work. It separates perpetual institutional continuity from uniform robustness and determines the critical boundaries between successful succession, indefinite obstruction and terminal destruction. Unification of authorized capacity and intergenerational renewal. A common mathematical law unifies public oversight financing, successor training and administrative repair, determining exact minimum reserves and identifying capacity shortages concealed by aggregate resources. Minimal teaching networks and exact succession criteria establish the structural cond",
+      "tags": [
+        "Satellitium",
+        "Structsynthesis",
+        "Historical Cycle",
+        "Constructive Mathematics",
+        "Interdisciplinary Methodology",
+        "Mathematical Unification",
+        "Political Philosophy",
+        "Political Science",
+        "Political Economy",
+        "Political Power",
+        "Institutional Design",
+        "Institutional Renewal",
+        "Institutional Resilience",
+        "Public Accountability",
+        "Independent Judgment",
+        "Intergenerational Transmission",
+        "Game Theory",
+        "Information Theory",
+        "Mechanism Design",
+        "Collective Intelligence",
+        "Artificial Intelligence",
+        "Human-Machine Organization",
+        "Systemic Risk",
+        "Computational Complexity"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Whose worth's unknown, although his height be taken",
+      "url": "https://zenodo.org/records/25305831"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "5ba3b27f1a7f554e5142dd4f",
+      "context_id": "8a1c1328c76cdcfd8e2df89d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "08af61aebbfaea50e6198416d747107a1625dd73cbea08e87801ae1091f393e8",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Reproducibility package for the manuscript \"Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization\" by Oleksandr Kuznetsov and Vito Gagliano. The manuscript is under review and is not included. Version 1.2.0 contains the numerical inputs, scripts, generated tables and figures, checksums, a short reviewer guide and the record of an independent pre-submission reproduction (offline check, public replay and optional FGLL checks, all matching). The offline check rebuilds the reported outputs from the supplied inputs. The public workflow reconstructs 142 Net3 development events from 100 LeakG3PD scenarios, checks nine Hanoi variants from LeakDB and evaluates sensitivity to rekeying for four others, and repeats the Modena measurement audit. The FGLL graph and pilot use a separate environment. Public benchmark files are retrieved from their original providers. The original Hanoi custody key and sealed files are excluded. The pressure bootstraps start from paired scenario counts. These checks do not constitute independent validation on new data. Authors' code: MIT. Authors' documentation, figures and aggregate data: CC BY 4.0. Third-party materials retain their own terms.",
+      "tags": [
+        "water distribution networks",
+        "leak localization",
+        "sensor placement",
+        "observability",
+        "benchmark design",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization: Reproducibility Package",
+      "url": "https://zenodo.org/records/25164762"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0b3be5150816dfe475016900",
+      "context_id": "4f8ea08f8cce049e9168021d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "096764973b82e036b902537e691130d2941504a71109a1211afae3ff95833dfa",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Software agents must choose admissible actions quickly while deciding whether uncertainty, novelty, or anticipated consequences justify slower computation. We specify a resource-versioned, outcome-aware metacontroller (M12) that combines recurrent action preference, bounded model-based lookahead, outcome-sensitive delegation, explicit surprise detection, asynchronous planner proposals, and validation against current resource revisions. We give its decision contract, state transitions, allocation objective, and falsifiable evaluation protocol, then report the existing matched benchmark evidence. On 1,200 core episodes, M12 solved 1,160 while a guarded finite-state controller solved 1,200; median decision latencies were 18.13 ms and 0.0219 ms, respectively. Four component ablations matched M12 task success, and the fitted deferral gate selected never-defer. On 24 structural-transfer episodes, XGBoost solved 24 and M12 solved 21. A separate 1,536-episode semantic-transfer lane records 38/128 successes for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired cases and wins two against M09. Thus this implementation has not shown a task-success or efficiency advantage. The paper contributes a concrete method specification and a negative result that identifies where the allocation hypothesis remains untested. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "metacontrol",
+        "resource revisions",
+        "deliberation allocation",
+        "reinforcement learning",
+        "outcome-aware metacontroller",
+        "bounded model-based lookahead",
+        "surprise detection",
+        "asynchronous planner proposals",
+        "guarded finite-state controller",
+        "XGBoost"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Resource-Versioned Outcome-Aware Metacontrol for Software Action Systems",
+      "url": "https://zenodo.org/records/25292027"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1428,8 +981,8 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "205d9ac69767fab67065b331",
-      "context_id": "2b03c3d13a81725fd06141b6",
+      "candidate_id": "8924c55489b518e5421f9e64",
+      "context_id": "7c9ec50d16f596ca3d095d85",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::CONTROL",
@@ -1443,27 +996,117 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "ablation",
+        "baseline",
         "benchmark",
-        "provenance",
-        "reproducibility"
+        "provenance"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.4167,
+      "score": 14.4583,
       "source": "zenodo",
-      "source_context_sha256": "883cc1d5a172cf71e1e94aa6b73d24438a86f688730e74e98b805802b84ecfc5",
-      "source_published": "2026-12-02",
+      "source_context_sha256": "800284b1a1fed5b8ffc59af2caf3d2ee7ae835d8ded02adc589fb9420a496637",
+      "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "This deposit provides the frozen evaluation inputs and result records for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors . The primary manifest lists 98 evaluation cases: 50 retained comparisons, 30 independently fitted pipeline cases, 17 synthetic boundary fixtures, and one public WDBC pilot. The archive includes auxiliary fixtures, benchmark results, verification certificates, and ONNX #1226 replay results. The cold-chain evaluation uses frozen arrays derived from project CSVs generated with AI assistance. DATA_PROVENANCE.md documents the external IoT and logistics references and the available provenance. The saved simulation CSVs served as inputs to the verified feature-engineering replay. The frozen evaluation arrays in this deposit support reproduction of the reported selector experiments. To run the checks, extract IST_Zenodo_Dataset.zip into the root of the companion GitHub checkout at commit 97860c2b12e8c65be870c043bc6cd8fd1c1832fa and follow the repository README. SHA256SUMS_DATASET lists the checksums of the deposited files. Project-owned materials are released under the MIT License as described in LICENSE_DATASET . Third-party materials remain subject to their applicable upstream terms, as documented in DATA_PROVENANCE.md .",
+      "summary": "This record archives the analysis code, prompt materials, model outputs, and de-identified aggregate data underlying the manuscript &ldquo;Semantic Cues, Rather Than Scores, Drive LLM-Simulated ADHD-like Participants: A Human-Benchmark, Cue-Contribution, and Individual-Prediction Study&rdquo; (Zhang, Meng, Tian, Li, &amp; Long, 2026). The study combines a human benchmark sample (questionnaire N = 2,016; task sub-sample N = 157) with five large language model families (DeepSeek, Qwen, MiniMax, Claude, and GPT-4o) to test whether LLM-simulated participants reproduce human behaviour or instead re-enact training-data stereotypes. ADHD-related traits serve as a stress-test domain, and problematic digital use serves as a secondary generalization domain. Four analysis components are included: profile simulation, prompt ablation across five cue conditions, cue-contribution (factorial) analysis, and individual-level prediction against statistical baselines. The archive contains: Prompt templates and the structured JSON output schema used for all model calls; Raw and parsed LLM outputs for every reported run, with run identifiers, model versions, and access dates; Analysis scripts for the human benchmark, cue-contribution, individual-prediction, and secondary-domain analyses, together with figure-generation scripts; De-identified aggregate tables and a variable codebook; Environment specification (requirements.txt), README, open-practices statement, and citation metadata. Data availability. &nbsp;Raw individual-level human data are not publicly released because they contain sensitive mental-health-related and behavioural measures. De-identified aggregate data, all prompts, all code, and all model outputs are provided here. Qualified researchers may request access to the individual-level data from the corresponding author (Yangjing Long,&nbsp;yangjing@ccnu.edu.cn) under an appropriate data-use agreement. Scope and status. &nbsp;The reported study was not preregistered. This record documents the analyses exactly as reported in the manuscript and contains no additional, unreported results. Licensing. &nbsp;Code is released under the MIT License; the licence note states that it applies to the code in the repository and that raw individual-level human data are not publicly released. Provenance. &nbsp;This deposit is a static snapshot of the public GitHub repository&nbsp; https://github.com/melt502/adhd-it-addiction-experiment at commit 1640e06f37684788478cb54fe046d5358a4a4886 (19 June 2026), corresponding to version 1.0.0 declared in the repository CITATION.cff.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Semantic Cues, Rather Than Scores: Code and Aggregated Data (commit 1640e06)",
+      "url": "https://zenodo.org/records/25293969"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "05a198d0bbea8e101e100398",
+      "context_id": "e2976d8b7d4167d3e65c8706",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "f39ce649b337ad0dd2f5f2f3555edb76690842078abac2384a358d835e10127a",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Neuraxis evaluates whether a software controller can combine fast admissible-action selection with selective delegation to slower planners. Twelve methods are compared across twenty software-operation families, six variants, and ten seeds, for 14,400 core episodes. Seven methods solve every core episode. The proposed resource-versioned outcome-aware controller M12 solves 1,160 episodes versus 1,200 for the guarded baseline, with substantially higher decision latency. Four component ablations match full M12 task success, and both fitted allocation gates select never-defer. A separate 288-episode structural-transfer lane records 24/24 successes for M04 and 21/24 for M12. A distinct 1,536-episode semantic-transfer lane records 38/128 for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired episodes and wins two against M09. The event-response analysis of 4,320 frozen episodes is exploratory and does not change the core result. The evidence supports neither an M12 advantage nor a measurable task-success contribution from its named components on these evaluated suites. The operational workbench uses a deterministic prerequisite policy and does not route tasks through M12. The work contributes an auditable software-action testbed and a falsifiable evaluation of fast and slow allocation, with negative findings about benchmark saturation and cancellation handling. It also documents every implemented method, data contract, evidence lane, and validation boundary for reproduction and extension. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
       "tags": [
-        "regression diagnosis",
-        "threshold selection",
-        "precision constraints",
-        "cold-chain simulation"
+        "software control",
+        "action brokerage",
+        "metacontrol",
+        "deliberation allocation",
+        "reproducible evaluation",
+        "typed action contracts",
+        "effect broker",
+        "resource revisions",
+        "outcome-aware metacontroller",
+        "guarded finite-state controller",
+        "benchmark saturation"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility Dataset for Exact Policy-Aware Regression Diagnosis for Precision-Constrained Threshold Selectors",
-      "url": "https://zenodo.org/records/24753078"
+      "title": "Fast Software Control and Bounded Deliberation: Methods, Evidence, and Limits",
+      "url": "https://zenodo.org/records/25292225"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "05a198d0bbea8e101e100398",
+      "context_id": "c1e7ac6766fab0e0ef3d7d8d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "aaac9ee7b9958676caa744829dafc571c5d0fd0ea3e0628c89b48e317aff1cea",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Neuraxis evaluates whether a software controller can combine fast admissible-action selection with selective delegation to slower planners. Twelve methods are compared across twenty software-operation families, six variants, and ten seeds, for 14,400 core episodes. Seven methods solve every core episode. The proposed resource-versioned outcome-aware controller M12 solves 1,160 episodes versus 1,200 for the guarded baseline, with substantially higher decision latency. Four component ablations match full M12 task success, and both fitted allocation gates select never-defer. A separate 288-episode structural-transfer lane records 24/24 successes for M04 and 21/24 for M12. A distinct 1,536-episode semantic-transfer lane records 38/128 for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired episodes and wins two against M09. The event-response analysis of 4,320 frozen episodes is exploratory and does not change the core result. The evidence supports neither an M12 advantage nor a measurable task-success contribution from its named components on these evaluated suites. The operational workbench uses a deterministic prerequisite policy and does not route tasks through M12. The work contributes an auditable software-action testbed and a falsifiable evaluation of fast and slow allocation, with negative findings about benchmark saturation and cancellation handling. It also documents every implemented method, data contract, evidence lane, and validation boundary for reproduction and extension. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "action brokerage",
+        "metacontrol",
+        "deliberation allocation",
+        "reproducible evaluation",
+        "typed action contracts",
+        "effect broker",
+        "resource revisions",
+        "outcome-aware metacontroller",
+        "guarded finite-state controller",
+        "benchmark saturation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Fast Software Control and Bounded Deliberation: Methods, Evidence, and Limits",
+      "url": "https://zenodo.org/records/25292225"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1502,52 +1145,9 @@
       "url": "https://arxiv.org/abs/2612.24805v1"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "c3bbafcdbcb45e67780955f9",
-      "context_id": "ccc336945ca5d126474f7e65",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "calibration",
-        "control",
-        "holdout"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.4167,
-      "source": "zenodo",
-      "source_context_sha256": "4ec3e944de90539f0d5e4a83c01ff31e99e74323d2b6fb9b4a7de74515e78494",
-      "source_published": "2026-12-16",
-      "source_updated": "",
-      "summary": "Finalized v2.0.0 submission snapshot accompanying the manuscript Benchmark Hygiene in Peptide&ndash;MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier (submitted to Genomics, Proteomics &amp; Bioinformatics , 2026). peptide-mhc-benchmark-v2.0.0-code-data.zip : Complete reproducible codebase, pure-NumPy pmhcbenchmark v2.0.0 package, standalone peptide_audit.py CLI, 25,601 verified mono-allelic MS-eluted 9-mers, zero-contamination temporal holdout, 6,524 quantitative HLA-A*02:01 affinities, 5-seed PSSM control, unified 5-fold BLOSUM62 vs ESM-2 CV, sequence-level motif/attribution analyses, finalized figures, and Supplementary Tables S1&ndash;S8. keras_single_allele_core_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele Keras 3 checkpoints (Deep FFN, LSTM, ResNet, FFN_Jessen). keras_single_allele_cnn_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele 1D-CNN Keras 3 checkpoint. keras_per_allele_models_v2.0.0.zip : Five per-allele HLA class I Deep FFN Keras 3 checkpoints (HLA-A*01:01, A*02:01, A*03:01, B*07:02, B*44:03). supplementary_data.zip : Exact 56-file SHA-256-verified GPB journal supplementary archive. pmhc_models.npz : Standalone pure-NumPy five-allele Deep FFN weights (zero TensorFlow/Keras dependency).",
-      "tags": [
-        "peptide-MHC",
-        "binding prediction",
-        "benchmark hygiene",
-        "immunoinformatics",
-        "HLA",
-        "non-canonical epitopes",
-        "cutpoint calibration"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier",
-      "url": "https://zenodo.org/records/25264497"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "c3bbafcdbcb45e67780955f9",
-      "context_id": "b22691ff316fba273016fe9e",
+      "candidate_id": "458ecdc43272bd5ffdb2120b",
+      "context_id": "f1ba2be45483735876a46e9b",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "cognition_memory_reverse::CONTROL",
@@ -1561,31 +1161,90 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "baseline",
         "benchmark",
-        "calibration",
-        "control",
-        "holdout"
+        "replication"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.4167,
+      "score": 13.1667,
       "source": "zenodo",
-      "source_context_sha256": "81f62e7d4787ced40b7bfa69eabadbd1ee2a633c277f0dda60196d4b6e32c75f",
+      "source_context_sha256": "525343c43f662973193b4b9c24ebb054c6c34cde6ff70fc7c308e79e767675da",
       "source_published": "2026-12-16",
       "source_updated": "",
-      "summary": "Finalized v2.0.0 submission snapshot accompanying the manuscript Benchmark Hygiene in Peptide&ndash;MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier (submitted to Genomics, Proteomics &amp; Bioinformatics , 2026). peptide-mhc-benchmark-v2.0.0-code-data.zip : Complete reproducible codebase, pure-NumPy pmhcbenchmark v2.0.0 package, standalone peptide_audit.py CLI, 25,601 verified mono-allelic MS-eluted 9-mers, zero-contamination temporal holdout, 6,524 quantitative HLA-A*02:01 affinities, 5-seed PSSM control, unified 5-fold BLOSUM62 vs ESM-2 CV, sequence-level motif/attribution analyses, finalized figures, and Supplementary Tables S1&ndash;S8. keras_single_allele_core_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele Keras 3 checkpoints (Deep FFN, LSTM, ResNet, FFN_Jessen). keras_single_allele_cnn_v2.0.0.zip : Retrained symmetric-BLOSUM62 single-allele 1D-CNN Keras 3 checkpoint. keras_per_allele_models_v2.0.0.zip : Five per-allele HLA class I Deep FFN Keras 3 checkpoints (HLA-A*01:01, A*02:01, A*03:01, B*07:02, B*44:03). supplementary_data.zip : Exact 56-file SHA-256-verified GPB journal supplementary archive. pmhc_models.npz : Standalone pure-NumPy five-allele Deep FFN weights (zero TensorFlow/Keras dependency).",
-      "tags": [
-        "peptide-MHC",
-        "binding prediction",
-        "benchmark hygiene",
-        "immunoinformatics",
-        "HLA",
-        "non-canonical epitopes",
-        "cutpoint calibration"
-      ],
+      "summary": "Version 2: 268-item benchmark (133 positives, 135 negatives); the 178-item freeze used for RQ4 and the Vul-RAG baseline is in data/freeze178/.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Benchmark Hygiene in Peptide–MHC-I Binding Prediction: Quantifying Label Circularity, Cutpoint Offsets, and the Non-Canonical Frontier",
-      "url": "https://zenodo.org/records/25264497"
+      "title": "Replication package for \"The Non-Locality of Configuration-Dependent Vulnerabilities: Why Static Analysis and LLMs Cannot Attribute the Non-Local Deciding Configuration\"",
+      "url": "https://zenodo.org/records/25294720"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "458ecdc43272bd5ffdb2120b",
+      "context_id": "859b54619ae949a3bddb660f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "zenodo",
+      "source_context_sha256": "e9bbc35be929a4ab6466ceeca305a433a6732ae7b43e60a8e3be6d79a55b90c2",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Version 2: 268-item benchmark (133 positives, 135 negatives); the 178-item freeze used for RQ4 and the Vul-RAG baseline is in data/freeze178/.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Replication package for \"The Non-Locality of Configuration-Dependent Vulnerabilities: Why Static Analysis and LLMs Cannot Attribute the Non-Local Deciding Configuration\"",
+      "url": "https://zenodo.org/records/25294720"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "2d1dd4b78b438ade71bcd24a",
+      "context_id": "b52f032ef6fab20f703a0932",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0417,
+      "source": "zenodo",
+      "source_context_sha256": "0d51414348a4face80ae86c295ea986afba27481d995dc8636ab65f428196b44",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Cryptographic SHA-256 baseline commitment and authorship provenance record for Smart TR (Sovereign On-Premise Libyan Arabic AI Voice &amp; Omnichannel Control Platform). This deposit contains zero source code, zero datasets, and zero model weights, preserving full Trade Secret protection while establishing verifiable global authorship and prior-existence proof. Core MASTER_FINGERPRINT_SHA256: c84f8e464b6342765d1888ae894e29becea2a9fd27b7b2bb24d0fac5bc0556db | Verified GitHub Baseline Commit: da6a08431cb13dd5e327601738eb1c372c02d171.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Smart TR — Cryptographic Provenance & Intellectual Property Timestamp Record (V6.2)",
+      "url": "https://zenodo.org/records/25306821"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1626,6 +1285,47 @@
       "url": "https://arxiv.org/abs/2612.23758v1"
     },
     {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "5ba3b27f1a7f554e5142dd4f",
+      "context_id": "537a00cae4c2c0434a7309c5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "independent validation",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.9167,
+      "source": "zenodo",
+      "source_context_sha256": "70019585f717bb4ea22e11a463946aa8a76dcd14d25a89ad3049428253b167a4",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Reproducibility package for the manuscript \"Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization\" by Oleksandr Kuznetsov and Vito Gagliano. The manuscript is under review and is not included. Version 1.2.0 contains the numerical inputs, scripts, generated tables and figures, checksums, a short reviewer guide and the record of an independent pre-submission reproduction (offline check, public replay and optional FGLL checks, all matching). The offline check rebuilds the reported outputs from the supplied inputs. The public workflow reconstructs 142 Net3 development events from 100 LeakG3PD scenarios, checks nine Hanoi variants from LeakDB and evaluates sensitivity to rekeying for four others, and repeats the Modena measurement audit. The FGLL graph and pilot use a separate environment. Public benchmark files are retrieved from their original providers. The original Hanoi custody key and sealed files are excluded. The pressure bootstraps start from paired scenario counts. These checks do not constitute independent validation on new data. Authors' code: MIT. Authors' documentation, figures and aggregate data: CC BY 4.0. Third-party materials retain their own terms.",
+      "tags": [
+        "water distribution networks",
+        "leak localization",
+        "sensor placement",
+        "observability",
+        "benchmark design",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Observability and Information Leakage in Water Distribution Benchmarks for Leak Localization: Reproducibility Package",
+      "url": "https://zenodo.org/records/25164762"
+    },
+    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "135aa44396cf0e6275483cf6",
       "context_id": "e4425c9ec63ae1272b939e22",
@@ -1660,42 +1360,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
       "url": "https://arxiv.org/abs/2612.24958v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "73fbc4830653850a93c2a064",
-      "context_id": "7f178ad9c38cac42bfc30ff3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "representation"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.25,
-      "source": "arxiv",
-      "source_context_sha256": "03fb461df20f09904507161a718089f308bc90ca3f72476402b383757e61ae48",
-      "source_published": "2026-12-04T12:06:16Z",
-      "source_updated": "2026-12-04T12:06:16Z",
-      "summary": "We investigate the spectral control of measurement-fueled work extraction for a particle in a hard-walled well with a sinusoidally modulated bottom, which serves as the working medium of a single-bath, measurement-driven quantum engine. A sparse Dirichlet-basis representation treats arbitrary integer spatial frequencies $k$ and reduces to the Mathieu recurrence for $k=1$. Using the exact complete-space energy injected by a nonselective Gaussian position measurement as an independent benchmark, we write the quasistatic efficiency as a positive, measurement-weighted average of pairwise gap ratios. This identifies the transitions that govern the conversion and provides a necessary and sufficient criterion for comparison with a uniformly rescaled spectrum. At fixed bath temperature, a constrained grid search over the modulation strengths, the spatial mode, and the measurement resolution selects the second spatial mode, with efficiency $0.709$. When the potential amplitude, mass, well width, temperature, and measurement resolution are matched across modes, the second mode again performs best, with efficiency $0.816$ against $0.782$ and $0.598$ for the first and third modes, whereas at this measurement resolution the fourth mode consumes work because its two interior minima produce a nearly degenerate ground doublet; a sharper measurement that resolves the two minima restores engine operation. Coherent finite-time simulations with smooth ramps approach the exact sudden limit of zero work as $τ^2$, show strong work consumption at intermediate ramp durations, and identify the second mode as the fastest to enter the engine regime and the closest to its quasistatic value there. The results concern an ideal working medium with instantaneous measurement and complete rethermalization, and exclude apparatus and control-hardware costs.",
-      "tags": [
-        "quant-ph"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Spectral tunability and measurement-fueled work extraction in a sinusoidally modulated quantum well",
-      "url": "https://arxiv.org/abs/2612.07367v1"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1733,6 +1397,132 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
       "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8924c55489b518e5421f9e64",
+      "context_id": "7d61628dff8947363fed6f0e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "zenodo",
+      "source_context_sha256": "90b9ed1f745c91b6362c5211bf5c64bf1dca4df1853518c3389db16ef768ab56",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "This record archives the analysis code, prompt materials, model outputs, and de-identified aggregate data underlying the manuscript &ldquo;Semantic Cues, Rather Than Scores, Drive LLM-Simulated ADHD-like Participants: A Human-Benchmark, Cue-Contribution, and Individual-Prediction Study&rdquo; (Zhang, Meng, Tian, Li, &amp; Long, 2026). The study combines a human benchmark sample (questionnaire N = 2,016; task sub-sample N = 157) with five large language model families (DeepSeek, Qwen, MiniMax, Claude, and GPT-4o) to test whether LLM-simulated participants reproduce human behaviour or instead re-enact training-data stereotypes. ADHD-related traits serve as a stress-test domain, and problematic digital use serves as a secondary generalization domain. Four analysis components are included: profile simulation, prompt ablation across five cue conditions, cue-contribution (factorial) analysis, and individual-level prediction against statistical baselines. The archive contains: Prompt templates and the structured JSON output schema used for all model calls; Raw and parsed LLM outputs for every reported run, with run identifiers, model versions, and access dates; Analysis scripts for the human benchmark, cue-contribution, individual-prediction, and secondary-domain analyses, together with figure-generation scripts; De-identified aggregate tables and a variable codebook; Environment specification (requirements.txt), README, open-practices statement, and citation metadata. Data availability. &nbsp;Raw individual-level human data are not publicly released because they contain sensitive mental-health-related and behavioural measures. De-identified aggregate data, all prompts, all code, and all model outputs are provided here. Qualified researchers may request access to the individual-level data from the corresponding author (Yangjing Long,&nbsp;yangjing@ccnu.edu.cn) under an appropriate data-use agreement. Scope and status. &nbsp;The reported study was not preregistered. This record documents the analyses exactly as reported in the manuscript and contains no additional, unreported results. Licensing. &nbsp;Code is released under the MIT License; the licence note states that it applies to the code in the repository and that raw individual-level human data are not publicly released. Provenance. &nbsp;This deposit is a static snapshot of the public GitHub repository&nbsp; https://github.com/melt502/adhd-it-addiction-experiment at commit 1640e06f37684788478cb54fe046d5358a4a4886 (19 June 2026), corresponding to version 1.0.0 declared in the repository CITATION.cff.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Semantic Cues, Rather Than Scores: Code and Aggregated Data (commit 1640e06)",
+      "url": "https://zenodo.org/records/25293969"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0b3be5150816dfe475016900",
+      "context_id": "f5185b30f905ff36e56a14d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "zenodo",
+      "source_context_sha256": "1674652a341ea3843056617357a0bd764c52845c0717b33a743054091b480a16",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Software agents must choose admissible actions quickly while deciding whether uncertainty, novelty, or anticipated consequences justify slower computation. We specify a resource-versioned, outcome-aware metacontroller (M12) that combines recurrent action preference, bounded model-based lookahead, outcome-sensitive delegation, explicit surprise detection, asynchronous planner proposals, and validation against current resource revisions. We give its decision contract, state transitions, allocation objective, and falsifiable evaluation protocol, then report the existing matched benchmark evidence. On 1,200 core episodes, M12 solved 1,160 while a guarded finite-state controller solved 1,200; median decision latencies were 18.13 ms and 0.0219 ms, respectively. Four component ablations matched M12 task success, and the fitted deferral gate selected never-defer. On 24 structural-transfer episodes, XGBoost solved 24 and M12 solved 21. A separate 1,536-episode semantic-transfer lane records 38/128 successes for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired cases and wins two against M09. Thus this implementation has not shown a task-success or efficiency advantage. The paper contributes a concrete method specification and a negative result that identifies where the allocation hypothesis remains untested. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "metacontrol",
+        "resource revisions",
+        "deliberation allocation",
+        "reinforcement learning",
+        "outcome-aware metacontroller",
+        "bounded model-based lookahead",
+        "surprise detection",
+        "asynchronous planner proposals",
+        "guarded finite-state controller",
+        "XGBoost"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Resource-Versioned Outcome-Aware Metacontrol for Software Action Systems",
+      "url": "https://zenodo.org/records/25292027"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0b3be5150816dfe475016900",
+      "context_id": "dc65c32d3f75d0368aac19f9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "zenodo",
+      "source_context_sha256": "8121da9a94e67948a50bb1c4d71762ca7729c15e8e1eddeb1a30a4b7c2ca1c74",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Software agents must choose admissible actions quickly while deciding whether uncertainty, novelty, or anticipated consequences justify slower computation. We specify a resource-versioned, outcome-aware metacontroller (M12) that combines recurrent action preference, bounded model-based lookahead, outcome-sensitive delegation, explicit surprise detection, asynchronous planner proposals, and validation against current resource revisions. We give its decision contract, state transitions, allocation objective, and falsifiable evaluation protocol, then report the existing matched benchmark evidence. On 1,200 core episodes, M12 solved 1,160 while a guarded finite-state controller solved 1,200; median decision latencies were 18.13 ms and 0.0219 ms, respectively. Four component ablations matched M12 task success, and the fitted deferral gate selected never-defer. On 24 structural-transfer episodes, XGBoost solved 24 and M12 solved 21. A separate 1,536-episode semantic-transfer lane records 38/128 successes for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired cases and wins two against M09. Thus this implementation has not shown a task-success or efficiency advantage. The paper contributes a concrete method specification and a negative result that identifies where the allocation hypothesis remains untested. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "metacontrol",
+        "resource revisions",
+        "deliberation allocation",
+        "reinforcement learning",
+        "outcome-aware metacontroller",
+        "bounded model-based lookahead",
+        "surprise detection",
+        "asynchronous planner proposals",
+        "guarded finite-state controller",
+        "XGBoost"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Resource-Versioned Outcome-Aware Metacontrol for Software Action Systems",
+      "url": "https://zenodo.org/records/25292027"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1796,6 +1586,227 @@
       "score": 9.9167,
       "source": "arxiv",
       "source_context_sha256": "ea8fe63583a47138abd6c7c4d9a877fb87dc57f89dcb0333c7711f7fd588155f",
+      "source_published": "2026-12-15T18:54:04Z",
+      "source_updated": "2026-12-15T18:54:04Z",
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.25122v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "bb092882f49117f393dffbd6",
+      "context_id": "26769ad9620248f4ee6c11ea",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "1219eef210129382e8d09d09521a921bcfe10d064ab061049b9bb84a8113a38b",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Declarative, unprivileged experiment-execution and measurement harness that compiles a Compose-like specification into an inspectable Slurm batch script with schema-stable run provenance, self-verifying artifact bundles, and degradation-aware multi-node telemetry.",
+      "tags": [
+        "slurm",
+        "hpc",
+        "compose",
+        "containers",
+        "enroot",
+        "apptainer",
+        "performance-engineering",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "hpc-compose: Compose-like specs for single-allocation Slurm jobs across HPC runtime backends",
+      "url": "https://zenodo.org/records/25294789"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "61bc703966a1ed732f43cc80",
+      "context_id": "226afd10fd0744618c533863",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "2d3d2ae70c0a53970fff9c95050d83346e835c88b75f85d2db2ffc5fbd85c27b",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Supplementary Material and reproducibility package for the manuscript \"A Transferable Exact Multi-Objective Framework for Zone-Based Slum Upgrading under Life-Safety, Decanting and Funding Constraints\" by A.G. Gadallah, M. Al-Gendy and M. Farouk. Supplementary_Material.pdf contains the framework diagram, benchmark settings and distributions, Monte Carlo distributions, zone attributes, strategy parameters, plausibility checks against published data for Makkah, settlement typologies and scaled instances, the price of planning constraints and abbreviations. slum_upgrading_code_and_results.zip contains the Python code (time-indexed MILP solved with HiGHS, augmented epsilon-constraint method, NSGA-II/NSGA-III/SMS-EMOA benchmark, Monte Carlo simulation and SMAA-2) and the saved results. All data are synthetic; no field, household or personal data were collected.",
+      "tags": [
+        "slum upgrading",
+        "mixed-integer linear programming",
+        "multi-objective optimization",
+        "informal settlements"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary Material, code and results for: A Transferable Exact Multi-Objective Framework for Zone-Based Slum Upgrading under Life-Safety, Decanting and Funding Constraints",
+      "url": "https://zenodo.org/records/25306470"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e88b644ad04f08419b0d3b83",
+      "context_id": "ea1c890fd18b92c761db1551",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "arxiv",
+      "source_context_sha256": "84fac21945db82d0eff23c2b69d34b0d988d2efaa05ef6d6652f047d28158cc1",
+      "source_published": "2026-12-15T16:54:14Z",
+      "source_updated": "2026-12-15T16:54:14Z",
+      "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+      "url": "https://arxiv.org/abs/2612.24874v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "4aeea0536adf82d5e46377a8",
+      "context_id": "f26fa1b8124d5dcba7d6ce65",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "arxiv",
+      "source_context_sha256": "7bc8cb8d08a31a03997d1c387c3471f732ba4ff02dad30c21b3b7fe1596072ba",
+      "source_published": "2026-12-15T17:33:16Z",
+      "source_updated": "2026-12-15T17:33:16Z",
+      "summary": "LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated separately. Attack benchmarks test undefended targets, while detection studies replay offline logs or assume full system-call capture. To observe adaptive human-agent attackers and layered enterprise defenses under production container logging, we ran a four-day live exercise on SysField with 36 vetted teams attacking 10 progressively segmented networks under five-layer passive monitoring, spanning 360 environments, 509 captured flags, and 602.2 GiB of aligned logs. Our measurements yield three main findings. First, on offense, closed frontier models did not determine winners: teams using only open-weight models placed 1st and 3rd, and model family explained just 0.02% of score variance. Progress in segmented networks depended instead on how teams organized their agents and whether humans supplied concrete technical hints during long stalls. Second, on defense, five simple host rules detected 94.5% of compromised environments with low false-alarm rates because segmented networks forced repeated, noisy probing, yet those rules missed most individual attack steps. Running host rules in parallel with two calibrated provenance detectors, NODLINK and KnowHow, plus cross-container connection links raised step-level recall to 77.6% and detected all seven compromised targets on an unseen five-zone enterprise network. Third, for post-alert investigation, pruning raw provenance graphs into compact subgraphs that preserve connecting processes lets an LLM reconstruct multi-zone attack paths and uncover unalerted credential theft directly from production container logs.",
+      "tags": [
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation",
+      "url": "https://arxiv.org/abs/2612.24947v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "406fbdc3016eb48ea5ee28da",
+      "context_id": "c97b254e8574847aeedd69e9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "4e33ff4157c1395721c5ec2e7aad011a36b224b327d07bcf1ce5f969ccc0d34a",
+      "source_published": "2026-12-15T16:22:24Z",
+      "source_updated": "2026-12-15T16:22:24Z",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://arxiv.org/abs/2612.24800v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "59c8c84a52d3c676f116b4a7",
+      "context_id": "2be70c23c8aac26d8c922c96",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "a55be5f1c24e43f3395d9ee6243fd28bb615af3c1ec1a1a1cb9ac0daa25d0006",
       "source_published": "2026-12-15T18:54:04Z",
       "source_updated": "2026-12-15T18:54:04Z",
       "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
