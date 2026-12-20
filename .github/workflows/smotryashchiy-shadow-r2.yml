@@ -1,0 +1,36 @@
+name: Smotryashchiy Genesis shadow R1 R2
+on:
+  pull_request:
+    paths:
+      - 'tools/genesis_smotryashchiy.py'
+      - 'tests/test_genesis_smotryashchiy.py'
+      - 'research/smotryashchiy/**'
+      - 'integrations/SMOTRYASHCHIY_IO_SHADOW_BRIDGE.json'
+      - '.github/workflows/smotryashchiy-shadow-r2.yml'
+permissions:
+  contents: read
+jobs:
+  shadow-development-exam:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - name: Replay exact R1
+        run: |
+          node research/smotryashchiy/r1/r1_self_observation_immunity.mjs > /tmp/r1.json
+          python -c 'import json; x=json.load(open("/tmp/r1.json")); assert x["guarded_correct"]==24 and all(c["pass"] for c in x["checks"]); print("SMOTRYASHCHIY_R1_REPLAY_PASS")'
+      - name: Generate authored R2 development fixture
+        run: python research/smotryashchiy/r2/generate_development_cases.py
+      - name: Separate feature-only predictions and verify
+        run: |
+          python -m research.smotryashchiy.r2.predict research/smotryashchiy/r2/FEATURES.json > /tmp/r2-predictions.json
+          sha256sum /tmp/r2-predictions.json
+          python research/smotryashchiy/r2/verify.py /tmp/r2-predictions.json research/smotryashchiy/r2/DEVELOPMENT_LABELS.json > /tmp/r2-receipt.json
+          cat /tmp/r2-receipt.json
+      - name: Test Genesis bridge
+        run: python -m unittest discover -s tests -p test_genesis_smotryashchiy.py -v
