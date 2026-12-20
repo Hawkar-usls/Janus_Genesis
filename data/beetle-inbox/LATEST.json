@@ -1,5 +1,5 @@
 {
-  "batch_id": "c7d1908dc55f1b59b9c9",
+  "batch_id": "7e32c6ee62f703c6cdcd",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -190,52 +190,6 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "454af5d33bdf98079f0767d9",
-      "context_id": "0e24597d3aa9f0442208b1d2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "5519c70c1885609e13525a24f9f4e481ce3e545f7d5c3aa5f92eb6eab78939a3",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "This software archive accompanies the study entitled &ldquo;Cross-Cancer Transcriptional Architecture Reveals Distinct Patterns of Gene-Contribution Concordance in Three Gynecologic Malignancies.&rdquo; The study investigates dominant transcriptional organization and functional gene-contribution concordance across 1,271 primary tumors from three publicly available The Cancer Genome Atlas (TCGA) cohorts: cervical cancer (TCGA-CESC, n = 304), ovarian cancer (TCGA-OV, n = 426), and uterine corpus endometrial carcinoma (TCGA-UCEC, n = 541). The analytical framework integrates independent within-cancer principal component analysis, principal-angle-based subspace comparisons, gene-contribution quantification, Hallmark-based functional attribution, normalization sensitivity, tumor-purity-associated transcriptional analyses, and clinicopathological associations. Additional analyses conducted during manuscript revision include conditional gene-label permutation calibration, constant-direction sensitivity analysis, expression- and variance-matched gene-set background calibration, and quantitative assessment of the influence of excluding five ovarian samples flagged for measurement heterogeneity. Archive contents The computational reproducibility package contains: 10 R analytical source-code files. 15 archived analytical data objects. A README document describing analytical components, execution requirements, and verification procedures. A file manifest containing file-integrity information. The archive supports the reconstruction and verification of key analytical components and provides documented analytical resources associated with the study. Computational verification was conducted using R version 4.5.2 (ucrt) in a Windows environment. Relevant software versions include edgeR version 4.8.2 and msigdbr version 26.1.0. All 27 files in the final archive passed post-extraction MD5 checksum verification. Original data source The original TCGA transcriptomic and associated clinical data are available through the National Cancer Institute Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/ Release information Version: 1.0.0 This release provides the computational code, archived analytical resources, and supporting documentation associated with the revised manuscript. The MIT License applies to the original analytical code. Third-party data and resources remain subject to their respective terms of use.",
-      "tags": [
-        "Gynecologic malignancies",
-        "Cross-cancer transcriptomics",
-        "Transcriptional architecture",
-        "Gene-contribution concordance",
-        "Principal component analysis",
-        "Hallmark gene sets",
-        "Tumor purity",
-        "The Cancer Genome Atlas",
-        "Bulk RNA sequencing",
-        "Computational reproducibility",
-        "R programming",
-        "Subspace geometry"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Computational Code and Resources for Cross-Cancer Transcriptional Architecture Analysis in Three Gynecologic Malignancies",
-      "url": "https://zenodo.org/records/25407839"
-    },
-    {
-      "base_direction_id": "registry_provenance",
       "candidate_id": "991fc3f231a6aa67f1ec2e3c",
       "context_id": "d026f8f2ef8369a9d4df2482",
       "delivery_preview_only": true,
@@ -290,6 +244,53 @@
     },
     {
       "base_direction_id": "registry_provenance",
+      "candidate_id": "c9be02c8cc3db18351412824",
+      "context_id": "95f193c9c35870ef20b52da3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "9be050662ffab43f3c154b2967b9a5c21070ade694bb11c2d05b06c25fcf8bc1",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence bundles verify offline using only sha256sum and an ed25519 verifier, with no NovaFabric installation required. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
+      "tags": [
+        "reproducibility",
+        "provenance",
+        "AI agents",
+        "large language models",
+        "evidence",
+        "audit",
+        "lineage",
+        "replay",
+        "research software",
+        "high-performance computing",
+        "OpenTelemetry",
+        "in-toto",
+        "AI governance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
+      "url": "https://zenodo.org/records/25432884"
+    },
+    {
+      "base_direction_id": "registry_provenance",
       "candidate_id": "78206485fcd7442a131207ac",
       "context_id": "057c8bbc3111a332587a2feb",
       "delivery_preview_only": true,
@@ -334,9 +335,57 @@
       "url": "https://zenodo.org/records/25158119"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f32d8ebc6539d5d192d01f4c",
+      "context_id": "c5b67632cac338e989e95431",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "a4b1bcbd28126596c16b223bb631e3ecec84a67f88ddaece7fe26cd75e0aa4f7",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Version 6.0 updates our cumulative black hole Page curve monograph (Concept DOI: 10.5281/zenodo.22961999, superseding v5 10.5281/zenodo.23072120) with five peer-reviewed mathematical, computational, and formal-verification upgrades. First, we refine the bipartite horizon coherence kernel (E_coh = rho_total - rho_diag) and formulate a dimensionally consistent Dual d=9 square GKP qudit encoding-retraction pair on a periodic 3x3 unit cell (area 18*pi, logical spacing sqrt(2*pi/9)). An isometric encoding map Phi_enc embeds the 9-dimensional code space into the ambient Hilbert space, paired with a left-inverse retraction Pi_Theta satisfying Pi_Theta o Phi_enc = I_code. Under the modular Knill-Laflamme factorization H_cont = H_code tensor H_gauge, intracell displacements decouple as gauge syndromes with 0.0 Frobenius error across 200 Haar unitary perturbations in a 576-dimensional realization, while 2D d=9 squeezing gives P_err(Delta=0.10) = 5.89e-5. Second, we test constant-storage (O(1) / 32-byte seed) procedural scrambling circuits combining rational SU(2) Cayley rotations with 4x4 Bell-state Yang-Baxter braiding gates (R_12 R_23 R_12 = R_23 R_12 R_23) against a 32-byte CNOT brickwork control and dense Haar ensembles. Across 16 independent seeds on 10-qubit depth-16 static bipartition sweeps, procedural Yang-Baxter achieves R^2 = 0.999987 (RMSE = 0.0036 nats, CNOT control R^2 = 0.999985, 524,288x storage compression against dense 16.78 MB matrices) with global state-norm error &lt;= 1.59e-14. Over 1,000 sequential Cayley steps, exact complex 2x2 Frobenius unitarity drift reaches 1.196 in fp16, 2.134e-5 in fp32, and 3.903e-14 in fp64, whereas exact algebraic Q[i] arithmetic maintains 0.0 drift (verified numerically to T=50 steps and proved universally over Q^3 in Lean 4). Third, we integrate the Raychaudhuri equation via 4th-order Runge-Kutta under an ANEC-violating Gao-Jafferis-Wall null pulse (confirming flare-out theta &gt; 0 at lambda = 0.82, peak theta = +0.574) and present an illustrative parametric Kerr inner-horizon scaling comparison (a* = 0.90, kappa_- = 0.3864 M^-1, v^-12 Price-tail turnaround at v = 15.53 M) contrasting regular-core mass inflation with a qualitative discrete boundary cutoff hypothesis. Fourth, we certify the explicit 8x8 A_8 Cartan matrix (positive-definite via exact sum of squares), all 27 even integral Conway-Sloane glue codewords (norm^2 in {4, 6}), and the exact order-12 umbral group G_{A_8^3} = Dih_6 = Z_2 x S_3 (companion monograph 10.5281/zenodo.23324066). Finally, we specify phenomenological Z_9 Kerr QPO sub-harmonic targets (Sgr A* T_{1/9} = 55.03 to 61.53 min for a* in [0.90, 0.94], M87* 66.86 days, Cygnus X-1 73.46 Hz), outline a two-cavity bosonic circuit-QED analogue protocol, bundle the exact SHA-256 sealed bare-metal 40-core trajectory dataset (R^2 = 0.9822, 573.1x stress peak quenching), and ship a zero-dependency Lean 4.21.0 package (lean4_v6/BlackHoleV6.lean, 20/20 non-vacuous theorems, 0 sorry, 0 warnings, 0 custom axioms, reproducible offline via lake build &amp;&amp; lake exe verify_v6 ).",
+      "tags": [
+        "black hole information paradox",
+        "Page curve",
+        "AMPS firewall",
+        "dual GKP encoding",
+        "Knill-Laflamme quantum error correction",
+        "Yang-Baxter braiding",
+        "Cayley SU(2) unitarity",
+        "constant-storage procedural synthesis",
+        "Kleinian orbifolds",
+        "Cauchy mass inflation",
+        "Umbral Moonshine",
+        "A8^3 Niemeier lattice",
+        "EHT GRAVITY QPO",
+        "Lean 4 formal verification"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unitary Black Hole Page Curve Reconstruction via Dynamical Horizon Orbifolds, Dual GKP Stabilizers, Procedural Yang-Baxter Braiding, and Lean 4 Verification (Version 6.0)",
+      "url": "https://zenodo.org/records/25433516"
+    },
+    {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "43cb7e2c1b5982d7e297c38a",
-      "context_id": "5f13c59a4fc92fa4ec2b1875",
+      "candidate_id": "f32d8ebc6539d5d192d01f4c",
+      "context_id": "a687adaf847ae56d8ed5a98e",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::REVERSE",
@@ -350,29 +399,36 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reproducibility",
-        "reverse"
+        "inverse",
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.9167,
+      "score": 8.875,
       "source": "zenodo",
-      "source_context_sha256": "743e897c9af09d75a42bb2c68e04009d9904a3db254d76b2dc332c7f83bd4b5a",
-      "source_published": "2026-12-19",
+      "source_context_sha256": "9f1bccb863167aad4bf24e259a12ebbedc254bd4d6d22d5598814a74155f5a1d",
+      "source_published": "2026-12-20",
       "source_updated": "",
-      "summary": "Analysis code, derived result tables and a SHA-256 reproducibility manifest for the manuscript \"Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109\". Contents: code/ (48 analysis scripts, Python 3 and R 4.4.3), results/ (176 derived tables: discovery MR, replication, colocalization, SuSiE credible sets, conditional and multivariable MR, reverse MR, phenome-wide MR, single-cell summaries, therapeutic-window tables), manifest/ (core evidence manifest, project manifest, SHA-256 checksums), README.md, LICENSE (CC BY 4.0) and CITATION.cff. All input data are publicly available (GWAS Catalog accessions, GEO GSE162122, GTEx v8, FinnGen R13, UniProt Q6YHK3, Open Targets Platform) and are not redistributed here; no individual-level data are included.",
+      "summary": "Version 6.0 updates our cumulative black hole Page curve monograph (Concept DOI: 10.5281/zenodo.22961999, superseding v5 10.5281/zenodo.23072120) with five peer-reviewed mathematical, computational, and formal-verification upgrades. First, we refine the bipartite horizon coherence kernel (E_coh = rho_total - rho_diag) and formulate a dimensionally consistent Dual d=9 square GKP qudit encoding-retraction pair on a periodic 3x3 unit cell (area 18*pi, logical spacing sqrt(2*pi/9)). An isometric encoding map Phi_enc embeds the 9-dimensional code space into the ambient Hilbert space, paired with a left-inverse retraction Pi_Theta satisfying Pi_Theta o Phi_enc = I_code. Under the modular Knill-Laflamme factorization H_cont = H_code tensor H_gauge, intracell displacements decouple as gauge syndromes with 0.0 Frobenius error across 200 Haar unitary perturbations in a 576-dimensional realization, while 2D d=9 squeezing gives P_err(Delta=0.10) = 5.89e-5. Second, we test constant-storage (O(1) / 32-byte seed) procedural scrambling circuits combining rational SU(2) Cayley rotations with 4x4 Bell-state Yang-Baxter braiding gates (R_12 R_23 R_12 = R_23 R_12 R_23) against a 32-byte CNOT brickwork control and dense Haar ensembles. Across 16 independent seeds on 10-qubit depth-16 static bipartition sweeps, procedural Yang-Baxter achieves R^2 = 0.999987 (RMSE = 0.0036 nats, CNOT control R^2 = 0.999985, 524,288x storage compression against dense 16.78 MB matrices) with global state-norm error &lt;= 1.59e-14. Over 1,000 sequential Cayley steps, exact complex 2x2 Frobenius unitarity drift reaches 1.196 in fp16, 2.134e-5 in fp32, and 3.903e-14 in fp64, whereas exact algebraic Q[i] arithmetic maintains 0.0 drift (verified numerically to T=50 steps and proved universally over Q^3 in Lean 4). Third, we integrate the Raychaudhuri equation via 4th-order Runge-Kutta under an ANEC-violating Gao-Jafferis-Wall null pulse (confirming flare-out theta &gt; 0 at lambda = 0.82, peak theta = +0.574) and present an illustrative parametric Kerr inner-horizon scaling comparison (a* = 0.90, kappa_- = 0.3864 M^-1, v^-12 Price-tail turnaround at v = 15.53 M) contrasting regular-core mass inflation with a qualitative discrete boundary cutoff hypothesis. Fourth, we certify the explicit 8x8 A_8 Cartan matrix (positive-definite via exact sum of squares), all 27 even integral Conway-Sloane glue codewords (norm^2 in {4, 6}), and the exact order-12 umbral group G_{A_8^3} = Dih_6 = Z_2 x S_3 (companion monograph 10.5281/zenodo.23324066). Finally, we specify phenomenological Z_9 Kerr QPO sub-harmonic targets (Sgr A* T_{1/9} = 55.03 to 61.53 min for a* in [0.90, 0.94], M87* 66.86 days, Cygnus X-1 73.46 Hz), outline a two-cavity bosonic circuit-QED analogue protocol, bundle the exact SHA-256 sealed bare-metal 40-core trajectory dataset (R^2 = 0.9822, 573.1x stress peak quenching), and ship a zero-dependency Lean 4.21.0 package (lean4_v6/BlackHoleV6.lean, 20/20 non-vacuous theorems, 0 sorry, 0 warnings, 0 custom axioms, reproducible offline via lake build &amp;&amp; lake exe verify_v6 ).",
       "tags": [
-        "uterine fibroids",
-        "CD109",
-        "Mendelian randomization",
-        "colocalization",
-        "single-cell RNA sequencing",
-        "proteomics",
-        "reproducibility"
+        "black hole information paradox",
+        "Page curve",
+        "AMPS firewall",
+        "dual GKP encoding",
+        "Knill-Laflamme quantum error correction",
+        "Yang-Baxter braiding",
+        "Cayley SU(2) unitarity",
+        "constant-storage procedural synthesis",
+        "Kleinian orbifolds",
+        "Cauchy mass inflation",
+        "Umbral Moonshine",
+        "A8^3 Niemeier lattice",
+        "EHT GRAVITY QPO",
+        "Lean 4 formal verification"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109 - code, derived tables and reproducibility manifest (v1.0.0)",
-      "url": "https://zenodo.org/records/25405652"
+      "title": "Unitary Black Hole Page Curve Reconstruction via Dynamical Horizon Orbifolds, Dual GKP Stabilizers, Procedural Yang-Baxter Braiding, and Lean 4 Verification (Version 6.0)",
+      "url": "https://zenodo.org/records/25433516"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -497,44 +553,6 @@
       "url": "https://zenodo.org/records/25410305"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "c2d425492eebcbcd6c5f4083",
-      "context_id": "904dca9b1d2c2b9f2c3031e1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "memory consolidation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "d930c5a171288cf9fe909649889b82ca06fb1ab6a8f1931a8830ab5aa66f27f0",
-      "source_published": "2021-10-31",
-      "source_updated": "",
-      "summary": "Sleep is a reversible behavioural state of perceptual disengagement from and unresponsiveness to the environment, which is required for neural plasticity and memory consolidation. Sleep disorders are common in patients with epilepsy. The main causes of sleep disturbances are coexisting sleep disorders, impact of seizures and epileptic activity, and the effects of antiepileptic drugs. Sleep and epilepsy have reciprocal effects – on one hand electrical brain activity during sleep is a strong modulator of epileptic activity and on the other epileptic activity during sleep may disrupt sleep architecture. The most common side effects of anticonvulsants include alterations in sleep architecture and variation in the degree of daytime sleepiness. Their effects on sleep and daytime sleepiness are variable and it is often difficult to distinguish whether the improved seizure control and epileptic activity is a direct result of anticonvulsants or associated with improved sleep quality. Levetiracetam is a new generation anticonvulsant used to treat both focal and generalized epilepsy. Its satisfactory safety and tolerability explain its wide usage in the clinical practice and necessitates more profound knowledge on its effects on sleep quality. There have been few reports about its effects on sleep architecture and daytime sleepiness. A short summary of the studies concerning this topic is presented. Main disadvantages of the studies are: the small sample size, comparison of the results obtained in healthy volunteers with patients with epilepsy, short observation duration, variations of dosage, different evaluation modalities and concomitant AED therapy. Future prospective studies on subjective and objective effects of Levetiracetam on sleep architecture and daytime sleepiness are needed to better understand its impact on sleep in order to improve epilepsy patients' quality of life, seizure control and sleep disturbances.",
-      "tags": [
-        "daytime sleepiness",
-        "epilepsy",
-        "levetiracetam",
-        "sleep architecture"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Effects of levetiracetam on sleep architecture and daytime sleepiness",
-      "url": "https://zenodo.org/records/25410580"
-    },
-    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "78206485fcd7442a131207ac",
       "context_id": "eef344a7be53ff8b9bdf05ec",
@@ -578,6 +596,53 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Intervention-Scaled Assurance for AI-Assisted Software Engineering: Framework Specification and Pilot Replication Package",
       "url": "https://zenodo.org/records/25158119"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "c9be02c8cc3db18351412824",
+      "context_id": "ea0a6453537c4b2f4573047a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "74b483caf5ea3c5210b942b91263b02029b339938d29401ad130ffe443d82be3",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence bundles verify offline using only sha256sum and an ed25519 verifier, with no NovaFabric installation required. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
+      "tags": [
+        "reproducibility",
+        "provenance",
+        "AI agents",
+        "large language models",
+        "evidence",
+        "audit",
+        "lineage",
+        "replay",
+        "research software",
+        "high-performance computing",
+        "OpenTelemetry",
+        "in-toto",
+        "AI governance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
+      "url": "https://zenodo.org/records/25432884"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -989,43 +1054,6 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "2af1107776ce2dd4164bc984",
-      "context_id": "41ade2e683479dffec56dca6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "limitation",
-        "reproducibility"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "zenodo",
-      "source_context_sha256": "c07d9c7d24e3d29c5a57c3c7bb16e67488fe0d39dd0304e3dc987cea5fa23617",
-      "source_published": "2026-12-20",
-      "source_updated": "",
-      "summary": "Companion archive for A Quick Guide to Nearby Young Associations (2024). See the NASA ADS record for the authors and citation. This review uses examples from several catalogs. Treat each graphic as a separate exercise, with the survey versions and model assumptions in its caption. The package contains an inventory of 46 IDL source files, a guide to the analysis, checksums and a record of checks and open questions. The retrieval script verifies 24 reference graphics against the preprint sources. Large public surveys remain at their source archives. Scope and limitations The 2024 database state, third-party illustration permissions and every plotting input have not been recovered. The complete analysis was not rerun. See README.md and ERRATA.md before using the material. Bundled files with their own licenses retain those terms. Please credit the original article, software and data sources. Publicly retrieved resources retain their original terms.",
-      "tags": [
-        "astronomy",
-        "reproducibility",
-        "stellar kinematics"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproduction materials for A Quick Guide to Nearby Young Associations",
-      "url": "https://zenodo.org/records/25431700"
-    },
-    {
-      "base_direction_id": "registry_provenance",
       "candidate_id": "78206485fcd7442a131207ac",
       "context_id": "1ef1f131e416fe9c7f72c89d",
       "delivery_preview_only": true,
@@ -1307,6 +1335,51 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "External Execution-Boundary Containment, Multi-Channel Coincidence Gates, and Dependency-Tracked Selective Repair Under Open-Weight Abliteration, Online Fast-Weight Continual Learning, and Recursive Agent Scaling",
       "url": "https://zenodo.org/records/25410133"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "8e76fdcd6ded21c5ed5a8009",
+      "context_id": "e3359eb90426f53c41feb6dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.125,
+      "source": "zenodo",
+      "source_context_sha256": "86438c66b28a8e0efabdd846f1647b4138feecb15cc0364760466f0b4fabe05b",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Version 1.3.0 (20 December 2026) accompanies the revised npj Artificial Intelligence Article &ldquo;Human cortical responses provide a shared coordinate system for multimodal foundation models&rdquo; (Zhang, Tian, Li, Liu; 2026; version DOI 10.5281/zenodo.25433412 ; concept DOI 10.5281/zenodo.22179049 ). It replaces Supplementary_Data_5_Prospective_Transfer_20261216.zip and SHA256SUMS_v1.2.0.txt with Supplementary_Data_5_Prospective_Transfer_20261220.zip , README_release_v1.3.0.md and SHA256SUMS_v1.3.0.txt while carrying over all 37 other files from releases 1.0.2&ndash;1.2.0 unchanged (including byte-identical Supplementary_Data_1 &ndash; 4 , Brain-AVQA_v1.0.tar.gz , encoding maps, and Brain-Scope / Brain-MoE checkpoints; prior v1.2.0 remains permanently archived at 10.5281/zenodo.25294029 ). Abstract (2026-12-20 submission). Multimodal foundation models predict brain activity, yet cortical alignment is mostly measured rather than used. We show that passive movie-viewing fMRI provides a model-independent shared coordinate system bridging frozen architectures without target labels or test-time scans. Across seven omni models, encoding rankings are participant-stable, our companion encoder topped the post-challenge Algonauts 2025 leaderboard snapshot, and cortical responses identify unseen model states and shared low-rank subspaces. Through Brain-Hub, source-labelled answer scorers transfer across frozen architectures via disjoint passive readouts, beating semantic, low-level and logit-only baselines in mean log loss across two prospective suites and leading all non-brain bridges in pure-bridge accuracy. Stacking cortex atop strong artificial reference hubs further reduces log loss across both suites and improves pure-bridge transfer on three newly locked benchmarks, revealing an audio-only anchored boundary. Exploratory extensions probe audiovisual grounding and mid-depth readout circuits. Together, human cortex provides a functional, complementary coordinate system for multimodal foundation models. Updated in v1.3.0: Supplementary_Data_5_Prospective_Transfer_20261220.zip &mdash; retains Tiers 1&ndash;3 (initial OOD &amp; purged adjacent-domain suites, Perception Test, locked v4 pipeline, post-hoc E1/E2/E3/S1&ndash;S4/P2/A2) and adds Tier 4 ( prospective_comp_009/ ) : the prospectively pre-registered three-benchmark complementarity suite (SIV-Bench, DCASE-2025 Audio QA, FAVOR-Bench; 721 virgin test items across 552 components) with anonymized per-item score arrays, verbatim lock/provenance manifests, pipeline scripts and standalone replay_comp009.py reproducing Table 2b and Supplementary Table 43 to &lt;10 &minus;12 (no copyrighted media or raw sealed answer keys redistributed). README_release_v1.3.0.md and SHA256SUMS_v1.3.0.txt . Earlier release notes retained below for provenance: Version 1.2.0 (16 December 2026) mirrors all five final Supplementary Data 1&ndash;5 archives accompanying the revised npj Artificial Intelligence Article &ldquo;Bridging multimodal large language model architectures through human cortical responses to movies&rdquo; (Zhang, Tian, Li, Liu; 2026; version DOI 10.5281/zenodo.25294029 ; concept DOI 10.5281/zenodo.22179049 ). The two superseded November archives ( Supplementary_Data_1_Leaderboard_20261110.zip and Supplementary_Data_2_BrainCoE_3Base_20261127.zip ) and SHA256SUMS_v1.1.1.txt are replaced by the updated Supplementary Data 1&ndash;5 archives below (byte-identical to the journal submission and arXiv packages); all 32 other files from releases 1.0.2, 1.1.0 and 1.1.1 (including Brain-AVQA_v1.0.tar.gz , encoding maps, and all Brain-Scope / Brain-MoE checkpoints) are carried over unchanged, and release 1.1.1 remains permanently accessible at 10.5281/zenodo.24574142 . To preserve verified archive checksums, the internal README.md headers inside Supplementary_Data_2 &ndash; 5 retain the earlier working title ( &ldquo;Human cortical responses to movies provide shared coordinates for transfer across m",
+      "tags": [
+        "brain encoding",
+        "omni-modal models",
+        "mixture of experts",
+        "sparse autoencoders",
+        "fMRI",
+        "Friends",
+        "Algonauts 2025",
+        "multimodal large language models",
+        "audiovisual reasoning",
+        "multimodal foundation models"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Human cortical responses provide a shared coordinate system for multimodal foundation models: data, model checkpoints and code",
+      "url": "https://zenodo.org/records/25433412"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1673,8 +1746,8 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "43cb7e2c1b5982d7e297c38a",
-      "context_id": "092cfe17ed39a52d5ee4ec69",
+      "candidate_id": "c9be02c8cc3db18351412824",
+      "context_id": "b9bbd5b78c6ea441298ed851",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::CONTROL",
@@ -1688,29 +1761,35 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "replication",
+        "provenance",
         "reproducibility"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0833,
+      "score": 9.0417,
       "source": "zenodo",
-      "source_context_sha256": "0f729a779454a2dd28b58a2b784901bd3ce7db1d2972d9ebe137354c1d474f94",
-      "source_published": "2026-12-19",
+      "source_context_sha256": "329c1d1055d41f648309c817d53592cdd8a39af0a554f97b4034f5addd372e84",
+      "source_published": "2026-12-20",
       "source_updated": "",
-      "summary": "Analysis code, derived result tables and a SHA-256 reproducibility manifest for the manuscript \"Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109\". Contents: code/ (48 analysis scripts, Python 3 and R 4.4.3), results/ (176 derived tables: discovery MR, replication, colocalization, SuSiE credible sets, conditional and multivariable MR, reverse MR, phenome-wide MR, single-cell summaries, therapeutic-window tables), manifest/ (core evidence manifest, project manifest, SHA-256 checksums), README.md, LICENSE (CC BY 4.0) and CITATION.cff. All input data are publicly available (GWAS Catalog accessions, GEO GSE162122, GTEx v8, FinnGen R13, UniProt Q6YHK3, Open Targets Platform) and are not redistributed here; no individual-level data are included.",
+      "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence bundles verify offline using only sha256sum and an ed25519 verifier, with no NovaFabric installation required. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
       "tags": [
-        "uterine fibroids",
-        "CD109",
-        "Mendelian randomization",
-        "colocalization",
-        "single-cell RNA sequencing",
-        "proteomics",
-        "reproducibility"
+        "reproducibility",
+        "provenance",
+        "AI agents",
+        "large language models",
+        "evidence",
+        "audit",
+        "lineage",
+        "replay",
+        "research software",
+        "high-performance computing",
+        "OpenTelemetry",
+        "in-toto",
+        "AI governance"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109 - code, derived tables and reproducibility manifest (v1.0.0)",
-      "url": "https://zenodo.org/records/25405652"
+      "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
+      "url": "https://zenodo.org/records/25432884"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1884,6 +1963,94 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "db5d6cc188f5e57f4094c342",
+      "context_id": "4d113a9ad31c7732409302b9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "2b4575bf7134dddb78b10ca5bb83333115f3fe517d7c9c5341015ced0efdf272",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Data and code for Mikołaj Czajkowski, Katarzyna Zagórska, Nick Hanley (2019), Social norm nudging and preferences for household recycling , Resource and Energy Economics 58, 101110. https://doi.org/10.1016/j.reseneeco.2019.07.004 A choice experiment with 1,853 households in Warsaw, Kraków and Białystok (February 2014) on waste collection contracts, with seven randomly assigned descriptive social norm treatments and a control group. The package contains the choice data without the survey company's respondent identifiers, MATLAB code that estimates all mixed logit models in WTP space from the data, the estimation results, the tables of the article, the tables of the solutions with the highest likelihood found in the ex-post replication of 2026, a number-by-number comparison of both with the article, and the DCE and Tools toolboxes in the versions used. The README describes the files, the software needed, the order in which to run the code, and the differences between the two sets of tables. The main conclusions of the article hold in both sets; the sizes of the effects and some individual comparisons between treatments differ. Tables 1-4 of the article are reproduced completely; the model of Table 5 is numerically sensitive and ends at neighbouring solutions with the same signs of all significant treatment effects. Compared with the version first published at czaj.org: the whole analysis was run again from the data; the 2019 script was reorganised into documented functions; the starting values of 2018 that lead to the published Tables 2-5, missing in the published script, were added; standard errors come from the observed Hessian at the final estimates; every model is estimated from several main and 10-20 random sets of starting values; the panel respondent identifier ID1 was removed from the data; the old toolbox copies with their demo data sets and the manuscript files are not included.",
+      "tags": [
+        "social norms",
+        "nudge",
+        "household recycling",
+        "waste sorting",
+        "discrete choice experiment",
+        "stated preferences",
+        "mixed logit",
+        "willingness to pay",
+        "replication",
+        "Poland"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Replication package for: Social norm nudging and preferences for household recycling",
+      "url": "https://zenodo.org/records/25433367"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "db5d6cc188f5e57f4094c342",
+      "context_id": "0099d5608ba34ae044615d72",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "159b252ba253fb4cc457fb557ba988fc49504b3ebbff7c1289ba52af4dab12a3",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Data and code for Mikołaj Czajkowski, Katarzyna Zagórska, Nick Hanley (2019), Social norm nudging and preferences for household recycling , Resource and Energy Economics 58, 101110. https://doi.org/10.1016/j.reseneeco.2019.07.004 A choice experiment with 1,853 households in Warsaw, Kraków and Białystok (February 2014) on waste collection contracts, with seven randomly assigned descriptive social norm treatments and a control group. The package contains the choice data without the survey company's respondent identifiers, MATLAB code that estimates all mixed logit models in WTP space from the data, the estimation results, the tables of the article, the tables of the solutions with the highest likelihood found in the ex-post replication of 2026, a number-by-number comparison of both with the article, and the DCE and Tools toolboxes in the versions used. The README describes the files, the software needed, the order in which to run the code, and the differences between the two sets of tables. The main conclusions of the article hold in both sets; the sizes of the effects and some individual comparisons between treatments differ. Tables 1-4 of the article are reproduced completely; the model of Table 5 is numerically sensitive and ends at neighbouring solutions with the same signs of all significant treatment effects. Compared with the version first published at czaj.org: the whole analysis was run again from the data; the 2019 script was reorganised into documented functions; the starting values of 2018 that lead to the published Tables 2-5, missing in the published script, were added; standard errors come from the observed Hessian at the final estimates; every model is estimated from several main and 10-20 random sets of starting values; the panel respondent identifier ID1 was removed from the data; the old toolbox copies with their demo data sets and the manuscript files are not included.",
+      "tags": [
+        "social norms",
+        "nudge",
+        "household recycling",
+        "waste sorting",
+        "discrete choice experiment",
+        "stated preferences",
+        "mixed logit",
+        "willingness to pay",
+        "replication",
+        "Poland"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Replication package for: Social norm nudging and preferences for household recycling",
+      "url": "https://zenodo.org/records/25433367"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "af1641c246c315d9068672bd",
       "context_id": "f1df307458d98a2a438620bc",
       "delivery_preview_only": true,
@@ -1927,140 +2094,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (A100 runs)",
       "url": "https://zenodo.org/records/24632968"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "af1641c246c315d9068672bd",
-      "context_id": "b4e2d6c50196d4c5a0af0a37",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "4cff098a7759f6378f81202b141a1234a23a0484f9034679500bc80baa5248a5",
-      "source_published": "2026-12-01",
-      "source_updated": "",
-      "summary": "This record contains the run archives of the bachelor's thesis \"dfbench: A Black-Box Benchmark for Computational Gravitational Wave Detector Discovery with 77 Diverse Baselines\". The thesis compares 77 optimization algorithms and Random Search on the JAX-based Differometor simulator. Every run optimizes about 200 continuous parameters of a fixed 3&times;3 Quasi-Universal Interferometer (UIFO) topology for four A100-equivalent hours. Each algorithm has 20 runs, which gives 1,560 runs in total. This record holds the 460 runs of the 22 algorithms and Random Search that ran on NVIDIA A100 GPUs. The other 1,100 runs, from 55 algorithms on NVIDIA H100 GPUs, are in a second record ( 10.5281/zenodo.24632974 ). There is one zip file per algorithm. It contains one .npz file per run with every logged loss, the parameters, and the timestamps. The timestamps in this record need no conversion. Those of the H100 runs are multiplied by 1.081 in the analysis to get A100-equivalent time. The file run_references.csv lists all 1,560 runs, including those of the other record, with algorithm, seed, hardware, time factor, and file size. Its column data_path says where each file belongs once the zip files are unpacked inside the thesis repository ( https://github.com/lohrynn/dfbench-thesis ). That repository contains the scripts that rebuild the figures and tables of the thesis from these archives.",
-      "tags": [
-        "optimization benchmark",
-        "gravitational wave detectors",
-        "interferometer design",
-        "differentiable simulation",
-        "JAX",
-        "gradient-based optimization",
-        "evolutionary algorithms",
-        "black-box optimization",
-        "Differometor",
-        "UIFO",
-        "artificial scientific discovery",
-        "experimental design"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "dfbench: Run Archives for a Black-Box Benchmark of Gravitational Wave Detector Optimization (A100 runs)",
-      "url": "https://zenodo.org/records/24632968"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "a6b54beb469601a00c226c45",
-      "context_id": "9955204959593fb059108264",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "0cc76409037d8ecbefeafbc4437554938b218facc7f165a43e0cadb47d1b7ed9",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Test-set segmentation predictions from the Head and Neck Tumor Segmentation for MR-Guided Applications (HNTS-MRG) 2024 challenge (MICCAI 2024), released to accompany the secondary analysis of the challenge (Wahid et al., manuscript in preparation). The challenge benchmarked automatic segmentation of the primary gross tumor volume (GTVp) and metastatic lymph nodes (GTVn) on T2-weighted MRI of patients with oropharyngeal or unknown-primary head and neck cancer, before radiotherapy (Task 1, pre-RT) and 2&ndash;4 weeks into radiotherapy (Task 2, mid-RT). Algorithms were submitted as containers and executed on the Grand Challenge platform against a held-out test set of 50 patients. Predictions were retrieved through the platform API. Contents Task1_preRT_predictions.zip: predictions of 19 algorithms (18 participating teams plus the organizers&rsquo; nnU-Net baseline, folder &ldquo;baseline&rdquo;) on the 50 pre-RT test images. Task2_midRT_predictions.zip: predictions of 16 algorithms (15 teams plus baseline) on the 50 mid-RT test images. Each team folder contains output/&lt;PatientID&gt;_preRT_prediction.mha or &lt;PatientID&gt;_midRT_prediction.mha (one per test patient) and predictions.json with the Grand Challenge job records (input file names, algorithm container identifier, run times). Masks are 3D MetaImage files in the test image geometry (512 &times; 512 in-plane, 0.5 &times; 0.5 &times; 2.0 mm voxels), unsigned 8-bit, with voxel values 0 = background, 1 = GTVp, 2 = GTVn. Patient IDs correspond to the public HNTS-MRG 2024 identifiers. Folder names are the team names used on the challenge leaderboard. The test images, consensus ground-truth segmentations and individual physician contours are available separately through The Cancer Imaging Archive (HNTS-MRG 2024 collection). Analysis code for the secondary analysis is available at https://github.com/kwahid/HNTSMRG24-Secondary-Analysis. Challenge overview: Wahid KA, et al. Overview of the Head and Neck Tumor Segmentation for Magnetic Resonance Guided Applications (HNTS-MRG) 2024 Challenge. Lecture Notes in Computer Science 2025;15273:1&ndash;35. https://doi.org/10.1007/978-3-031-83274-1_1 Participant methods: Wahid KA, Dede C, Naser MA, Fuller CD, editors. Head and Neck Tumor Segmentation for MR-Guided Applications. Springer; 2025. https://doi.org/10.1007/978-3-031-83274-1 Challenge website: https://hntsmrg24.grand-challenge.org/",
-      "tags": [
-        "head and neck cancer",
-        "oropharyngeal cancer",
-        "magnetic resonance imaging",
-        "MR-guided radiotherapy",
-        "adaptive radiotherapy",
-        "auto-segmentation",
-        "deep learning",
-        "gross tumor volume",
-        "data challenge",
-        "HNTS-MRG"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "HNTS-MRG 2024 challenge secondary analysis: test-set algorithm predictions",
-      "url": "https://zenodo.org/records/25430548"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "a6b54beb469601a00c226c45",
-      "context_id": "89902c43038063b5d4c74e60",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "8fed19ef471171b028402413f68c995711ac20859e7cc2cedd61d7b510ca693e",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Test-set segmentation predictions from the Head and Neck Tumor Segmentation for MR-Guided Applications (HNTS-MRG) 2024 challenge (MICCAI 2024), released to accompany the secondary analysis of the challenge (Wahid et al., manuscript in preparation). The challenge benchmarked automatic segmentation of the primary gross tumor volume (GTVp) and metastatic lymph nodes (GTVn) on T2-weighted MRI of patients with oropharyngeal or unknown-primary head and neck cancer, before radiotherapy (Task 1, pre-RT) and 2&ndash;4 weeks into radiotherapy (Task 2, mid-RT). Algorithms were submitted as containers and executed on the Grand Challenge platform against a held-out test set of 50 patients. Predictions were retrieved through the platform API. Contents Task1_preRT_predictions.zip: predictions of 19 algorithms (18 participating teams plus the organizers&rsquo; nnU-Net baseline, folder &ldquo;baseline&rdquo;) on the 50 pre-RT test images. Task2_midRT_predictions.zip: predictions of 16 algorithms (15 teams plus baseline) on the 50 mid-RT test images. Each team folder contains output/&lt;PatientID&gt;_preRT_prediction.mha or &lt;PatientID&gt;_midRT_prediction.mha (one per test patient) and predictions.json with the Grand Challenge job records (input file names, algorithm container identifier, run times). Masks are 3D MetaImage files in the test image geometry (512 &times; 512 in-plane, 0.5 &times; 0.5 &times; 2.0 mm voxels), unsigned 8-bit, with voxel values 0 = background, 1 = GTVp, 2 = GTVn. Patient IDs correspond to the public HNTS-MRG 2024 identifiers. Folder names are the team names used on the challenge leaderboard. The test images, consensus ground-truth segmentations and individual physician contours are available separately through The Cancer Imaging Archive (HNTS-MRG 2024 collection). Analysis code for the secondary analysis is available at https://github.com/kwahid/HNTSMRG24-Secondary-Analysis. Challenge overview: Wahid KA, et al. Overview of the Head and Neck Tumor Segmentation for Magnetic Resonance Guided Applications (HNTS-MRG) 2024 Challenge. Lecture Notes in Computer Science 2025;15273:1&ndash;35. https://doi.org/10.1007/978-3-031-83274-1_1 Participant methods: Wahid KA, Dede C, Naser MA, Fuller CD, editors. Head and Neck Tumor Segmentation for MR-Guided Applications. Springer; 2025. https://doi.org/10.1007/978-3-031-83274-1 Challenge website: https://hntsmrg24.grand-challenge.org/",
-      "tags": [
-        "head and neck cancer",
-        "oropharyngeal cancer",
-        "magnetic resonance imaging",
-        "MR-guided radiotherapy",
-        "adaptive radiotherapy",
-        "auto-segmentation",
-        "deep learning",
-        "gross tumor volume",
-        "data challenge",
-        "HNTS-MRG"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "HNTS-MRG 2024 challenge secondary analysis: test-set algorithm predictions",
-      "url": "https://zenodo.org/records/25430548"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
