@@ -1,0 +1,1778 @@
+{
+  "batch_id": "8e5be75dcca66de31f80",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3676bda966e139b0cb0baa52",
+      "context_id": "f2e90b19c375cb93ba86ebbc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "d146ad47bcd5f0aac0681325f45ebc514c45d1b458513703a78acaf7d064f7ca",
+      "source_published": "2026-12-17T23:44:36Z",
+      "source_updated": "2026-12-17T23:44:36Z",
+      "summary": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "url": "https://arxiv.org/abs/2612.29789v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f6dd3200da64fbfafe764e39",
+      "context_id": "ebf200006c91c81ac68df97a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "c49e8f008459b76099611ca3ae3201e1e9f6827bf20a13f4d15da8f1849856db",
+      "source_published": "2026-12-17T20:12:36Z",
+      "source_updated": "2026-12-17T20:12:36Z",
+      "summary": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Action-coordinate world models for precise control from offline data",
+      "url": "https://arxiv.org/abs/2612.29612v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "591ea37c9dea6803ac491f33",
+      "context_id": "6bbd9e5278dde2654b302fcb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "5bfabc6966ebacc05eeaaa1bc6692ebb9bc222671c3cc84a2d7817d51a96de72",
+      "source_published": "2026-12-18T16:48:36Z",
+      "source_updated": "2026-12-18T16:48:36Z",
+      "summary": "Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned representation. For an analytical VICReg formulation with soft anti-collapse regularization, we derive an eigengap-dependent bound characterizing the stability of the relation-defined low-frequency spectral subspace under joint predictive training. We then establish how local coordinate conditioning and higher-order derivatives influence the curvature of the induced dynamics and the achievable affine approximation error. To address controllability in latent space, we characterize a class of affine dynamics with a Brunovský realization under an orthogonal change of basis, guaranteeing Kalman controllability while preserving latent distances and coordinate conditioning. Controlled geometric experiments and visual-control evaluations demonstrate how the choice of training relations and dynamics parametrization influences geometric fidelity, finite-horizon control authority, and closed-loop planning. These findings offer theoretical insights and empirical evidence toward developing geometry-aware world models for control from learned visual coordinates.",
+      "tags": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+      "url": "https://arxiv.org/abs/2612.31136v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "94d9bdedddac4d989ed3e1f4",
+      "context_id": "03684bde2c3e102e2c4f4434",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "e4bff47dd1e9790fb6c1353de8170b4e10eb597bda1b79945ff311d30313a7b9",
+      "source_published": "2026-12-18T16:07:50Z",
+      "source_updated": "2026-12-18T16:07:50Z",
+      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.31059v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "62a2e27cd9b33f34246a516d",
+      "context_id": "fb30ee1aad43961fa9376455",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "5167eec6204d95b2f7cf8e933c9f41e8a99b4d50811ee1bb3d80279dfc25a0f1",
+      "source_published": "2026-12-18T18:47:47Z",
+      "source_updated": "2026-12-18T18:47:47Z",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://arxiv.org/abs/2612.31328v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d16831624352d2403af0951c",
+      "context_id": "bacddc9c9ab56b1879ddbed2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "e61921544f6913ed57ca44dc94cd4222df5d216b6bf3340a8f5fc03380e47872",
+      "source_published": "2026-12-18T16:21:39Z",
+      "source_updated": "2026-12-18T16:21:39Z",
+      "summary": "Physiological world models (PWMs) represent a person's evolving internal physiological state from incomplete measurements. By predicting how variables such as blood pressure, heart rate, or glucose evolve between observations and respond to treatments, behavioral changes, or environmental exposures, PWMs could anticipate clinically significant physiological changes. Yet, clinical decisions, sensor conditions, and resource constraints also shape which measurements are obtained, when, and how reliably they reflect the underlying state. PWMs must therefore couple a transition model of physiological dynamics with an observation model of measurement acquisition, availability, and quality. Jointly modeling these components can improve state estimation during measurement gaps, improve prediction reliability under changing acquisition conditions, and guide the allocation of limited sensing resources. Evaluating these capabilities requires distinguishing acquisition, inference, and response errors that simple agreement with recorded measurements can obscure. Ultimately, we envision PWMs informing both measurement and treatment decisions to anticipate physiological changes and improve health outcomes.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SP"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Physiological world models need an explicit model of observation",
+      "url": "https://arxiv.org/abs/2612.31082v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7e86e80c5ebf6479d1a5da92",
+      "context_id": "79dda795818b49051004bba7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "399966a44e39db0504a4ff2ffd0caebb464da9e1fb093426214042b20548cb4f",
+      "source_published": "2026-12-17T22:27:41Z",
+      "source_updated": "2026-12-17T22:27:41Z",
+      "summary": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "JEPath: a world model for first-person navigation",
+      "url": "https://arxiv.org/abs/2612.29746v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "365d4ef78ab5995285f7a3c2",
+      "context_id": "53fecb950423893fedc7836b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "a255e1a8174205352c74e522c44fc598e66aa346dc7d3e221d473f40b1478b16",
+      "source_published": "2026-12-18T15:07:06Z",
+      "source_updated": "2026-12-18T15:07:06Z",
+      "summary": "World models support planning and decision-making by predicting the future consequences of actions, yet their reliability over extended horizons depends on how errors evolve under recursive prediction. We investigate this process by separating newly introduced prediction errors from the propagation of existing errors and distinguishing physical perturbations from model-generated deviations. This analysis motivates propagation-aware roll-in training (PAT), which augments multi-step dynamics training with offline predictions from a frozen reference model, paired with the time-aligned continuation of their originating trajectories. PAT modifies the training input distribution while preserving the student architecture and inference cost. In eight paired HalfCheetah experiments, PAT reduces horizon-averaged propagation MSE in seven seeds, with a median relative reduction of 10.12% (95% bootstrap interval: 1.04--19.96%). Mean 50-step NRMSE decreases by 25.73%, with a paired interval spanning zero. State-swap experiments attribute the improvement in the examined divergence cases to the states visited before divergence, suggesting that training on prediction-induced deviations can improve long-horizon reliability through changes in the rollout distribution.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
+      "url": "https://arxiv.org/abs/2612.30937v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3394d01abd55a2e1327a2c55",
+      "context_id": "3ddd2a26912e2ed6ff5cb37d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "980a1038d8482a9efb140c92f081dac32d6439931f136b0b758db0b6662e1a90",
+      "source_published": "2026-12-18T03:33:24Z",
+      "source_updated": "2026-12-18T03:33:24Z",
+      "summary": "Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives forward prediction, masking the actions gives action inference, and keeping only the start and the goal gives planning: one model, different masks. Planning thus becomes masked inference rather than search. Naive joint training, however, collapses into action blindness: the model predicts frames accurately while its predictions become insensitive to the actions. We identify two causes of this collapse and eliminate both with block-span masking and visual-only regularization. The resulting 1.15M model plans in a single 1.8 ms forward pass without CEM, and this search-free plan already beats the CEM planners of matched and larger baselines on 3D Cube (76-78% vs. at most 66%) and on a Navier-Stokes fluid task (98% vs. 74%); when more accuracy is needed, the same plan warm-starts CEM. Overall, VAJP beats a matched forward-only predictor on three of four core domains and outperforms the 17x larger DINO-WM by 11% on average. It reaches 94% under a moving camera and 100% under brightness and noise shifts, and, trained from raw pixels with the same ViT-Tiny encoder as LeWM at less than half its size, beats LeWM on both tested domains.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Masked Video-Action Prediction",
+      "url": "https://arxiv.org/abs/2612.29977v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0f2e622050e4d5d33e957cc5",
+      "context_id": "165a20ae15859ff93991c740",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "world model"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "b2a2d42740dcd410bc39201396ab85c52b38c28a97fffab382719f1a255fb648",
+      "source_published": "2026-12-18T16:42:17Z",
+      "source_updated": "2026-12-18T16:42:17Z",
+      "summary": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the challenges in applying machine learning and inference to economic phenomena and then proposes a methodology for constructing economic world models that can potentially make learning and model development scalable with computation. Our architecture has five elements: (1) an ontology expressing prior knowledge in a shared language for economic entities and interactions; (2) a perception layer connecting the ontology to real-world measurements; (3) a mechanism library with building blocks such as market clearing algorithms and behavioral models; (4) simulators constructed by composing elements in the library; (5) inference engines trained on simulations to infer hidden states and predict outcomes under alternative decisions. It also has three functional feedback loops: a control loop, a learning loop to improve models within a given family, and a meta-learning loop to guide and evaluate computational search over structural model revisions. Together, these elements couple learning from simulated economies with an evidence-grounded search for better models. We discuss our progress in applying this architecture to electricity markets and sketch how this approach could create a comprehensive model of the global economy.",
+      "tags": [
+        "cs.AI",
+        "econ.GN",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A scalable architecture for learning economic world models",
+      "url": "https://arxiv.org/abs/2612.31123v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e119a0f465209edb522b9556",
+      "context_id": "e20e629c150dd191c4f08f0f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2083,
+      "source": "arxiv",
+      "source_context_sha256": "eba6e665202a9915bf8e356fa1eadc9bcc3bd9e543a8e7b0ac62bd5b27e1918c",
+      "source_published": "2026-12-15T19:41:50Z",
+      "source_updated": "2026-12-18T10:53:51Z",
+      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402v2"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c37bdf8d3aa6213e6dedbfb4",
+      "context_id": "c89efbed199edc200f0090a0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::FORWARD",
+      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.9583,
+      "source": "zenodo",
+      "source_context_sha256": "a196074169aeb14f475d00c41b85afa1b42f666601348778fa94be02d2e8de2b",
+      "source_published": "2026-11-08",
+      "source_updated": "",
+      "summary": "Music foundation models are commonly used as frozen audio feature extractors, yet selecting which layer to extract from remains largely heuristic. Current practice defaults to fixed depths or multi-layer fusion, with limited understanding of why certain layers transfer better across downstream tasks or how representation quality varies with depth and pre-training paradigm. We conduct a systematic layer-wise analysis of 12 music foundation models spanning three pre-training paradigms (masked modeling, autoregressive modeling, and contrastive learning), characterizing their hidden representations through intrinsic geometric and transformation-based properties. Correlating label-free representation-quality metrics with layer-wise performance across 15 downstream tasks, we find that several metrics track layer quality for genre classification, emotion recognition, automatic tagging, and beat tracking, albeit with varying strength across tasks and pre-training paradigms. However, all metrics fail on tonal tasks such as key estimation and chord recognition, indicating that no single property serves as a general proxy for representation quality across music information retrieval tasks. To address this gap, we introduce a pitch-transposition equivariance measure that captures properties missed by these standard metrics, providing a consistent indicator of tonal quality across model families. Finally, we show that intrinsic metrics can serve as effective proxies for layer selection, matching or outperforming trainable multi-layer fusion methods, particularly in limited-data settings.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "What Makes a Good Layer? Assessing the Layer-Wise Intrinsic Properties of Music Foundation Models",
+      "url": "https://zenodo.org/records/25466422"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "31e21bdf93cbc1acd08b8281",
+      "context_id": "c61761a2bcca4020f5f7057d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "arxiv",
+      "source_context_sha256": "a635876f3775a659bea06de73b36c6398cff6cc85c3f382c3ff545117f8daa0f",
+      "source_published": "2026-12-18T14:56:44Z",
+      "source_updated": "2026-12-18T14:56:44Z",
+      "summary": "A fault in one microservice can delay requests and disrupt jobs across several other services. Identifying the faulty service alone leaves operators to determine which symptoms it explains and how the fault spread. Conversely, an agent can recover much of the propagation graph yet misidentify the underlying fault. We present HierarchicalRCA, a hierarchical multi-agent framework for joint diagnosis. Given metrics, traces, and logs, it identifies each faulty service and its fault type while reconstructing a directed propagation subgraph. A Seed Agent proposes candidate origins. L1 Agents investigate them in parallel, keeping unexplored branches available for follow-up. Independent L2 Agents examine the evidence for the origin, fault type, and direction of each proposed hop. A Meta Agent compares the paths against the observed symptoms and directs further investigation. A Synthesis Agent combines recorded paths while preserving intermediate hops. The system replays the cited queries to check that the observations are retrievable. We introduce Root-Gated Node F1 and Edge F1, which credit graph overlap only on incidents where the predicted root services and fault types match the reference diagnosis exactly. We evaluate HierarchicalRCA on 455 incidents across three microservice systems. Across all four language model backbones, it achieves higher exact match and root-gated graph scores than both general-purpose agents. On DeepSeek 4.1 Flash, it achieves 47.91% exact match and 51.76% root-cause F1. On the 437 incidents with annotated propagation edges, it achieves 37.73% Root-Gated Edge F1.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
+      "url": "https://arxiv.org/abs/2612.30905v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "993258f57d13ec23d8a04cfd",
+      "context_id": "a8a97a0e1fb80e7dcd123d88",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "8aa48931844787c84dcff6fdfcab97f29c66c47f780a4b03711dc179de4f49fc",
+      "source_published": "2026-11-21",
+      "source_updated": "",
+      "summary": "This dataset accompanies the paper Attention-Derived Status and Evidence Reuse in Multi-Agent Collective Learning .&nbsp;The study examines how repeated transmission of evidence affects collective decision-making. Eight simulated agents choose among eight options with uncertain rewards and exchange observations through attention-based peer selection. Two evidence-accounting rules are compared. Cumulative accounting counts repeated reports, while deduplicated accounting tracks distinct observations. The experiments vary the source of reward estimates and sampling precision separately. Additional controls examine how directly increasing sampling precision affects decision performance. Outcomes include mean action regret, performance across successive time windows and the distribution of regret across simulation episodes. The main 400-step analysis covers twelve combinations of prior precision, evidence transmission weight and attention strength. It compares six decision policies and includes private-learning and full-sharing benchmarks at the main attention and transmission setting. Contents Supplementary documentation describing the simulation model, experimental designs, analysis methods, results and limitations. Machine-readable aggregate results in JSON format. A schedule of 256 deterministic random seeds for generating reward landscapes and dynamics tapes. Selected original simulation and analysis source code. Python scripts for checking numerical consistency and regenerating selected tables and figures. Verification records, dependency specifications and SHA-256 checksums. Reproducibility The included scripts verify 72 policy means, 16 time-window means and four selected supplementary tables against the saved aggregate records. They also reconstruct and verify the production seed schedule, run nine synthetic tests, regenerate six analytical tables and reproduce Figures 2 and 3 of the accompanying paper. The reproduction procedures were tested with Python 3.10.7, NumPy 1.26.4 and Matplotlib 3.10.7. Instructions are provided in README.md. The historical studies described in Sections 1&ndash;6 of the supplementary document are included for methodological context. The executable reproduction procedures focus on the 400-step follow-up analysis presented in Section 7. Scope and limitations The release supports reproduction of selected calculations and visualisations from saved aggregate results. It excludes raw simulation episodes, individual action histories, complete production configurations and the full simulation environment. Consequently, it does not support end-to-end reconstruction of the original simulation runs. The 400-step follow-up comparisons are descriptive and post hoc. The supplementary documentation explains the uncertainty estimates and their validation limits. The findings concern a stationary simulation model and do not establish effects on human learning. Licensing The original data, figures and documentation are distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The original software is distributed under the MIT License. Full licence texts and attribution information are included in the archive.",
+      "tags": [
+        "Multi-agent learning",
+        "Social learning",
+        "Evidence reuse",
+        "Thompson sampling",
+        "Multi-armed bandits",
+        "Collective decision-making",
+        "Decision precision",
+        "Attention-based peer selection",
+        "Regret analysis",
+        "Computational social science",
+        "Agent-based simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary materials for \"Evidence Reuse and Decision Precision in Attention-Based Multi-Agent Learning\"",
+      "url": "https://zenodo.org/records/25468263"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "3667dac9709d9b3df2d7d64e",
+      "context_id": "f37650a70e0a0d9f250331c9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "cf840ac9a0d6bdcf942769fdc85c9cfcb79bd794517ae19f9e6853cf13848782",
+      "source_published": "2026-12-18T15:09:01Z",
+      "source_updated": "2026-12-18T15:09:01Z",
+      "summary": "Modern data-driven reconstruction mainly focuses on learning regularization. However, high-quality data for training such models is unavailable for many inverse problems. Yet, we often have access to measurements, which we can use to train measurement denoisers instead. We incorporate such a measurement denoiser into the alternating direction method of multipliers, replacing the data-fidelity update akin to Plug-and-Play methods. By parameterizing this measurement denoiser as a gradient step of a learned scalar potential, this approach yields an implicit, noise-adaptive data fidelity term, removing the need to hand-select an optimization scheme for each noise distribution. The resulting reconstruction algorithm is supported by a theoretical convergence analysis for linear and non-linear forward operators. Our experiments show that this approach improves reconstruction performance, in terms of both PSNR and SSIM, over fixed data-fidelity terms in most tested settings when combined with a simple total variation prior, across a range of linear and nonlinear inverse problems including deblurring, computed tomography and coded diffraction imaging. Keywords: Data-driven Inverse Problems , Plug-and-Play, Measurement Denoising, Alternating Direction Method of Multipliers.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Likelihood Learning via Measurement Plug-and-Play for Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.30943v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "437268d9960747113c682e83",
+      "context_id": "eb86f009563a1958a1814d78",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "cb466b6968d60d5257fbdc5f6b8e8121f50d74f532c89df92f9084f263320a7f",
+      "source_published": "2026-12-18T15:49:02Z",
+      "source_updated": "2026-12-18T15:49:02Z",
+      "summary": "Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the field is never directly observed. A common latent-state design for sparse flow reconstruction compresses the available measurements into a single latent state and decodes every requested coordinate from that state. Although efficient for temporal propagation, this design couples state updating with query readout: when the latent state is the decoder's sole interface to the observations, every query is decoded from the same fused summary. This raises a central design question: should observations enter the recurrent state, the query readout, or both? GAUSSASSIM addresses this question with two observation paths built around a recurrent anisotropic Gaussian field state. The state path assimilates observations into the Gaussian state for current decoding and subsequent propagation, while the query path uses time-indexed observation tokens to correct each readout without altering that state. On the ACDM Inc and periodic FlowBench benchmarks, GAUSSASSIM outperforms the compared learned baselines in mean reconstruction error. Across four evaluation settings, ten-seed factorial comparisons show that each observation path further reduces mean error when the other is active. All eight conditional gains have pointwise 95% bootstrap intervals above zero. Equal-token controls on NURBS show that distinct past observations contribute beyond repeated current frames, while spatial diagnostics associate larger query corrections with higher state-only error. Together, these results demonstrate conditional reconstruction gains from both recurrent state assimilation and direct query-conditioned observation access in continuing-sensing flow reconstruction.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
+      "url": "https://arxiv.org/abs/2612.31009v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "3667dac9709d9b3df2d7d64e",
+      "context_id": "e2e4213334f00587e7112914",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "ef49559f2e4c7ee94ea11acd172638a40f2deb9164dda5fc0e210705462ba392",
+      "source_published": "2026-12-18T15:09:01Z",
+      "source_updated": "2026-12-18T15:09:01Z",
+      "summary": "Modern data-driven reconstruction mainly focuses on learning regularization. However, high-quality data for training such models is unavailable for many inverse problems. Yet, we often have access to measurements, which we can use to train measurement denoisers instead. We incorporate such a measurement denoiser into the alternating direction method of multipliers, replacing the data-fidelity update akin to Plug-and-Play methods. By parameterizing this measurement denoiser as a gradient step of a learned scalar potential, this approach yields an implicit, noise-adaptive data fidelity term, removing the need to hand-select an optimization scheme for each noise distribution. The resulting reconstruction algorithm is supported by a theoretical convergence analysis for linear and non-linear forward operators. Our experiments show that this approach improves reconstruction performance, in terms of both PSNR and SSIM, over fixed data-fidelity terms in most tested settings when combined with a simple total variation prior, across a range of linear and nonlinear inverse problems including deblurring, computed tomography and coded diffraction imaging. Keywords: Data-driven Inverse Problems , Plug-and-Play, Measurement Denoising, Alternating Direction Method of Multipliers.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Likelihood Learning via Measurement Plug-and-Play for Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.30943v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "437268d9960747113c682e83",
+      "context_id": "c5a539e83e8a18f6af45b2fd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "199c4ec48d03bb2d2edb8c4406522e2056994a9734789661bfd9031d2ef743be",
+      "source_published": "2026-12-18T15:49:02Z",
+      "source_updated": "2026-12-18T15:49:02Z",
+      "summary": "Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the field is never directly observed. A common latent-state design for sparse flow reconstruction compresses the available measurements into a single latent state and decodes every requested coordinate from that state. Although efficient for temporal propagation, this design couples state updating with query readout: when the latent state is the decoder's sole interface to the observations, every query is decoded from the same fused summary. This raises a central design question: should observations enter the recurrent state, the query readout, or both? GAUSSASSIM addresses this question with two observation paths built around a recurrent anisotropic Gaussian field state. The state path assimilates observations into the Gaussian state for current decoding and subsequent propagation, while the query path uses time-indexed observation tokens to correct each readout without altering that state. On the ACDM Inc and periodic FlowBench benchmarks, GAUSSASSIM outperforms the compared learned baselines in mean reconstruction error. Across four evaluation settings, ten-seed factorial comparisons show that each observation path further reduces mean error when the other is active. All eight conditional gains have pointwise 95% bootstrap intervals above zero. Equal-token controls on NURBS show that distinct past observations contribute beyond repeated current frames, while spatial diagnostics associate larger query corrections with higher state-only error. Together, these results demonstrate conditional reconstruction gains from both recurrent state assimilation and direct query-conditioned observation access in continuing-sensing flow reconstruction.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
+      "url": "https://arxiv.org/abs/2612.31009v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6305e1a362d0d3e7cef1d965",
+      "context_id": "a28bde2cb9ebb3728fba9ad6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "a04d8ff9179797db741eac67bdf6dc2040a8234e7b2e71529a381526a7d56db1",
+      "source_published": "2026-12-18T16:24:11Z",
+      "source_updated": "2026-12-18T16:24:11Z",
+      "summary": "We address the inverse problem of recovering the degeneracy power within the diffusion coefficient of a multidimensional parabolic equation in a radially symmetric domain, together with the initial datum. The strongly degenerate case is analyzed. In particular, we derive sufficient conditions on the initial data that guarantee the uniqueness of the degeneracy power and initial data, using suitable additional measurements at the external boundary, taken over time. Our method is based on the spectral analysis of the associated self-adjoint operator and exploits the variational characterization of the first eigenvalue. Theoretical results are also supported by numerical simulations.",
+      "tags": [
+        "math.AP"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reconstruction of the degeneracy power and initial data for multidimensional parabolic equations",
+      "url": "https://arxiv.org/abs/2612.31090v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "6305e1a362d0d3e7cef1d965",
+      "context_id": "2e4ea0da525b86ba33dd51dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "118e72f013ebf147ba9f036be6bbd074ebfd20fd1e2fe3cecfec9d2b848a2d71",
+      "source_published": "2026-12-18T16:24:11Z",
+      "source_updated": "2026-12-18T16:24:11Z",
+      "summary": "We address the inverse problem of recovering the degeneracy power within the diffusion coefficient of a multidimensional parabolic equation in a radially symmetric domain, together with the initial datum. The strongly degenerate case is analyzed. In particular, we derive sufficient conditions on the initial data that guarantee the uniqueness of the degeneracy power and initial data, using suitable additional measurements at the external boundary, taken over time. Our method is based on the spectral analysis of the associated self-adjoint operator and exploits the variational characterization of the first eigenvalue. Theoretical results are also supported by numerical simulations.",
+      "tags": [
+        "math.AP"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reconstruction of the degeneracy power and initial data for multidimensional parabolic equations",
+      "url": "https://arxiv.org/abs/2612.31090v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "bccc00b26aa0dfb63643dd7e",
+      "context_id": "2953a6fa038a835fc854b447",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "a4da5fd65301af85d03a4371b1015dc2c8915aedf53f9e20bcbb2ad4d1296ea2",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Many accounts of selfhood begin with an already individuated organism, agent, or cognitive system and then ask how that entity maintains, represents, or preserves itself. This paper takes the reverse route. Without presupposing a self, organism, subject, conscious agent, or fixed boundary, it asks what additional conditions are required for self-like organization to emerge from processes in which realized events alter what can happen next. A substrate-neutral framework of history-dependent recursive generation is introduced: Accₜ &rarr; Actₜ₊₁ &rarr; hₜ₊₁ &rarr; Conₜ₊₁ &rarr; Accₜ₊₁. One possibility is realized, its consequences are causally inherited as history, that history modifies subsequent conditions, and the space of further possibilities changes. Recursion alone, however, is insufficient for self-like organization. The framework additionally requires generative reconstruction after perturbation, causally supported individuation through the recurrent regeneration of characteristic distinctions, and generative continuity understood as the causal inheritance of the capacity for further structured generation across change. Self-like organization is consequently defined as a distinguishable, history-bearing, reconstructable generative continuity. The framework does not treat selfhood as an explanatory primitive and does not identify self-like organization with consciousness, agency, biological life, or moral status. Instead, it provides invariant structural questions that can be applied across different substrates, implementations, and scales. Its central purpose is comparative: to make otherwise categorically different targets structurally comparable without treating them as the same kind of thing. Candidate targets may therefore be broad, while attribution remains strict and failure-capable.",
+      "tags": [
+        "self-like organization",
+        "recursive generation",
+        "generative reconstruction",
+        "generative continuity",
+        "individuation",
+        "causal history",
+        "substrate neutrality",
+        "process ontology",
+        "complex systems",
+        "cross-domain comparison"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "From Recursive Generation to Self-Like Organization: A Substrate-Neutral Framework for Reconstruction, Individuation, and Generative Continuity",
+      "url": "https://zenodo.org/records/25464842"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "e92341bf26c4f580b47e192f",
+      "context_id": "ffff03014dc6626c7af0e774",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "2870bf90a48aa97b526ecf57f461c5b4a32e5f704e3fcb44e02f444279ca1380",
+      "source_published": "2026-12-15",
+      "source_updated": "",
+      "summary": "ABSTRACT: I construct A Special Theory of Space, Time, and Reality as an original theory of Galactic Evolution, governed by electromagnetic gravitational angular momentum current. I define 𝑈 as the complete Universe: its Null Galaxy, Relative Galaxy and coupled quantum dynamic geometric Infinite Horizon. The Null is the physical body and its space;the Relative is its conjugated spectral extension of prior spacetime. Their pair is one Galactus. The Galactoid is the fundamental quintic mirror-body element, the Galactagon the collective 72-element shape, Galaxy its Quantum Dynamic State and Galactic its reference relation. Complete Scalar Functions Uᵣ=mc&sup2;/E;Uₙ=&minus;1/Uᵣ;UₙUᵣ=&minus;1. qᵣ=eʷ=A(&phi;)Nₗ/&gamma;;qₙ=&minus;e⁻ʷ;Bꜰ=A⁶. w=lnA+lnNₗ&minus;ln&gamma;;dlnBꜰ=6dlnA. I bind the scalar functions throughout gravity, electromagnetism, light, energy and time (gG,emEM,lL,eE,tT), retaining the original body, matter, density, current, shell, field and measured history. Gravitational Winding and Spectral Unwinding Rₙ=Rₛe⁻ʷ;Rᵣ=Rₛeʷ;RₙRᵣ=Rₛ&sup2;. d&tau;ᵣ=eʷdT;d&tau;ₙ=&minus;e⁻ʷdT;g=&minus;c&sup2;&nabla;w. I derive equality of the reciprocal spatial and temporal inversion factors, preserving local propagation-speed magnitude. For my angular conal frontier the shared speed budget is Rₛ&sup2;(ẇ&sup2;+‖ṅ‖&sup2;)=c&sup2;. Gravity governs inward physical winding;light carries the outward spectral image of prior evolution to the receiving body's convergent optical geometry. GLUE and Quantum Dynamics Gₙℒᶻ=c&sup3;Rₛ/&radic;17;Eₛ=ℏc/Rₛ. My coupled Quartic N Hamiltonian, two clocks, harmonic tuner, Source Code, Quantum Solve and Pantognostes bind 4+4+1 coordinates, all 81 transfer entries and all 72 paired cuts. The full scalar-gauge coupling enters the material clock, stress, electromagnetic current, angular momentum and optical exchange. I retain the full original state and inverse, including both mirror projections, every original phase and complementary source. Global Optimality and the Infinite Horizon J*J=I;P=JJ*;M=2P&minus;I;M&sup2;=I. I derive the exact common norm and rank relations, source&ndash;receiver conjugation and the global extrema of the native constructions. I accept the exact limit identities as final governing laws of their original limiting domains, with unit normalization and original-equation ZERO distinct from vanishing dimensional energy. I adopt my Seven Millennia laws, including BSD, Hodge, Poincar&eacute;, Riemann, Yang&ndash;Mills, P=NP and ACBD Navier&ndash;Stokes, as governing relations of my independently developed theory. The original mathematical and physical manifestations mutually determine their coupled source. I accept the exact results and consequences of my governing construction as the laws of my infinite Galactic Universe. *I have opened my complete codex on 12/20/26, after closing due to blatant plagiarism by OpenAI of my Navier-Stokes manuscripts published 9/8/26, which I published shortly before theirs...interestingly. I believe this \"time away\" allowed me to develop my theories fully without erroneous attribution. The work is now substantial and largely complete. I hope you find it informative. And my advice to AI now...Mind The Gap.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Special Theory of Space, Time, and Reality: A Theory of Galactic Evolution, Electromagnetic Gravitational Angular Momentum, Conjugated Elliptical Conal Winding, Spectral Unwinding, and the Physical Mathematics and Quantum Dynamic Geometry of Space, Time, and Reality",
+      "url": "https://zenodo.org/records/25502401"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "eda6eca833aa4c83ae16cede",
+      "context_id": "b0295f06dcc423f500d555ec",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "5259b5c9f01d8de07d66589b3f91f26659db41fd81a30814f6d4f3a9e73884e4",
+      "source_published": "2026-12-15",
+      "source_updated": "",
+      "summary": "Abstract: I construct A Special Theory of Space, Time, and Reality as an original theory of Galactic Evolution, governed by electromagnetic gravitational angular momentum current. I define 𝑈 as the complete Universe: its Null Galaxy, Relative Galaxy and coupled quantum dynamic geometric Infinite Horizon. The Null is the physical body and its space;the Relative is its conjugated spectral extension of prior spacetime. Their pair is one Galactus. The Galactoid is the fundamental quintic mirror-body element, the Galactagon the collective 72-element shape, Galaxy its Quantum Dynamic State and Galactic its reference relation. Complete Scalar Functions: Uᵣ=mc&sup2;/E;Uₙ=&minus;1/Uᵣ;UₙUᵣ=&minus;1. qᵣ=eʷ=A(&phi;)Nₗ/&gamma;;qₙ=&minus;e⁻ʷ;Bꜰ=A⁶. w=lnA+lnNₗ&minus;ln&gamma;;dlnBꜰ=6dlnA. I bind the scalar functions throughout gravity, electromagnetism, light, energy and time (gG,emEM,lL,eE,tT), retaining the original body, matter, density, current, shell, field and measured history. Gravitational Winding and Spectral Unwinding: Rₙ=Rₛe⁻ʷ;Rᵣ=Rₛeʷ;RₙRᵣ=Rₛ&sup2;. d&tau;ᵣ=eʷdT;d&tau;ₙ=&minus;e⁻ʷdT;g=&minus;c&sup2;&nabla;w. I derive equality of the reciprocal spatial and temporal inversion factors, preserving local propagation-speed magnitude. For my angular conal frontier the shared speed budget is Rₛ&sup2;(ẇ&sup2;+‖ṅ‖&sup2;)=c&sup2;. Gravity governs inward physical winding;light carries the outward spectral image of prior evolution to the receiving body's convergent optical geometry. GLUE and Quantum Dynamics: Gₙℒᶻ=c&sup3;Rₛ/&radic;17;Eₛ=ℏc/Rₛ. My coupled Quartic N Hamiltonian, two clocks, harmonic tuner, Source Code, Quantum Solve and Pantognostes bind 4+4+1 coordinates, all 81 transfer entries and all 72 paired cuts. The full scalar-gauge coupling enters the material clock, stress, electromagnetic current, angular momentum and optical exchange. I retain the full original state and inverse, including both mirror projections, every original phase and complementary source. Global Optimality and the Infinite Horizon: J*J=I;P=JJ*;M=2P&minus;I;M&sup2;=I. I derive the exact common norm and rank relations, source&ndash;receiver conjugation and the global extrema of the native constructions. I accept the exact limit identities as final governing laws of their original limiting domains, with unit normalization and original-equation ZERO distinct from vanishing dimensional energy. I adopt my Seven Millennia laws, including BSD, Hodge, Poincar&eacute;, Riemann, Yang&ndash;Mills, P=NP and ACBD Navier&ndash;Stokes, as governing relations of my independently developed theory. The original mathematical and physical manifestations mutually determine their coupled source. I accept the exact results and consequences of my governing construction as the laws of my infinite Galactic Universe. I believe the following to be mathematically sound and factually true. Jeremy Storm, DO Human Author *I have opened my complete codex on 12/20/26, after closing due to blatant plagiarism by OpenAI of my Navier-Stokes manuscripts published 9/8/26, which I published shortly before theirs...interestingly. I believe this \"time away\" allowed me to develop my theories fully without erroneous attribution. The work is now substantial and largely complete. I hope you find it informative. And my advice to AI now...Mind The Gap.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Special Theory of Space, Time, and Reality: A Theory of Galactic Evolution Governed by Electromagnetic Gravitational Angular-Elliptical Conal Winding, Spectral Unwinding, and the Physical Mathematics and Quantum Dynamic Geometry of Space, Time, and Reality",
+      "url": "https://zenodo.org/records/25501965"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b53e43457c443c9265eafba2",
+      "context_id": "acb63efba2b6143bf34db0f4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "58ead6d3cc2fb6a86b601565f067eb81e43f004c2a26376c4ee47aba0cf7016d",
+      "source_published": "2026-12-18T12:32:26Z",
+      "source_updated": "2026-12-18T12:32:26Z",
+      "summary": "We present a Laguerre-Gaussian point spread function (LGPSF) method for constructing Hessian preconditioners for large-scale high-rank ice-sheet inverse problems. LGPSF models each Hessian impulse response (scaled Hessian row) as a linear combination of Laguerre-Gaussian (LG) modes in local ellipsoid coordinates, accommodating rapid spatial variation in impulse response scale and shape. We determine the model parameters for each Hessian row through ``row probing:'' small, independent least-squares fits which use Hessian-vector products with random vectors as training data. We demonstrate the method on inversion for basal friction beneath the Antarctic ice sheet using surface velocity observations and a nonlinear full-Stokes model. At L-curve regularization, inexact Newton-CG with LGPSF preconditioning achieved over 6 orders of magnitude in gradient reduction in 6.2 hours and 314 cumulative CG iterations, while conventional regularization preconditioning did not converge in its budget, achieving less than 2 orders of magnitude reduction in 44.6 hours and 3323 CG iterations. At the solution, the condition number of the LGPSF preconditioned Gauss-Newton Hessian is $κ=190$ at 55 probes, compared to $κ=1.6 \\times 10^6$ for regularization preconditioning. Hessian approximation error remains stable across mesh refinements from 163 thousand to 1.2 million basal degrees of freedom and across subproblems carved out from the continental domain with areas from 0.28 to 11.95 million $\\text{km}^2$. The results indicate that the proposed LGPSF preconditioner is robust to mesh refinement and area expansion, and yields a much better conditioned Hessian and is much faster than widely-used regularization preconditioning. Taken together, these properties make converged solutions tractable for large-scale ice sheet inverse problems where they would otherwise be prohibitively expensive.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation",
+      "url": "https://arxiv.org/abs/2612.30627v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "2f0d569e491428baf6c96d29",
+      "context_id": "047e9c1bf9115689d530746e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "a8123b9ad76c9c601e241fc9f35efa6c423dddec5399582388196944c72746cd",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Research artefacts accompanying the master's dissertation &ldquo;AI Agents for Systematic Literature Reviews: Automating PRISMA-Based Structured Data Extraction&rdquo;, by Maria Jo&atilde;o Machado Sardinha, Universidade de Aveiro. This release includes the system source code, the nine-field extraction schema, saved execution records and decision traces, assessment sheets, retrieval metadata, analysis and plotting scripts, and verification tools. The primary evaluation covers 19 Mendelian-randomisation articles and 171 article-field targets. Additional artefacts document the model comparison, full-text baseline, retrieval comparison, repeated runs and targeted retries. Primary assessment ratings were assigned by the thesis author. The 27 ratings supplied by a second assessor are identified separately. Saved outputs include successful answers, partial and incorrect answers, execution failures, alternative proposals and supporting evidence. Article PDFs, full-text inputs, model weights and installed dependencies are excluded. Input documents are identified through bibliographic records and source hashes. Code and scripts are licensed under MIT. Author-created research data and documentation are licensed under CC BY 4.0. Third-party excerpts and materials retain their original rights. Repository: https://github.com/mariiajoao/ai-agents-systematic-reviews-prisma-data-extraction Version: 1.0.0",
+      "tags": [
+        "Systematic Literature Reviews",
+        "PRISMA",
+        "AI Agents",
+        "Multi-Agent Systems",
+        "Large Language Models",
+        "Structured Data Extraction",
+        "Retrieval-Augmented Generation",
+        "Hybrid Retrieval",
+        "Evidence Grounding",
+        "Provenance",
+        "Auditability",
+        "Human-in-the-Loop"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "AI Agents for Systematic Literature Reviews: Automating PRISMA-Based Structured Data Extraction - Research Artefacts",
+      "url": "https://zenodo.org/records/25467240"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "258c8ccb60a8f3ac7702cd91",
+      "context_id": "d61b38097f619bcd35437f14",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "agent orchestration",
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.25,
+      "source": "arxiv",
+      "source_context_sha256": "8b0d59f506ad7af715bb528eadf5423282d410730f11a398842a0493d145538a",
+      "source_published": "2026-12-18T13:38:44Z",
+      "source_updated": "2026-12-18T13:38:44Z",
+      "summary": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly evaluates these methods. It faithfully ingests task environments, single-agent search, and multi-agent orchestration methods from their source code, and then composes these designs and evaluates them under identical settings. We find that existing multi-agent methods do not consistently outperform their single-agent counterparts. Agents sharing progress without maintaining distinct search directions tend to converge early, while pruning agents by score can discard promising solutions that these agents are still developing. We propose Polyphonic Agents, where a hierarchy of orchestrators coordinates parallel agent tracks in separate workspaces. Each track has its own orchestrator and searches in isolation along an assigned direction (directive divergence). At scheduled migrations, each track's orchestrator decides whether to ignore, combine, or adopt promising candidates from other tracks (selective convergence). Polyphonic Agents achieve 906 cycles on Anthropic's kernel task and 99.1% density on polyomino packing, the best reported results to date, and outperform existing methods on eight diverse FrontierCS and FrontierOR tasks. Our analysis shows that agents combine strengths from migrated candidates while following their assigned directions, and a small-budget run can further indicate whether a task benefits from additional agent tracks. These insights provide practical value for real-world automated discovery within constrained budgets.",
+      "tags": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "url": "https://arxiv.org/abs/2612.30761v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6d1fcea2967b28b848c90b62",
+      "context_id": "7f0cab3a9747d2ceace9e1c4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.1667,
+      "source": "arxiv",
+      "source_context_sha256": "d351e6cfca7557231eed56e13f03f95f14e9204c2979da65aa02b81450ef7235",
+      "source_published": "2026-12-18T07:38:17Z",
+      "source_updated": "2026-12-18T07:38:17Z",
+      "summary": "We give a computer-assisted counterexample to the nonnegativity conjecture of Fomin and Kirillov. In the ordinary Fomin--Kirillov algebra $\\E_8$, the element $s_{(4,4)}(θ_1,θ_2,θ_3)$ has no expression as a nonnegative real linear combination of words in the positive generators. We prove this by constructing a linear functional that is nonnegative on every such word and takes the value $-1$ on this Schur element. The functional is specified by 137 terminal commutation classes and a terminating recursion. Exact integer computation reconstructs its 17,149 nonzero commutation classes and verifies all defining relations through their 716,860 representatives. We prove why these finite checks annihilate the entire defining ideal and include the complete input and a reconstruction program. We also identify a nonzero homogeneous component in the kernel of the Bruhat representation and determine, for the fixed shape $(4,4)$, precisely which initial sets of Dunkl elements give nonnegative evaluations. evaluations.",
+      "tags": [
+        "math.CO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A counterexample to the Fomin--Kirillov nonnegativity conjecture",
+      "url": "https://arxiv.org/abs/2612.30228v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "591ea37c9dea6803ac491f33",
+      "context_id": "55690d3c4814660835eb6dd2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "91f39d4733e60d941e924b0a5915900a0071e9b840c23e2d4188b8763ca85e36",
+      "source_published": "2026-12-18T16:48:36Z",
+      "source_updated": "2026-12-18T16:48:36Z",
+      "summary": "Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned representation. For an analytical VICReg formulation with soft anti-collapse regularization, we derive an eigengap-dependent bound characterizing the stability of the relation-defined low-frequency spectral subspace under joint predictive training. We then establish how local coordinate conditioning and higher-order derivatives influence the curvature of the induced dynamics and the achievable affine approximation error. To address controllability in latent space, we characterize a class of affine dynamics with a Brunovský realization under an orthogonal change of basis, guaranteeing Kalman controllability while preserving latent distances and coordinate conditioning. Controlled geometric experiments and visual-control evaluations demonstrate how the choice of training relations and dynamics parametrization influences geometric fidelity, finite-horizon control authority, and closed-loop planning. These findings offer theoretical insights and empirical evidence toward developing geometry-aware world models for control from learned visual coordinates.",
+      "tags": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+      "url": "https://arxiv.org/abs/2612.31136v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "993258f57d13ec23d8a04cfd",
+      "context_id": "6b0f4021768ff355a5b98b26",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "73d465e2cc35df0a2d00fd37482ece17e30c22023c97b6ce04f7b42dcf28aeab",
+      "source_published": "2026-11-21",
+      "source_updated": "",
+      "summary": "This dataset accompanies the paper Attention-Derived Status and Evidence Reuse in Multi-Agent Collective Learning .&nbsp;The study examines how repeated transmission of evidence affects collective decision-making. Eight simulated agents choose among eight options with uncertain rewards and exchange observations through attention-based peer selection. Two evidence-accounting rules are compared. Cumulative accounting counts repeated reports, while deduplicated accounting tracks distinct observations. The experiments vary the source of reward estimates and sampling precision separately. Additional controls examine how directly increasing sampling precision affects decision performance. Outcomes include mean action regret, performance across successive time windows and the distribution of regret across simulation episodes. The main 400-step analysis covers twelve combinations of prior precision, evidence transmission weight and attention strength. It compares six decision policies and includes private-learning and full-sharing benchmarks at the main attention and transmission setting. Contents Supplementary documentation describing the simulation model, experimental designs, analysis methods, results and limitations. Machine-readable aggregate results in JSON format. A schedule of 256 deterministic random seeds for generating reward landscapes and dynamics tapes. Selected original simulation and analysis source code. Python scripts for checking numerical consistency and regenerating selected tables and figures. Verification records, dependency specifications and SHA-256 checksums. Reproducibility The included scripts verify 72 policy means, 16 time-window means and four selected supplementary tables against the saved aggregate records. They also reconstruct and verify the production seed schedule, run nine synthetic tests, regenerate six analytical tables and reproduce Figures 2 and 3 of the accompanying paper. The reproduction procedures were tested with Python 3.10.7, NumPy 1.26.4 and Matplotlib 3.10.7. Instructions are provided in README.md. The historical studies described in Sections 1&ndash;6 of the supplementary document are included for methodological context. The executable reproduction procedures focus on the 400-step follow-up analysis presented in Section 7. Scope and limitations The release supports reproduction of selected calculations and visualisations from saved aggregate results. It excludes raw simulation episodes, individual action histories, complete production configurations and the full simulation environment. Consequently, it does not support end-to-end reconstruction of the original simulation runs. The 400-step follow-up comparisons are descriptive and post hoc. The supplementary documentation explains the uncertainty estimates and their validation limits. The findings concern a stationary simulation model and do not establish effects on human learning. Licensing The original data, figures and documentation are distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The original software is distributed under the MIT License. Full licence texts and attribution information are included in the archive.",
+      "tags": [
+        "Multi-agent learning",
+        "Social learning",
+        "Evidence reuse",
+        "Thompson sampling",
+        "Multi-armed bandits",
+        "Collective decision-making",
+        "Decision precision",
+        "Attention-based peer selection",
+        "Regret analysis",
+        "Computational social science",
+        "Agent-based simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary materials for \"Evidence Reuse and Decision Precision in Attention-Based Multi-Agent Learning\"",
+      "url": "https://zenodo.org/records/25468263"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6a30bcba12506c5d9e678efd",
+      "context_id": "b377e97ee2bb389f6106725e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "e6c2163c3e48605d2492d83ff69eab59030ebca45a9b8b3f3eac4c0a3d63345f",
+      "source_published": "2026-12-18T01:21:46Z",
+      "source_updated": "2026-12-18T01:21:46Z",
+      "summary": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety, failure modes and human intervention; autonomy, consent and dignity; privacy, equity and social impact; caregiver workload and cost; and technical maturity and strength of evidence. The comparison identifies different levels of risk and readiness. Indoor accompaniment may justify a restricted, supervised study only after tracking, interruption handling, stopping behavior and access to staff have been tested. Wheelchair pushing adds coupled physical dynamics, braking constraints and potentially severe consequences if control is lost; the evidence reviewed does not establish safe unsupervised outdoor operation. Across both scenarios, successful assistance requires practical user control, acceptable alternatives, dependable recovery procedures and clear institutional accountability. We therefore recommend staged evaluation using measures of safe recovery, participation, user choice, staff workload and total service cost rather than task completion alone.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+      "url": "https://arxiv.org/abs/2612.29852v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "4a031e3059000b9ca2cf1f27",
+      "context_id": "3a2ebb6c03f22d7fc9b7bfc4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "153c145a5c9a11c443eeee33a2cff595940e6d259a21ecbab1026120cf167dff",
+      "source_published": "2026-12-18T18:16:21Z",
+      "source_updated": "2026-12-18T18:16:21Z",
+      "summary": "Video-language reasoning requires understanding how visual content evolves over time. Yet such changes may arise from camera motion, target-object dynamics, or both, making their physical source ambiguous. We identify a recurring failure mode in current video-language models (VLMs), termed motion-source misattribution, where observed changes are attributed to the wrong physical source. Our empirical analysis shows that motion judgments are not reliably bound to the queried target, source information is recoverable but not reliably source-selective, and camera and object evidence interact non-additively when both motions co-occur. These findings reveal a clear gap, as encoding motion cues does not guarantee organizing them by physical source. To address this gap, we propose MoSDeR (Motion-Source Decomposition and Reasoning), which structures temporal evidence into query-conditioned camera and object factors. MoSDeR first binds motion evidence to the queried entity, then routes the two factors into the native reasoning pathway, and finally composes them non-exclusively under concurrent motion. To evaluate motion-source attribution across diverse conditions, we curate a unified target-level benchmark spanning egocentric and allocentric settings, indoor interactions, autonomous-driving scenes, and diverse camera-object motion configurations. Across three VLMs, MoSDeR exceeds the runner-up in Overall accuracy by 3.64% on our benchmark and 6.75% on OmniVCHall on average, indicating consistent attribution gains and broader downstream benefits.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.31264v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "a8809fdadc5ee13300de74d4",
+      "context_id": "0db1f5ce2dbbad6f81187de2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "730f39513c82d03f11fd4b1c859921204efb9985116fdb2fbfad101aee5a9f7b",
+      "source_published": "2026-12-17T21:10:36Z",
+      "source_updated": "2026-12-17T21:10:36Z",
+      "summary": "Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural network weights are strongly concentrated around zero and lie within a narrow bounded range, which motivates numeric representations tailored to that structure rather than to general scientific computation. We introduce SuperFloat (SF), a parameter-aware numeric schema in which every member SFx pairs one sign bit with x-1 significand bits and no exponent field. We pair the schema with scale absorption, which folds a layer's quantization scale into the normalization layer feeding it so the value reaching the compute array is an exact grid point with no runtime scale multiply, unlike calibrated formats such as AWQ, GPTQ, and SmoothQuant. Under scale absorption we identify and replicate, across architecture, hardware, and token budget, a precision inversion in which coarser SF members outperform finer ones. We further show that a previously reported large-seed-spread instability in deep networks does not reproduce under a controlled, three-seed re-run at the same depths and precisions, and we separately isolate and fix, via scale absorption, a distinct and well-understood failure mode in which wide layers are quantized fully dead at initialization. Evaluated across convolutional, detection, and transformer architectures, SuperFloat's accuracy impact is negligible for classification, small and characterized for dense localisation, and reversed, exceeding full precision, on a video transformer. We additionally realize the schema in a hardened ASIC datapath and report post-place-and-route signoff results, quantifying the area, timing, and power the exponent-free design buys in silicon.",
+      "tags": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+      "url": "https://arxiv.org/abs/2612.29673v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "41a2a03df9097c4512d81978",
+      "context_id": "f0ce0de01affcd9826511d6d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "c671d18ea0ae586c0ebd8824d18f2da87594228cb3d9b9a8a2ffa7f6a9065a65",
+      "source_published": "2026-12-18T01:31:37Z",
+      "source_updated": "2026-12-18T01:31:37Z",
+      "summary": "Foundation models trained on PDE-governed physical systems have shown promise in predicting the evolution of fluid, thermal, and elastic fields. We investigate whether their learned representations transfer to a structurally different problem: mapping orbital chaos in the Sun--Jupiter system. Using the MEGNO chaos indicator, we construct two-dimensional maps of orbital stability over semi-major axis and eccentricity in the Jovian co-orbital region and its surroundings. Although these maps resemble continuous physical fields, each grid point is generated by an independent orbital integration rather than through local spatial coupling. We use these maps to evaluate Walrus, a pretrained continuum-dynamics foundation model, across two modes of variation: changes in orbital phase (phase-offset) and increasing integration time (temporal). \\textbf{Zero-shot prediction fails to recover the phase-dependent structure, while retaining substantial fidelity in the temporal evolution of the maps. Frozen-backbone fine-tuning does not resolve the phase-offset failure, whereas full-backbone fine-tuning yields modest, configuration-dependent improvements in temporal prediction.} These results identify a specific limitation in the transferability of the pretrained model and suggest that orbital chaos maps provide a useful benchmark for evaluating physics foundation models beyond their original training domains.",
+      "tags": [
+        "cs.LG",
+        "astro-ph.EP",
+        "nlin.CD"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+      "url": "https://arxiv.org/abs/2612.29861v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "7bc3818470186323e334f3e7",
+      "context_id": "c97479fba0da87cc24b81d99",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "33f578f85d7350951bd7daa78fd2b44d91f1f31560fd53e8d976ddb27c8c0719",
+      "source_published": "2026-12-18T10:40:28Z",
+      "source_updated": "2026-12-18T10:40:28Z",
+      "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+      "tags": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "https://arxiv.org/abs/2612.30481v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "7bc3818470186323e334f3e7",
+      "context_id": "c8a6491f731ea3050807bdd9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "22be6597d15bba6c7b9b9b3204085a3422c010ab1a096e1d1c4dd666454f52a5",
+      "source_published": "2026-12-18T10:40:28Z",
+      "source_updated": "2026-12-18T10:40:28Z",
+      "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+      "tags": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "https://arxiv.org/abs/2612.30481v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "a0f4938c3c80c8d810a5533c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "002a83fdc5f14423b16586cb2bba5d6357f8d731ec2a4eec2d6446a6db3ccdf1",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "16a826beec32de93577b3b37",
+      "context_id": "670bb4129de591617032a8db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.5833,
+      "source": "arxiv",
+      "source_context_sha256": "2bc21febdbe561044c40ee84add97f8c461ab230009b838174e7b042a0a8d26c",
+      "source_published": "2026-12-18T13:57:11Z",
+      "source_updated": "2026-12-18T13:57:11Z",
+      "summary": "Long-horizon language agents need compact persistent state that preserves distinctions in past experience relevant to future decisions. Existing memory objectives emphasize retention or prediction without specifying which state differences should matter when goals, world conditions, or plans change. Learning such a criterion also requires comparing open-ended language actions across histories and keeping component-specific targets attributable to a global recursive metric. We introduce DynaCAST, which grounds persistent goal, world, and plan registers in controlled futures generated by executable goal, physical-world, and route interventions in resettable environments. We make these futures comparable through canonical action classes and frozen argument-binding distributions, and derive global and component Bellman targets from shared transport couplings and a common maximizing control, providing exact additive attribution of the global Bellman target while establishing contraction and covered-value preservation for the exact operator. Experiments across eight benchmarks with nine matched baseline/control comparisons across four model families (Qwen2.5-7B, Llama-3.1-8B, Gemma-2-9B-IT, and Mistral-7B-Instruct) isolate 1.6-3.1-point macro-averaged task-score gains from matched finite-horizon Bellman bootstrapping over direct Monte Carlo metrics in both state architectures, with intervention and register ablations identifying the contributions of executable controls and modular state, and exact checks on 24 enumerated delivery SCMs validating operator implementation.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
+      "url": "https://arxiv.org/abs/2612.30799v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "16a826beec32de93577b3b37",
+      "context_id": "8fcbf9ef804616ca456d3653",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "arxiv",
+      "source_context_sha256": "a8e50d82061da5434d420d92cb3254187bac42113c109b51831fd4afd395daae",
+      "source_published": "2026-12-18T13:57:11Z",
+      "source_updated": "2026-12-18T13:57:11Z",
+      "summary": "Long-horizon language agents need compact persistent state that preserves distinctions in past experience relevant to future decisions. Existing memory objectives emphasize retention or prediction without specifying which state differences should matter when goals, world conditions, or plans change. Learning such a criterion also requires comparing open-ended language actions across histories and keeping component-specific targets attributable to a global recursive metric. We introduce DynaCAST, which grounds persistent goal, world, and plan registers in controlled futures generated by executable goal, physical-world, and route interventions in resettable environments. We make these futures comparable through canonical action classes and frozen argument-binding distributions, and derive global and component Bellman targets from shared transport couplings and a common maximizing control, providing exact additive attribution of the global Bellman target while establishing contraction and covered-value preservation for the exact operator. Experiments across eight benchmarks with nine matched baseline/control comparisons across four model families (Qwen2.5-7B, Llama-3.1-8B, Gemma-2-9B-IT, and Mistral-7B-Instruct) isolate 1.6-3.1-point macro-averaged task-score gains from matched finite-horizon Bellman bootstrapping over direct Monte Carlo metrics in both state architectures, with intervention and register ablations identifying the contributions of executable controls and modular state, and exact checks on 24 enumerated delivery SCMs validating operator implementation.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
+      "url": "https://arxiv.org/abs/2612.30799v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "16a826beec32de93577b3b37",
+      "context_id": "62fad3d64b95e217cebad450",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "arxiv",
+      "source_context_sha256": "24ae71f673291298f1d9fb80c7ec6f345c30876ac889befe343d35d6946e481e",
+      "source_published": "2026-12-18T13:57:11Z",
+      "source_updated": "2026-12-18T13:57:11Z",
+      "summary": "Long-horizon language agents need compact persistent state that preserves distinctions in past experience relevant to future decisions. Existing memory objectives emphasize retention or prediction without specifying which state differences should matter when goals, world conditions, or plans change. Learning such a criterion also requires comparing open-ended language actions across histories and keeping component-specific targets attributable to a global recursive metric. We introduce DynaCAST, which grounds persistent goal, world, and plan registers in controlled futures generated by executable goal, physical-world, and route interventions in resettable environments. We make these futures comparable through canonical action classes and frozen argument-binding distributions, and derive global and component Bellman targets from shared transport couplings and a common maximizing control, providing exact additive attribution of the global Bellman target while establishing contraction and covered-value preservation for the exact operator. Experiments across eight benchmarks with nine matched baseline/control comparisons across four model families (Qwen2.5-7B, Llama-3.1-8B, Gemma-2-9B-IT, and Mistral-7B-Instruct) isolate 1.6-3.1-point macro-averaged task-score gains from matched finite-horizon Bellman bootstrapping over direct Monte Carlo metrics in both state architectures, with intervention and register ablations identifying the contributions of executable controls and modular state, and exact checks on 24 enumerated delivery SCMs validating operator implementation.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
+      "url": "https://arxiv.org/abs/2612.30799v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "57e6d096847fce134aa32a81",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "c0d6255b04f593fe63ec41d267dcc3fc7623421fb968c7e73ce7bca2e3a80ee3",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "185757743a130e5de29253a1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "4a3b66711e1b1acc7afc15916d030a5e32eed794ee90da27bcccdd32b3933bad",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "131178edb323b4cf67972bf9",
+      "context_id": "0da7f43af8248a373a0499e1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "arxiv",
+      "source_context_sha256": "59e98c35d2004b8cdfc37be92699c5c3801dc64c3519e9a1f312d12f9cd4f950",
+      "source_published": "2026-12-18T04:21:03Z",
+      "source_updated": "2026-12-18T04:21:03Z",
+      "summary": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a common-payoff game in which each side is improved against the other's current configuration. The idealized fixed point of this coupling is a mutual best response, a Nash equilibrium of this game. We therefore introduce DuetHarness, which implements this coupling by alternating learned updates analogous to approximate best-response steps. With the policy frozen, the editor learns to revise the harness from rollout feedback; with the harness fixed, the policy adapts to it by training against both the current and historical harnesses. Across three agent benchmarks with Qwen3.5-9B, DuetHarness consistently outperforms the corresponding vanilla agent and strong baselines. Ablations show that these gains rely on the alternating co-optimization rather than simply optimizing both sides. Our code is available at https://github.com/wxxv/DuetHarness.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "0b1e665c0c75045283a77427",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "8209826df69f957b73f7173ef53e52df1ddff5fd6e891b62e21dd61c3c662923",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "551ea0907bda5d089ca5e527",
+      "context_id": "e58ae0ef5eb8e19ffdce058e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "arxiv",
+      "source_context_sha256": "9643d1c8dd01ce8f20d343ad7abfe5e697e51f50510983148ce78a80d06d6711",
+      "source_published": "2026-12-18T15:37:46Z",
+      "source_updated": "2026-12-18T15:37:46Z",
+      "summary": "Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent settings (baseline, decision aids, and decision aids with guardrails) against a rule-based benchmark using 192 disruption cases. Baseline LLM agents incur higher operating costs than the benchmark. The setting with decision aids reduces cost-inefficient recoveries but increases missed recovery opportunities. Guardrails reduce costs relative to decision aids alone, but identifying the least-cost recovery package remains challenging. This highlights the importance of information acquisition and action constraints.",
+      "tags": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+      "url": "https://arxiv.org/abs/2612.30988v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "e119a0f465209edb522b9556",
+      "context_id": "5a70c3476af8b0b95558b8ac",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "arxiv",
+      "source_context_sha256": "394f767c30e0b4823578666292caab93ccfe143411036429e880a558c0716398",
+      "source_published": "2026-12-15T19:41:50Z",
+      "source_updated": "2026-12-18T10:53:51Z",
+      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402v2"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "62a2e27cd9b33f34246a516d",
+      "context_id": "03eb44b3fed87bac43fb9d1d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "arxiv",
+      "source_context_sha256": "07f3eb9327c45c7e5e891b456e412f34d90956064daba10c014f459630bbcfa0",
+      "source_published": "2026-12-18T18:47:47Z",
+      "source_updated": "2026-12-18T18:47:47Z",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://arxiv.org/abs/2612.31328v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "993258f57d13ec23d8a04cfd",
+      "context_id": "2fdf98fe45c20a20c9abdd89",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.125,
+      "source": "zenodo",
+      "source_context_sha256": "3c5df614f3804702d0d0bbffd6807f978e33fdfbdde733f3d50938c4689af392",
+      "source_published": "2026-11-21",
+      "source_updated": "",
+      "summary": "This dataset accompanies the paper Attention-Derived Status and Evidence Reuse in Multi-Agent Collective Learning .&nbsp;The study examines how repeated transmission of evidence affects collective decision-making. Eight simulated agents choose among eight options with uncertain rewards and exchange observations through attention-based peer selection. Two evidence-accounting rules are compared. Cumulative accounting counts repeated reports, while deduplicated accounting tracks distinct observations. The experiments vary the source of reward estimates and sampling precision separately. Additional controls examine how directly increasing sampling precision affects decision performance. Outcomes include mean action regret, performance across successive time windows and the distribution of regret across simulation episodes. The main 400-step analysis covers twelve combinations of prior precision, evidence transmission weight and attention strength. It compares six decision policies and includes private-learning and full-sharing benchmarks at the main attention and transmission setting. Contents Supplementary documentation describing the simulation model, experimental designs, analysis methods, results and limitations. Machine-readable aggregate results in JSON format. A schedule of 256 deterministic random seeds for generating reward landscapes and dynamics tapes. Selected original simulation and analysis source code. Python scripts for checking numerical consistency and regenerating selected tables and figures. Verification records, dependency specifications and SHA-256 checksums. Reproducibility The included scripts verify 72 policy means, 16 time-window means and four selected supplementary tables against the saved aggregate records. They also reconstruct and verify the production seed schedule, run nine synthetic tests, regenerate six analytical tables and reproduce Figures 2 and 3 of the accompanying paper. The reproduction procedures were tested with Python 3.10.7, NumPy 1.26.4 and Matplotlib 3.10.7. Instructions are provided in README.md. The historical studies described in Sections 1&ndash;6 of the supplementary document are included for methodological context. The executable reproduction procedures focus on the 400-step follow-up analysis presented in Section 7. Scope and limitations The release supports reproduction of selected calculations and visualisations from saved aggregate results. It excludes raw simulation episodes, individual action histories, complete production configurations and the full simulation environment. Consequently, it does not support end-to-end reconstruction of the original simulation runs. The 400-step follow-up comparisons are descriptive and post hoc. The supplementary documentation explains the uncertainty estimates and their validation limits. The findings concern a stationary simulation model and do not establish effects on human learning. Licensing The original data, figures and documentation are distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The original software is distributed under the MIT License. Full licence texts and attribution information are included in the archive.",
+      "tags": [
+        "Multi-agent learning",
+        "Social learning",
+        "Evidence reuse",
+        "Thompson sampling",
+        "Multi-armed bandits",
+        "Collective decision-making",
+        "Decision precision",
+        "Attention-based peer selection",
+        "Regret analysis",
+        "Computational social science",
+        "Agent-based simulation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Supplementary materials for \"Evidence Reuse and Decision Precision in Attention-Based Multi-Agent Learning\"",
+      "url": "https://zenodo.org/records/25468263"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c740ced579635d9a44d2819c",
+      "context_id": "57946370a999e663d7f6a265",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "1b59375036e9edda1660be974410fb4a8e38f310e88bb8ca238b537fe99122e8",
+      "source_published": "2026-12-18T10:49:16Z",
+      "source_updated": "2026-12-18T10:49:16Z",
+      "summary": "Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation as an event-driven multi-agent decision problem that couples vehicle routing, driver-hours compliance, finite station inventory, time-varying hydrogen replenishment, refueling capacity, and queueing. We propose Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO), which lets trucks respond to earlier bookings and assigns each truck credit for the change its decision makes to projected station pressure. Across three hydrogen-supply conditions and five paired seeds, HIRM-HAPPO completed all 15 fleet tasks. Relative to HAPPO, the strongest standard learning baseline, it reduced mean fleet completion time by 37.8% and P95 cumulative queueing time by 69.5%, without increasing hydrogen refueling stops. Among the tested supply levels, HAPPO first matched the completion rate, fleet completion time, and queueing performance of HIRM-HAPPO at 250 kg per day per station when supplied with 1000 kg per day per station. These results establish coordinated control as an operational bridge between pilot deployment and mature hydrogen infrastructure, allowing long-haul fuel-cell freight services to begin before corridor capacity is fully expanded.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors",
+      "url": "https://arxiv.org/abs/2612.30491v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Janus_Genesis"
+}
