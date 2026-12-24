@@ -1,0 +1,39 @@
+name: JANUS YOLO Preflight Contract
+on:
+  pull_request:
+    paths:
+      - 'tools/janus_yolo_preflight.py'
+      - 'tests/test_janus_yolo_preflight.py'
+      - '.github/workflows/janus-yolo-preflight.yml'
+  workflow_dispatch:
+    inputs:
+      evidence_path:
+        description: 'Repository-relative path to reviewed evidence JSON'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test fail-closed contract
+        run: python -m pytest -q tests/test_janus_yolo_preflight.py
+      - name: Evaluate supplied evidence
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          EVIDENCE_PATH: ${{ inputs.evidence_path }}
+        run: |
+          test -f "$EVIDENCE_PATH" || { echo "Evidence missing: HOLD"; exit 1; }
+          python -m tools.janus_yolo_preflight --evidence "$EVIDENCE_PATH" --receipt runtime/yolo/receipt.json
+      - name: Publish YOLO receipt
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: janus-yolo-preflight-${{ github.run_id }}
+          path: runtime/yolo/receipt.json
+          if-no-files-found: warn
