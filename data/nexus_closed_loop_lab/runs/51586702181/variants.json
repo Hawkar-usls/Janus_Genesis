@@ -1,0 +1,28 @@
+{
+  "candidates": [
+    {
+      "bounded_mutation": "NO_EXTERNAL_EFFECT",
+      "input_sha256": "79f476cf0ea458e459696390db2b3e70f5f116bc980a04eb4a2ff9916910a875",
+      "parent": "none",
+      "runtime_model_executed": false,
+      "test_result": "PASS_LAB_DETERMINISTIC",
+      "variant_id": "baseline-51586702181"
+    },
+    {
+      "bounded_mutation": "INTENTIONAL_SOURCE_DIGEST_MISMATCH",
+      "input_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "parent": "baseline-51586702181",
+      "retained": true,
+      "runtime_model_executed": false,
+      "test_result": "FAIL_LAB_SOURCE_DIGEST_MISMATCH",
+      "variant_id": "rejected-51586702181"
+    }
+  ],
+  "failed_variant_ids": [
+    "rejected-51586702181"
+  ],
+  "model_call": false,
+  "schema": "janus.nexus.bounded_two_cloud_writer_lab.v1.variants",
+  "selected_variant_id": "baseline-51586702181",
+  "source_writeback": false
+}
