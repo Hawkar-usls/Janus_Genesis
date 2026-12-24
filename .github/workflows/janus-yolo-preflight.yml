@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install test runner
+        run: python -m pip install 'pytest>=8,<10'
       - name: Test fail-closed contract
         run: python -m pytest -q tests/test_janus_yolo_preflight.py tests/test_janus_yolo_cv_research.py tests/test_janus_yolo_system_perception.py
       - name: Evaluate supplied evidence
