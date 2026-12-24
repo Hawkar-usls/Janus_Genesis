@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import json
 import os
+import fcntl
+import tempfile
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -276,27 +278,58 @@ class MutationMemory:
             for line_number, line in enumerate(handle, start=1):
                 stripped = line.strip()
                 if not stripped:
-                    continue
+                    raise ValueError(f"Blank mutation-memory record at line {line_number}")
                 try:
                     records.append(MutationExperimentRecord.from_dict(json.loads(stripped)))
                 except (KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
                     raise ValueError(
                         f"Invalid mutation-memory record at line {line_number}: {exc}"
                     ) from exc
+        if self.path.stat().st_size and not self.path.read_bytes().endswith(b"\\n"):
+            raise ValueError("Truncated mutation-memory final line")
         return records
 
     def append(self, record: MutationExperimentRecord) -> None:
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        existing = self.path.read_text(encoding="utf-8") if self.path.exists() else ""
-        line = json.dumps(record.to_dict(), ensure_ascii=False, sort_keys=True)
-        payload = existing
-        if payload and not payload.endswith("\n"):
-            payload += "\n"
-        payload += line + "\n"
+        """Serialize writers and atomically replace a validated JSONL snapshot.
 
-        temporary = self.path.with_suffix(self.path.suffix + ".tmp")
-        temporary.write_text(payload, encoding="utf-8", newline="\n")
-        os.replace(temporary, self.path)
+        The existing on-disk format is retained. The lock is a separate stable
+        inode because os.replace changes the journal inode.
+        """
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        lock_path = self.path.with_name(self.path.name + ".lock")
+        with lock_path.open("a+b") as lock:
+            fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+            temporary = None
+            try:
+                # Fail closed on damaged history, including truncated last lines.
+                list(self.iter_records())
+                existing = self.path.read_bytes() if self.path.exists() else b""
+                if existing and not existing.endswith(b"\\n"):
+                    raise ValueError("Mutation memory lacks terminal newline")
+                line = json.dumps(
+                    record.to_dict(), ensure_ascii=False, sort_keys=True,
+                    allow_nan=False,
+                ).encode("utf-8") + b"\\n"
+                with tempfile.NamedTemporaryFile(
+                    mode="wb", dir=self.path.parent,
+                    prefix=self.path.name + ".", suffix=".tmp", delete=False,
+                ) as handle:
+                    temporary = Path(handle.name)
+                    handle.write(existing)
+                    handle.write(line)
+                    handle.flush()
+                    os.fsync(handle.fileno())
+                os.replace(temporary, self.path)
+                temporary = None
+                dir_fd = os.open(self.path.parent, os.O_RDONLY)
+                try:
+                    os.fsync(dir_fd)
+                finally:
+                    os.close(dir_fd)
+            finally:
+                if temporary is not None:
+                    temporary.unlink(missing_ok=True)
+                fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
 
     def retrieve(self, query: MutationQuery, limit: int = 5) -> list[dict[str, Any]]:
         if limit < 1:
