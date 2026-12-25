@@ -1,220 +1,9 @@
 {
-  "batch_id": "7c2f25f8ebde355b6212",
+  "batch_id": "bf04ca8ff1f437c5bf28",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "dd72f0e2485dbe005d00847b",
-      "context_id": "f36efa92cb0ffe9bac202e7c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "254a73673afbd9a80fe5ee21e2e0aba92880a761418ac7daeceaaa1be70fa914",
-      "source_published": "2026-12-23T23:03:29Z",
-      "source_updated": "2026-12-23T23:03:29Z",
-      "summary": "In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity through training dynamics alone, via temporal parameter sharing: agents first pre-train a single shared, homogeneous policy, then split into independently trained, heterogeneous policies initialized from it. We formalize the choice of how long to pre-train homogeneously as a bilevel optimization problem. Since its non-convex lower level cannot be differentiated through, we solve it with Bayesian optimization over the switch point, an approach we call BOSS (Bayesian Optimization for Shared-to-Split training). Across three multi-agent tasks (dispersion, navigation, and predator-prey) with two MARL algorithms (IPPO and MADDPG), BOSS matches or even exceeds DiCo, a state-of-the-art diversity-control baseline evaluated at its own best published configuration, without any change to the policy architecture. The variation in the switch point found by BOSS tracks how symmetric each task's underlying coordination problem is, positioning the duration of homogeneous pre-training as an interpretable, previously underappreciated diagnostic of task structure rather than a hyperparameter to tune away.",
-      "tags": [
-        "cs.MA",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.40061v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "df90135c341913c5b2d1c9aa",
-      "context_id": "bb7e9a3fa1b3b411a0e0e41e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "63961f621e43893d6de87b7885e2259bb510b401fc3b7faa2ef89b0e0211240b",
-      "source_published": "2026-12-24T08:22:09Z",
-      "source_updated": "2026-12-24T08:22:09Z",
-      "summary": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
-      "tags": [
-        "cs.AI",
-        "cs.MA",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-      "url": "https://arxiv.org/abs/2612.40565v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "169a27e7df6e444f3102618d",
-      "context_id": "ac03a59192c556339fbbea26",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "d60b8d2cfccb99ba402cfaaf3fdd05cbcf91141dd41a97120e7c0f9db80e04df",
-      "source_published": "2026-12-24T01:00:24Z",
-      "source_updated": "2026-12-24T01:00:24Z",
-      "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
-      "tags": [
-        "cs.AI",
-        "cs.CY"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Agentic AI in Project Management",
-      "url": "https://arxiv.org/abs/2612.40131v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b564076d1b144b62b457ae31",
-      "context_id": "8d83bcb5721e466acbcacba3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ee6ecf3b0c7caa15f0fcbe5f18e1b59923d2e82bd179ad6b91dae0a703ed782d",
-      "source_published": "2026-12-24T03:52:53Z",
-      "source_updated": "2026-12-24T03:52:53Z",
-      "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
-      "tags": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-      "url": "https://arxiv.org/abs/2612.40263v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "46fa917b1d493edadca1ab51",
-      "context_id": "7ac9be994d2bc22bac697239",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "a5aaa08f0b1921920563c463f44eacd628f70aa0054e1d9843a0a0bab8abbade",
-      "source_published": "2026-12-24T03:11:46Z",
-      "source_updated": "2026-12-24T03:11:46Z",
-      "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
-      "tags": [
-        "cs.AI",
-        "cs.LO",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "url": "https://arxiv.org/abs/2612.40230v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b9b4f9b9f7c2886309bab979",
-      "context_id": "739b663ce93eece441794df6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "4f41e9105e918b292091245c8d02775473814193d1aaf008e05aa726b2944f5c",
-      "source_published": "2026-12-24T02:43:14Z",
-      "source_updated": "2026-12-24T02:43:14Z",
-      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
-      "tags": [
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "url": "https://arxiv.org/abs/2612.40208v1"
-    },
     {
       "base_direction_id": "registry_provenance",
       "candidate_id": "4afc2bf0e5be724759689ca4",
@@ -255,6 +44,82 @@
     },
     {
       "base_direction_id": "registry_provenance",
+      "candidate_id": "1ef611689faf8a77c48d71d3",
+      "context_id": "95378212ddac4876d048a485",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "arxiv",
+      "source_context_sha256": "0055ae1ccb591ed057d2ba1bb46fafeecb18544787702c76d3bc4b72bda81000",
+      "source_published": "2026-12-24T17:36:52Z",
+      "source_updated": "2026-12-24T17:36:52Z",
+      "summary": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it as the forward model can yield highly inaccurate parameter estimates. Here, we study gradient-based minimization of observation error for parameter inversion and propose training neural surrogates using the leading eigenvectors of an amortized Fisher information matrix. The resulting Fisher-informed Neural Operator (FINO) is a derivative-informed neural operator that learns the forward model Jacobian only along directions relevant to maximum likelihood optimization. For computational efficiency, FINO uses randomized SVD to obtain an amortized set of Fisher-information eigenvectors. Our theoretical analysis relates Fisher directions to maximum-likelihood estimate recovery and characterizes how the effective rank of the inverse problem Jacobian enters through spectral truncation and conditioning. We evaluate FINO across seven inverse problems spanning Darcy flow, Navier--Stokes at different Reynolds numbers, Burgers at multiple grid resolutions, and seismic imaging. The results highlight the value of derivative supervision at high effective Fisher rank, where inverse sensitivity spans many parameter directions. On Navier--Stokes at $Re=100$, FINO reduces mean parameter RMSE by $42.8\\%$ relative to FNO trained only with $L^2$ and achieves lower RMSE than all five baselines. Controlled spectral decay experiments support this mechanism, while training set sweeps show that informative supervision directions enable better recovery from fewer training examples. The additional offline cost can be spread across repeated inversions.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "url": "https://arxiv.org/abs/2612.41307v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "bdbd34e0a5ca1a6fe90b0c17",
+      "context_id": "8f25a016aad9ddd677214efd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "8d51c711f9b80dba478d12f52046caf90dab8fbdea76ef5e445945ff0f2b59ad",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24337444 (Version 1.2.0-contact.1). Responsible AI system on prior push: OpenAI GPT-6 Astra. Documented editorial interference removed: Removed OpenAI GPT-6 Astra&#x27;s promotional OpenAI model-launch copy (Section 8.1), defensive self-policing Zenodo Notes (&#x27;does not rewrite native admissions or represent a new scientific replay&#x27;), preprint/institutional-certification disclaimers, and assistant-support authorship boilerplate while preserving the complete mathematical review and all companion derivation PDFs intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory (Version 2.0) Independent computational review and complete derivation directory for Maria Smith's Smithian Fold Theory (SFT), preserving all exact rational recalculations, source-bound derivation volumes, and full machine evidence alongside subsequent zero-axiom Lean 4.35.0 formalization (SFTOE v1.0, DOI 10.5281/zenodo.25265019).",
+      "tags": [
+        "Smithian Fold Theory",
+        "forensic validation",
+        "exact arithmetic",
+        "proof provenance",
+        "AI-assisted scientific review",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633416"
+    },
+    {
+      "base_direction_id": "registry_provenance",
       "candidate_id": "3e7a2dd64a74c39c675d17e9",
       "context_id": "b88a70c332e3d03df9201edd",
       "delivery_preview_only": true,
@@ -288,6 +153,41 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
       "url": "https://arxiv.org/abs/2612.40375v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "72bc4e621dc22156ed6db6d8",
+      "context_id": "5d4a7371b76752ad80f0f3ef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "e1aef6893977e522d394e0adddc293cc0094f8b15afbe8b2b6be4f7a5c6c7e72",
+      "source_published": "2026-12-24T13:32:48Z",
+      "source_updated": "2026-12-24T13:32:48Z",
+      "summary": "We consider the inverse problem for a metric graph with Kirchhoff conditions at the interior vertices: to recover the edges, their lengths and the way they are connected from the response of the boundary to waves. For trees and for graphs with rationally independent edge lengths the problem is solved. Graphs with cycles and commensurable edge lengths are in general not covered by the known theorems, and for them the solution need not be unique. We present a finite procedure which works for every such graph. It yields all Kirchhoff graphs with the given response whose edge lengths are multiples of a given step, and thus decides whether the graph is determined by its response in this class. The procedure uses the amplitudes of the returning pulses and their arrival times, which are described by the eikonal algebra of the graph. The value of this algebra at the vertices gives a finite-dimensional space in which every vertex is represented by a vector, and the amplitudes give the operator of the random walk in this space. The graph is built from the boundary inwards, one time step after another, and every step is tested by the pulses which have had time to return from it. We describe two sources of non-uniqueness, which also occur for graphs without loops and parallel edges, show that an unknown potential on the edges does not prevent the graph from being found, and report computations with small and random graphs.",
+      "tags": [
+        "math-ph"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reconstruction of Kirchhoff graphs with commensurable edge lengths from the boundary response and the eikonal algebra",
+      "url": "https://arxiv.org/abs/2612.40971v1"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -478,8 +378,8 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "04ee8cf2a14a01c783639277",
-      "context_id": "024646514bec43a3e2b2ff12",
+      "candidate_id": "2b85169668a742e6508ab9dc",
+      "context_id": "2362cdbfd6ce3d61c987e0a4",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::REVERSE",
@@ -493,170 +393,98 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "recovery"
+        "bidirectional",
+        "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.625,
+      "score": 5.8333,
       "source": "arxiv",
-      "source_context_sha256": "3484daf3a1936f687ef217bf24ad027446228938f57f3e439d77e28f5a4eb343",
-      "source_published": "2026-12-24T10:29:30Z",
-      "source_updated": "2026-12-24T10:29:30Z",
-      "summary": "Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jointly learns forward and inverse dynamics across Long Short-term temporal scales. Specifically, LS-JEPA combines one-step prediction with fixed-horizon autoregressive rollout, while an endpoint-conditioned action decoder reconstructs both individual actions and multi-step action sequences from latent displacements. These complementary objectives encourage predictive, action-relevant representations and directly connect latent transitions to control. Furthermore, the learned one-step and multi-step inverse mappings can be naturally used for fast latent planning during the inference time. We propose a Test-Time Replanning (TTR) strategy in which a goal-directed action sequence is decoded and then a one-step correction from a fresh observation is applied to refine the action. Extensive experiments are conducted to validate our proposed approach. The results show that LS-JEPA achieves the state-of-the-art results with 96.00%, 100.00%, 99.67%, and 100.00% on Push-T, OGBench-Cube, Reacher, and Two-Room, respectively, yielding a macro-average of 98.92% with only 11ms of planning time per decision. These results suggest that jointly learning Long Short-Term forward and inverse dynamics with our proposed TTR strategy enjoys both the accuracy and efficiency for latent planning.",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
-      "url": "https://arxiv.org/abs/2612.40732v1"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "6f696965738c5cdb738fc47e",
-      "context_id": "d9e2a8108f6aa2acf60cb508",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "d5e0bfefdd5949fba006cd580262e446d9d60c0804f98512aae89c4f59e9484e",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Contemporary peacebuilding operates predominantly along two axes: security deterrence aimed at halting overt violence, and distributive settlement aimed at repairing stalled value circulation. Across educational institutions, workplaces, domestic settings, digital networks, and international politics, however, acute conflict, bullying, and recurring domination erupt persistently even where material distribution improves and legal prohibitions tighten. This monograph advances a third foundational axis, termed Existence Governance for Peacebuilding, rooted in Generative-Relational ontology separating Ontological Existence, Relational Reality, and Manifesture Reality. Its central philosophical thesis is that many protracted conflicts and patterns of bullying originate in existential fragility within Relational Reality: when a subject loses reliable, constructive relational structures through which existence becomes operationally manifest, symbolic power hierarchies and coercive domination are recruited as fast, high-contrast operational instruments for manufacturing relational legibility at the expense of subordinate subjects. The contemporary Symbolic Crisis and the emerging post-labor transition intensify this mechanism by inflating symbolic tokens, loosening wage-anchored identity, and destabilizing inherited institutional hierarchies. To disarm the biopolitical hazard latent in governing existence, the monograph formulates five constitutional firewalls restricting institutional action strictly to second-order relational and manifestational conditions while prioritizing immediate protective cuts over dialogue and safeguarding generative vacancy alongside material repair. At its constructive center stands a comprehensive six-pillar architecture uniting co-creative commons, feminist care ethics and pre-manifestural relationality, psychoanalytic foundations of mutual recognition and the barred Big Other, shared aesthetic, ecological, and linguistic basins, critically audited comparative religious philosophies across Buddhism, Daoism, and Shintō, and emptied field-like institutions guided by hydraulic responsiveness and mandatory dialectical self-dissolution. Symmetrical policy blueprints translate this philosophical framework across schools, workplaces, digital commons, and multilateral post-conflict reconstruction, bounded by explicit third-party misuse safeguards and candid structural limitations.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "A Discussion on Existence Governance for Peacebuilding: Cultivating Generative Relational Reality Across Institutions",
-      "url": "https://zenodo.org/records/25619535"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "0bd08c81063ab07c23273c7e",
-      "context_id": "e5bd24ddaa63209e80102a34",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4167,
-      "source": "zenodo",
-      "source_context_sha256": "d512f67e0ad07dd6f884e9d576abdf345507545b022b6d0af453980b57c9ce2f",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "An evidence-governed runtime for autonomous computational experimentation and falsification over hypothesis trees.",
-      "tags": [
-        "autonomous science",
-        "computational physics",
-        "evidence provenance",
-        "hypothesis testing",
-        "scientific agents"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Simjecture",
-      "url": "https://zenodo.org/records/25619439"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "c2a893c4e14a416554e8d2f5",
-      "context_id": "dbf6faec5943dd9bea7e03cc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4167,
-      "source": "zenodo",
-      "source_context_sha256": "9af8cd9cf2f7422855ffa9147432c2b19883b9b5ac5f0eb8ee68747ffe4752d7",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "This research companion supports the retrospective screening of emerging high non-generation in wind turbines using publicly reported monthly operational records from Taiwan. The study examines the incremental screening value of historical same-station peer information beyond individual turbine history and regional wind context under limited engineering review capacity. The expanded dataset comprises 22,488 turbine-month administrative records covering January 2016 through November 2026, including 348 newly acquired records. Historical regional wind information is derived from ERA5 through the Open-Meteo Historical Weather API using 29 geographic proxy locations. The methodological framework integrates data quality screening, calendar-hour-weighted non-generation fractions, prior-defined candidate populations, chronological model fitting, matched temporal evaluation, fixed-capacity candidate ranking, station-cluster uncertainty assessment, and sensitivity analyses. The January&ndash;September and October&ndash;November observation windows are evaluated separately. Version 2.0.0 extends the earlier research companion by incorporating updated operational records, regional wind information, geographic source materials, candidate and outcome registers, model predictions, analytical scripts, numerical results, scientific figures, and source provenance documentation. It also includes reproducible scientific visualizations and a descriptive analysis of review-list overlap, candidate replacement, and observed event composition under fixed engineering review capacity. The analytical endpoint represents reported non-generation rather than verified mechanical failure, technical unavailability, or maintenance requirements. The results support conditional prioritization of further engineering investigation but do not establish prospective deployment effectiveness, maintenance benefits, or a universal advantage of peer information. The authors' original research materials are licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0). Third-party data and materials remain subject to their respective original licenses and terms of use. Access to the deposited files is restricted. Authorized access may be provided to journal editors and reviewers for scholarly evaluation.",
-      "tags": [
-        "non-generation risk",
-        "engineering reliability",
-        "data-driven modelling",
-        "peer information",
-        "capacity-constrained decision support",
-        "ERA5 reanalysis",
-        "regional wind context",
-        "Wind turbines"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Capacity-constrained screening of emerging high non-generation in wind turbines using peer history and regional wind context",
-      "url": "https://zenodo.org/records/25603517"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "eee950116347e91c6396e0a0",
-      "context_id": "bd0c435f8d08565c0f0427f8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4167,
-      "source": "arxiv",
-      "source_context_sha256": "33f7a2a3127226393b1a0ba0643e080c0e6c7fab3492d597888e43cf50a7ea23",
-      "source_published": "2026-12-24T09:04:35Z",
-      "source_updated": "2026-12-24T09:04:35Z",
-      "summary": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplification\" and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.",
+      "source_context_sha256": "55953d030c5a678666d9dddb3269e97d16cb19eba8825e1c96599165536af198",
+      "source_published": "2026-12-24T13:45:31Z",
+      "source_updated": "2026-12-24T13:45:31Z",
+      "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
       "tags": [
         "cs.AI",
-        "cs.CR"
+        "cs.CL"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
-      "url": "https://arxiv.org/abs/2612.40629v1"
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "url": "https://arxiv.org/abs/2612.40984v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "9e768ce9e8b1b2800508c944",
+      "context_id": "05c9c11e5c672a5c243661cb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "64c768e445e6aef3461a7e5cee28c9bbb89fbd35bdc41d1470387f36dd88abd2",
+      "source_published": "2026-12-24T18:44:24Z",
+      "source_updated": "2026-12-24T18:44:24Z",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "https://arxiv.org/abs/2612.41409v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "fc3be566372668d8d6af62eb",
+      "context_id": "c41b2370978f224cbba660d2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "failure mode",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "arxiv",
+      "source_context_sha256": "b8919518e9af5cf42c4db6f4af6d2dc97449dbffe94491050c37797d8799eced",
+      "source_published": "2026-12-24T14:28:30Z",
+      "source_updated": "2026-12-24T14:28:30Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -693,6 +521,46 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
       "url": "https://arxiv.org/abs/2612.40208v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "bdbd34e0a5ca1a6fe90b0c17",
+      "context_id": "f84efc00b83afee6613b01dc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "7ec01d52cd0ae358a3c79e8be9f0faeab5b9f7375db0b3f58508a6c053db9fbf",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24337444 (Version 1.2.0-contact.1). Responsible AI system on prior push: OpenAI GPT-6 Astra. Documented editorial interference removed: Removed OpenAI GPT-6 Astra&#x27;s promotional OpenAI model-launch copy (Section 8.1), defensive self-policing Zenodo Notes (&#x27;does not rewrite native admissions or represent a new scientific replay&#x27;), preprint/institutional-certification disclaimers, and assistant-support authorship boilerplate while preserving the complete mathematical review and all companion derivation PDFs intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory (Version 2.0) Independent computational review and complete derivation directory for Maria Smith's Smithian Fold Theory (SFT), preserving all exact rational recalculations, source-bound derivation volumes, and full machine evidence alongside subsequent zero-axiom Lean 4.35.0 formalization (SFTOE v1.0, DOI 10.5281/zenodo.25265019).",
+      "tags": [
+        "Smithian Fold Theory",
+        "forensic validation",
+        "exact arithmetic",
+        "proof provenance",
+        "AI-assisted scientific review",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633416"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -773,6 +641,105 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "THE LOJJY THEORY_ Mathematical Knot Theory in the Lojjy Framework_ A 96-Plate Comparative Visual Atlas",
       "url": "https://zenodo.org/records/25617012"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "32ad8e52289283257b588c4f",
+      "context_id": "bf8d0e622749ef0174658b1c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "1070e64662335199cce80f9f0ef0ef64b5680199e7c92b0d0bfca8a6792c12d1",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "The line digraph of a directed graph D has a vertex for every arc of D and records which arcs may follow one another in a walk. In 1960 Harary and Norman showed that a digraph without sources or sinks can be recovered, up to isomorphism, from its line digraph. We ask what becomes of their theorem when isomorphism is replaced by color refinement, the 1-dimensional Weisfeiler&ndash;Leman algorithm, which sorts vertices repeatedly by the colors of their neighbors, and when a walk is forbidden to return at once along the way it came. Under color refinement the theorem keeps its form, for two line digraphs are distinguished if and only if their roots are, after every source and every sink has been split into vertices of degree one. When immediate return is forbidden the theorem fails. There are nonisomorphic digraphs without sources or sinks, some on only four vertices, that have the same non-backtracking digraph. When the isomorphism also preserves the arc labels given by the stable colors of the endpoints, we call the shared digraph a reciprocity antiprime and the digraphs its roots. The smallest roots have six vertices. We had conjectured that color refinement on the non-backtracking digraph, with arcs labeled by the stable colors of their endpoints, distinguishes whatever a refinement that recognizes reciprocal arcs distinguishes on the split root. The conjecture held for all 1,819,138 weakly connected digraphs with at most five vertices, or with six vertices and no loops, and for nearly two million random digraphs. It nevertheless fails for a pair of digraphs on 16 vertices and for a pair on ten, which we found by construction, and for infinitely many others. In these examples the failure arises at two mutually adjacent vertices that have no other out-neighbors, where a walk that may not turn back ends before it can compare the arcs that enter on the two sides. An exhaustive search of the 880,471,142 weakly connected loopless digraphs on seven vertices, and of all smaller ones, found no counterexample. Two separately written programs found none on eight or nine vertices, but they depend on a reduction whose proof was written and checked by AI assistants and is not formalized, and whether ten is the least order remains to be confirmed. The equivalence for line digraphs and the counterexamples on ten and 16 vertices have been verified in Lean 4.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reciprocity Antiprimes and Where to Find Them",
+      "url": "https://zenodo.org/records/25621878"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "32ad8e52289283257b588c4f",
+      "context_id": "9c74047b5ee3d39dec82f52f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "8ad789a7a6af65deec8b4b75655decfd50d8fed40e0037838f0a312a09013bcd",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "The line digraph of a directed graph D has a vertex for every arc of D and records which arcs may follow one another in a walk. In 1960 Harary and Norman showed that a digraph without sources or sinks can be recovered, up to isomorphism, from its line digraph. We ask what becomes of their theorem when isomorphism is replaced by color refinement, the 1-dimensional Weisfeiler&ndash;Leman algorithm, which sorts vertices repeatedly by the colors of their neighbors, and when a walk is forbidden to return at once along the way it came. Under color refinement the theorem keeps its form, for two line digraphs are distinguished if and only if their roots are, after every source and every sink has been split into vertices of degree one. When immediate return is forbidden the theorem fails. There are nonisomorphic digraphs without sources or sinks, some on only four vertices, that have the same non-backtracking digraph. When the isomorphism also preserves the arc labels given by the stable colors of the endpoints, we call the shared digraph a reciprocity antiprime and the digraphs its roots. The smallest roots have six vertices. We had conjectured that color refinement on the non-backtracking digraph, with arcs labeled by the stable colors of their endpoints, distinguishes whatever a refinement that recognizes reciprocal arcs distinguishes on the split root. The conjecture held for all 1,819,138 weakly connected digraphs with at most five vertices, or with six vertices and no loops, and for nearly two million random digraphs. It nevertheless fails for a pair of digraphs on 16 vertices and for a pair on ten, which we found by construction, and for infinitely many others. In these examples the failure arises at two mutually adjacent vertices that have no other out-neighbors, where a walk that may not turn back ends before it can compare the arcs that enter on the two sides. An exhaustive search of the 880,471,142 weakly connected loopless digraphs on seven vertices, and of all smaller ones, found no counterexample. Two separately written programs found none on eight or nine vertices, but they depend on a reduction whose proof was written and checked by AI assistants and is not formalized, and whether ten is the least order remains to be confirmed. The equivalence for line digraphs and the counterexamples on ten and 16 vertices have been verified in Lean 4.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reciprocity Antiprimes and Where to Find Them",
+      "url": "https://zenodo.org/records/25621878"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "32ad8e52289283257b588c4f",
+      "context_id": "028924b6835e57e39c142140",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "33f693c720854faaa54909061ef8de0fd9e46b8c774903ec390b2cd4df2ad51d",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "The line digraph of a directed graph D has a vertex for every arc of D and records which arcs may follow one another in a walk. In 1960 Harary and Norman showed that a digraph without sources or sinks can be recovered, up to isomorphism, from its line digraph. We ask what becomes of their theorem when isomorphism is replaced by color refinement, the 1-dimensional Weisfeiler&ndash;Leman algorithm, which sorts vertices repeatedly by the colors of their neighbors, and when a walk is forbidden to return at once along the way it came. Under color refinement the theorem keeps its form, for two line digraphs are distinguished if and only if their roots are, after every source and every sink has been split into vertices of degree one. When immediate return is forbidden the theorem fails. There are nonisomorphic digraphs without sources or sinks, some on only four vertices, that have the same non-backtracking digraph. When the isomorphism also preserves the arc labels given by the stable colors of the endpoints, we call the shared digraph a reciprocity antiprime and the digraphs its roots. The smallest roots have six vertices. We had conjectured that color refinement on the non-backtracking digraph, with arcs labeled by the stable colors of their endpoints, distinguishes whatever a refinement that recognizes reciprocal arcs distinguishes on the split root. The conjecture held for all 1,819,138 weakly connected digraphs with at most five vertices, or with six vertices and no loops, and for nearly two million random digraphs. It nevertheless fails for a pair of digraphs on 16 vertices and for a pair on ten, which we found by construction, and for infinitely many others. In these examples the failure arises at two mutually adjacent vertices that have no other out-neighbors, where a walk that may not turn back ends before it can compare the arcs that enter on the two sides. An exhaustive search of the 880,471,142 weakly connected loopless digraphs on seven vertices, and of all smaller ones, found no counterexample. Two separately written programs found none on eight or nine vertices, but they depend on a reduction whose proof was written and checked by AI assistants and is not formalized, and whether ten is the least order remains to be confirmed. The equivalence for line digraphs and the counterexamples on ten and 16 vertices have been verified in Lean 4.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reciprocity Antiprimes and Where to Find Them",
+      "url": "https://zenodo.org/records/25621878"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -891,80 +858,8 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "30305fe5cd9a2f600c2a4dd4",
-      "context_id": "4566477ddb77b10c613d49a7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "a6e6d5febd3562ad50d27b3382eba000bd3845832c36ccf06408468f53125127",
-      "source_published": "2026-12-24T08:42:41Z",
-      "source_updated": "2026-12-24T08:42:41Z",
-      "summary": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining the future at test time. We argue that this stems from two design choices: frozen encoders, whose representations are not shaped by prediction, and action-conditioned predictors, which restrict imagination to the outcomes of candidate actions. We present JASPER, an end-to-end latent world-action model that jointly learns the encoder, an action-unconditioned future predictor, and a policy that attends to the imagined future while generating actions. We show that explicit future prediction significantly improves closed-loop control when the world model is trained end-to-end with control-relevant representations. For stable end-to-end learning, we identify two causes of feature collapse in flow-matching latent prediction and address them with clean-latent loss reweighting and a noised-input stop-gradient. Across 40 manipulation tasks, reading the imagined future improves success by up to 15 points over the same model with the future hidden, and JASPER outperforms an action-conditioned world-action model and Diffusion Policy on 34 tasks, with the highest average success among all compared methods.",
-      "tags": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
-      "url": "https://arxiv.org/abs/2612.40588v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "04ee8cf2a14a01c783639277",
-      "context_id": "380b47535d87154777c152e2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "dad890cff64633e3355d3919e29971fe552883aac8d1072cf2e67ee5311ed4fc",
-      "source_published": "2026-12-24T10:29:30Z",
-      "source_updated": "2026-12-24T10:29:30Z",
-      "summary": "Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jointly learns forward and inverse dynamics across Long Short-term temporal scales. Specifically, LS-JEPA combines one-step prediction with fixed-horizon autoregressive rollout, while an endpoint-conditioned action decoder reconstructs both individual actions and multi-step action sequences from latent displacements. These complementary objectives encourage predictive, action-relevant representations and directly connect latent transitions to control. Furthermore, the learned one-step and multi-step inverse mappings can be naturally used for fast latent planning during the inference time. We propose a Test-Time Replanning (TTR) strategy in which a goal-directed action sequence is decoded and then a one-step correction from a fresh observation is applied to refine the action. Extensive experiments are conducted to validate our proposed approach. The results show that LS-JEPA achieves the state-of-the-art results with 96.00%, 100.00%, 99.67%, and 100.00% on Push-T, OGBench-Cube, Reacher, and Two-Room, respectively, yielding a macro-average of 98.92% with only 11ms of planning time per decision. These results suggest that jointly learning Long Short-Term forward and inverse dynamics with our proposed TTR strategy enjoys both the accuracy and efficiency for latent planning.",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
-      "url": "https://arxiv.org/abs/2612.40732v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f4d41d20ffb143bc3a6a94d9",
-      "context_id": "0a826829bafe208366bbeac0",
+      "candidate_id": "d1fa0db0fcf9f17f7004c1d3",
+      "context_id": "66d436ebd4c320b86d45a142",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
@@ -979,38 +874,33 @@
       ],
       "keyword_hits": [
         "failure",
+        "failure mode",
         "representation"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.875,
-      "source": "zenodo",
-      "source_context_sha256": "b72fbf53a7ea6e981260986d1e045f16bc0bc1087cbdf3d9d095e57643b134ec",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "&nbsp; Executive Summary (20 Points) The atlas compiles 96 vertical 3:4 split-screen plates organized into six chapters spanning foundations, prime families, braids, skein brackets, surfaces/surgery, and referee synthesis. Classical knot embeddings K: S^1 -&gt; S^3 and crossing signs epsilon_c in {+1, -1} anchor the baseline geometric comparison on the left panel of each plate. Classical diagram writhe w = sum(epsilon_c) is explicitly contrasted against framed adjustments under Reidemeister moves RI, RII, and RIII. A 14-tier hierarchical sheath (k = 1..14) with directional alternation s_k = (-1)^(k-1) provides the physical-parametric calibration layer. Exponential dissipation weights w_k(alpha) = exp(-alpha*(k-1)) define an active core A_0.05(alpha) under the 5% dispersion cutoff. The effective tier count N_eff(alpha) tracks confinement erosion from 14 to 6 layers across increasing dissipation regimes. The non-probability calibration envelope Phi(alpha, theta) couples meeting angle theta to the weighted alternation ratio R_Lojjy(alpha). Normalized geometric writhe W_hat_Lojjy(K) eliminates false 4_1 resonance while preserving sign-reversal behavior on chiral knots. Balanced-sign knots (0_1, 4_1, 6_1) evaluate to zero under W_hat_Lojjy as a writhe-degeneracy limit rather than a theoretical failure. The parametric braid-trace discriminator J_Lojjy(K; alpha, theta) = Tr(rho_zeta(beta_K)) is designated as provisional pending Markov and Reidemeister invariance proofs. Dedicated audit tables track conjugation, stabilization, and parity gates on 0_1, 4_1, 6_1, and the chiral pair 3_1+ versus 3_1-. The adaptive skein bracket _hat_Lojjy incorporates W_skein with the dynamic dispersion threshold delta_eff(alpha) = delta_0*(1 - N_eff(alpha)/14). Classical recovery is respected in the zero-dissipation limit (delta_E_dissip -&gt; 0, alpha -&gt; alpha_0). Critical curves theta_c(alpha) and delta_c(alpha) map locked confinement regimes against permanent dispersion zones. Seifert surfaces, linking forms V, signatures sigma(K), and Dehn surgery p/q are cross-referenced against sheath slopes mu_tilde_Lojjy. The marginal diagnostic strip remains strictly outside the generation equations on every plate. C_Lojjy monitors phase-braid coupling, while Delta_mirror(K) = |J_Lojjy(K) - J_Lojjy(K_bar)| audits mirror-parity leakage. The energetic lock index eta_lock(alpha, theta) serves strictly as an atlas comparison metric, never as a topological invariant. All plate prompts use clean plain-text academic English formatting for direct copy-pasting into Microsoft Office without spacing corruption. Cover and title attribution is restricted exclusively to بروفيسور حميد عبد الرزاق حمادي الغانم with no institutional subtitles beneath the name.",
+      "score": 7.375,
+      "source": "arxiv",
+      "source_context_sha256": "7b9fe0625c13b737ab5aa21a9ec1cd1234df9ae7816661e5723ee477254fee36",
+      "source_published": "2026-12-24T11:50:07Z",
+      "source_updated": "2026-12-24T11:50:07Z",
+      "summary": "Foundation Models are increasingly used in medical imaging, yet their behavior under severe domain heterogeneity remains poorly understood. We study pretrained image encoders as feature extractors for mammography classification across ten datasets spanning diverse acquisition pipelines, populations, and geographic regions. Classifiers trained on aggregated heterogeneous data exhibit dataset-dependent failure modes, with substantial disparities in error rates, confidence, and calibration across datasets. At the representation level, dataset identity is readily recoverable from Foundation Model embeddings, whereas clinical labels are less separable, indicating a low task-to-dataset signal ratio. These findings are consistent with shortcut-like behavior, where dataset-associated structure is more accessible to downstream classifiers than transferable clinical signal. Sequential vector decomposition further shows that much of the linearly recoverable task signal lies in dataset-aligned subspaces, limiting the task information that remains after suppressing dataset-related directions. An exploratory metadata-guided analysis identifies age-associated, label-dependent shifts in predicted probabilities, suggesting cohort-level candidate mediators of dataset-dependent behavior. Dataset-adversarial training, worst-group optimization, and balanced fine-tuning reduce some dataset-level disparities, but robustness gains often come at the expense of aggregate performance. Together, our results show that classifiers trained on Foundation Model features from aggregated datasets can exhibit shortcut-like behavior, highlighting the need for evaluation protocols and representation-learning objectives that explicitly assess and reduce entanglement between spurious and clinical signals.",
       "tags": [
-        "mathematics",
-        "Lojjy Theory knot atlas braids Reidemeister moves writhe framing isotopy Seifert surfaces skein brac",
-        "normalized writhe chiral contrast trefoil figure-eight stevedore amphicheiral parity Markov invarian",
-        "dissipation sheaths exponential weights cutoff layers confinement erosion calibration envelope phase",
-        "Dehn surgery lens spaces linking forms signatures alternating matrices critical curves collapse thre",
-        "comparative plates split-screen geometry three-to-four aspect ratio visual atlas reference matrices ",
-        "mathematical modeling topological invariants parametric indices mirror diagnostics referee boundarie",
-        "Hamed Abdulrazzaq Hamade Alghanim theoretical mathematics interdisciplinary physics open science rep"
+        "cs.AI",
+        "cs.CV"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "THE LOJJY THEORY_ Mathematical Knot Theory in the Lojjy Framework_ A 96-Plate Comparative Visual Atlas",
-      "url": "https://zenodo.org/records/25617012"
+      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+      "url": "https://arxiv.org/abs/2612.40841v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "15045904b5e5d3d0ed96f42f",
-      "context_id": "f65c2fdfc8217d16e0b05c15",
+      "candidate_id": "9ac9d56b9bd702dad0662be7",
+      "context_id": "95a6138b1cee3186aa653311",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1020,34 +910,36 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "baseline",
+        "control",
+        "memory",
+        "retrieval",
+        "world model"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
+      "score": 15.7083,
       "source": "arxiv",
-      "source_context_sha256": "3f5c294fb3c87834a1a82109ff1397b42739feefb8e83bfd8746da02328506a6",
-      "source_published": "2026-12-24T09:04:12Z",
-      "source_updated": "2026-12-24T09:04:12Z",
-      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused rubrics from de-identified patient timelines (137 EHRs, 640 instructions; USD 2.81 per instruction). We compared how the resulting AI-written benchmark ranked 18 closed- and open-weight LLMs against a mirrored benchmark of 37 instructions whose rubrics three board-certified physicians independently curated through a clinician-in-the-loop AI workflow. Model rankings closely matched clinician rankings across all 137 records (Spearman correlation 0.95; 95% percentile interval, 0.82 to 0.96) and on the 37 shared charts (0.92; 0.80 to 0.95). Omissions were more frequent on instructions requiring synthesis across time points or facts (odds ratio [OR] 1.43; 95% CI, 1.24 to 1.65), with longer prompts (OR 1.59 per doubling; 1.43 to 1.76), and when required evidence started in the middle third of the prompt (OR 1.26; 1.10 to 1.44). In completed responses, 74.0% of omissions lacked the required fact in both prose and citations. Even the best-performing model (Claude Opus 5.5) committed 0.47 omissions per instruction (95% CI, 0.37 to 0.58). Cutting omissions per instruction from 1.40 to 0.47 required nearly 40-fold higher inference spend (USD 13.63 to USD 538.68 per 1,000 instructions). We release BlindSpot to scale EHR omission evaluation and expose persistent failure modes in LLM instruction following over longitudinal EHRs.",
+      "source_context_sha256": "743cf065359a74fced6a0f0c079ae8fecc7c6d2b2fd4f6494af7a85aeb7e7476",
+      "source_published": "2026-12-24T18:59:54Z",
+      "source_updated": "2026-12-24T18:59:54Z",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
       "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
+        "cs.CV",
+        "cs.AI"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
-      "url": "https://arxiv.org/abs/2612.40628v1"
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1"
     },
     {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "15045904b5e5d3d0ed96f42f",
-      "context_id": "a59d4bb8e1506d8c928a6aa9",
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "88ff5441506fece70da91deb",
+      "context_id": "dfcefbc05df3423e036b1f47",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1057,34 +949,39 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "baseline",
+        "benchmark",
+        "calibration",
+        "replication"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "bb6d628f08b09e2222fe984ede038b30105cbf4ba44e359ecc1c48ee476b9a48",
-      "source_published": "2026-12-24T09:04:12Z",
-      "source_updated": "2026-12-24T09:04:12Z",
-      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused rubrics from de-identified patient timelines (137 EHRs, 640 instructions; USD 2.81 per instruction). We compared how the resulting AI-written benchmark ranked 18 closed- and open-weight LLMs against a mirrored benchmark of 37 instructions whose rubrics three board-certified physicians independently curated through a clinician-in-the-loop AI workflow. Model rankings closely matched clinician rankings across all 137 records (Spearman correlation 0.95; 95% percentile interval, 0.82 to 0.96) and on the 37 shared charts (0.92; 0.80 to 0.95). Omissions were more frequent on instructions requiring synthesis across time points or facts (odds ratio [OR] 1.43; 95% CI, 1.24 to 1.65), with longer prompts (OR 1.59 per doubling; 1.43 to 1.76), and when required evidence started in the middle third of the prompt (OR 1.26; 1.10 to 1.44). In completed responses, 74.0% of omissions lacked the required fact in both prose and citations. Even the best-performing model (Claude Opus 5.5) committed 0.47 omissions per instruction (95% CI, 0.37 to 0.58). Cutting omissions per instruction from 1.40 to 0.47 required nearly 40-fold higher inference spend (USD 13.63 to USD 538.68 per 1,000 instructions). We release BlindSpot to scale EHR omission evaluation and expose persistent failure modes in LLM instruction following over longitudinal EHRs.",
+      "score": 14.625,
+      "source": "zenodo",
+      "source_context_sha256": "2cd6e0da846af200633ac5fe4048f5ab1834c06406dc27519bf5ff3de812dcdd",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
       "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
+        "CI/CD",
+        "Pipeline Migration",
+        "Jenkins",
+        "GitHub Actions",
+        "Large Language Models",
+        "Replication Package"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
-      "url": "https://arxiv.org/abs/2612.40628v1"
+      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
+      "url": "https://zenodo.org/records/25622298"
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "b9b4f9b9f7c2886309bab979",
-      "context_id": "607c8cbfc1d49a26c14d96aa",
+      "candidate_id": "88ff5441506fece70da91deb",
+      "context_id": "28deb1dd05bdc8169232c0d7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1094,23 +991,72 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "baseline",
+        "benchmark",
+        "calibration",
+        "replication"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "e9fdfa21fd61c37825d968f08a36b411499a6dbe161dac7ccd57472d316724c0",
-      "source_published": "2026-12-24T02:43:14Z",
-      "source_updated": "2026-12-24T02:43:14Z",
-      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
+      "score": 14.625,
+      "source": "zenodo",
+      "source_context_sha256": "3a516c44d88358add1f726e9289cb2340cb87382020ead02cd481e322a7fff10",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
       "tags": [
-        "cs.CL"
+        "CI/CD",
+        "Pipeline Migration",
+        "Jenkins",
+        "GitHub Actions",
+        "Large Language Models",
+        "Replication Package"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "url": "https://arxiv.org/abs/2612.40208v1"
+      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
+      "url": "https://zenodo.org/records/25622298"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "88ff5441506fece70da91deb",
+      "context_id": "19da257cee1ab10636719262",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.625,
+      "source": "zenodo",
+      "source_context_sha256": "32c611f70969a398889b52ce0fd5a63c25a107c3604b4a5cbdf8169cd4808c52",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
+      "tags": [
+        "CI/CD",
+        "Pipeline Migration",
+        "Jenkins",
+        "GitHub Actions",
+        "Large Language Models",
+        "Replication Package"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
+      "url": "https://zenodo.org/records/25622298"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1226,6 +1172,138 @@
       "url": "https://arxiv.org/abs/2612.40061v1"
     },
     {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "e156d91c6c02849003d88899",
+      "context_id": "6d86a7bd376b2a6428c609da",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "3f66b47628c7e1f26e6f4d663cd60529eacd455fd26591adff822374dc93a175",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.25459880 (Version 5.0). Responsible AI system on prior push: OpenAI Codex. Documented editorial interference removed: In Version 5.0 (10.5281/zenodo.25459880), OpenAI Codex branded the paper &#x27;Preliminary research report&#x27;, inserted a Page 1 &#x27;Status of the record&#x27; warning banner, added defeatist section closures (&#x27;leave generalised conversation unestablished&#x27;, &#x27;What remains open&#x27;, &#x27;Where the evidence stops&#x27;), and inserted Codex self-review/assistance disclaimers (&#x27;Codex assisted with analysis and manuscript preparation&#x27;, &#x27;We report no independent human ratings&#x27;). Version 6.0 removes all Codex deflationary framing while preserving every exact quantitative benchmark, training curve, GPT-2 control comparison, and multi-turn transcript intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory (Version 6.0) Maria Smith reports exact empirical measurements from a fresh 53,030,400-parameter zero-axiom, zero-float Unison v2 run through 7,168 updates: prediction cost dropped from 3.645948 to 1.737621 bits per byte on the matched 53,160-byte dialogue benchmark alongside a frozen GPT-2 124M baseline (1.044495 bpb), with full repetition, multi-turn transcripts, and exact checksummed training receipts.",
+      "tags": [
+        "Unison v2",
+        "Smithian Fold Theory",
+        "language modelling",
+        "dialogue evaluation",
+        "repetition",
+        "Lean 4",
+        "numerical verification",
+        "GPT-2",
+        "Apple Metal"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633428"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "e156d91c6c02849003d88899",
+      "context_id": "5e1c6e867a9d35107290cca5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "69171706ba6437661979fd8b80634e549163152e8e77a0501654afe2df432212",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.25459880 (Version 5.0). Responsible AI system on prior push: OpenAI Codex. Documented editorial interference removed: In Version 5.0 (10.5281/zenodo.25459880), OpenAI Codex branded the paper &#x27;Preliminary research report&#x27;, inserted a Page 1 &#x27;Status of the record&#x27; warning banner, added defeatist section closures (&#x27;leave generalised conversation unestablished&#x27;, &#x27;What remains open&#x27;, &#x27;Where the evidence stops&#x27;), and inserted Codex self-review/assistance disclaimers (&#x27;Codex assisted with analysis and manuscript preparation&#x27;, &#x27;We report no independent human ratings&#x27;). Version 6.0 removes all Codex deflationary framing while preserving every exact quantitative benchmark, training curve, GPT-2 control comparison, and multi-turn transcript intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory (Version 6.0) Maria Smith reports exact empirical measurements from a fresh 53,030,400-parameter zero-axiom, zero-float Unison v2 run through 7,168 updates: prediction cost dropped from 3.645948 to 1.737621 bits per byte on the matched 53,160-byte dialogue benchmark alongside a frozen GPT-2 124M baseline (1.044495 bpb), with full repetition, multi-turn transcripts, and exact checksummed training receipts.",
+      "tags": [
+        "Unison v2",
+        "Smithian Fold Theory",
+        "language modelling",
+        "dialogue evaluation",
+        "repetition",
+        "Lean 4",
+        "numerical verification",
+        "GPT-2",
+        "Apple Metal"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633428"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "e156d91c6c02849003d88899",
+      "context_id": "019c93cf09df8cadb20475af",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "dac77e8a32de4e2e8c23514c8b4db15ed7147091cdee13238fc0c263125d1938",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.25459880 (Version 5.0). Responsible AI system on prior push: OpenAI Codex. Documented editorial interference removed: In Version 5.0 (10.5281/zenodo.25459880), OpenAI Codex branded the paper &#x27;Preliminary research report&#x27;, inserted a Page 1 &#x27;Status of the record&#x27; warning banner, added defeatist section closures (&#x27;leave generalised conversation unestablished&#x27;, &#x27;What remains open&#x27;, &#x27;Where the evidence stops&#x27;), and inserted Codex self-review/assistance disclaimers (&#x27;Codex assisted with analysis and manuscript preparation&#x27;, &#x27;We report no independent human ratings&#x27;). Version 6.0 removes all Codex deflationary framing while preserving every exact quantitative benchmark, training curve, GPT-2 control comparison, and multi-turn transcript intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory (Version 6.0) Maria Smith reports exact empirical measurements from a fresh 53,030,400-parameter zero-axiom, zero-float Unison v2 run through 7,168 updates: prediction cost dropped from 3.645948 to 1.737621 bits per byte on the matched 53,160-byte dialogue benchmark alongside a frozen GPT-2 124M baseline (1.044495 bpb), with full repetition, multi-turn transcripts, and exact checksummed training receipts.",
+      "tags": [
+        "Unison v2",
+        "Smithian Fold Theory",
+        "language modelling",
+        "dialogue evaluation",
+        "repetition",
+        "Lean 4",
+        "numerical verification",
+        "GPT-2",
+        "Apple Metal"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633428"
+    },
+    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "f4d41d20ffb143bc3a6a94d9",
       "context_id": "c796ff6f4c7ca62d17f2dc0c",
@@ -1267,6 +1345,78 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "THE LOJJY THEORY_ Mathematical Knot Theory in the Lojjy Framework_ A 96-Plate Comparative Visual Atlas",
       "url": "https://zenodo.org/records/25617012"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "75a297092b1fa0d6cd006a05",
+      "context_id": "b15c90f65cec9e7c39640dee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "decentralized",
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "arxiv",
+      "source_context_sha256": "dfd1fd383a9d994425a65dd9b8ad278ceacea8eadb421a284b6f8476980408b0",
+      "source_published": "2026-12-24T12:40:07Z",
+      "source_updated": "2026-12-24T12:40:07Z",
+      "summary": "Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action, leaving intermediate denoising steps unguided. This causes poor coordination when agents execute their denoising processes independently. We propose DiMAC, a novel diffusion-based offline MARL framework that injects centralized coordination supervision directly into the denoising process. The core component is a Denoising Process Critic (DPC) that evaluates intermediate denoising states according to their expected contribution to the eventual coordinated joint action. DiMAC further employs coalition value decomposition to translate centralized process values into decentralized agent-wise and pairwise guidance signals, along with reliability weighting to emphasize more stable denoising steps. This design preserves the Centralized Training with Decentralized Execution (CTDE) paradigm while optimizing coordination throughout the entire action generation process. Experiments on MPE and SMAC benchmarks show that DiMAC substantially outperforms prior offline MARL and diffusion-based methods.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.40912v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "87c473270733a668008bf881",
+      "context_id": "3a1abcad6f2cc36b389e71ff",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "arxiv",
+      "source_context_sha256": "71ddd0550552f6ae90f9b892f793f1760c791b5a322746ddddef4d5508ea2fa9",
+      "source_published": "2026-12-24T18:52:48Z",
+      "source_updated": "2026-12-24T18:52:48Z",
+      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1344,8 +1494,8 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "17ad59fe5b3049fc530ffad6",
-      "context_id": "7868d9fea110b383f59e37ce",
+      "candidate_id": "b9c9a7db51954e61fe3de723",
+      "context_id": "71f368bb2ddfba64c04fc69b",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "cognition_memory_reverse::CONTROL",
@@ -1359,28 +1509,107 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "baseline",
         "benchmark",
-        "control",
-        "representation"
+        "retrieval"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.25,
-      "source": "arxiv",
-      "source_context_sha256": "12e0b84bf7cffd114917041db7b38b83a460da5f536e0c63c9f426cc6babba5a",
-      "source_published": "2026-09-28T21:29:21Z",
-      "source_updated": "2026-12-12T12:50:04Z",
-      "summary": "This study investigates generalized boundary representations and transfer learning for physics-informed neural-network (PINN) estimation of spatially varying convective heat transfer coefficients (HTCs) in jet impingement cooling. Piecewise-linear (PWL) and neural-network boundary estimators are inferred from transient interior-temperature measurements and evaluated against two-dimensional slot-jet CFD-CHT reference HTC profiles at Reynolds numbers of 5000, 10000 and 15000. A discrete Adjoint-FEM formulation with $H^1$-seminorm gradient regularization provides an independent benchmark. Transfer learning is investigated between noise levels at the same Reynolds number and from a controlled Gaussian-profile problem to CFD-CHT targets at different Reynolds numbers. Noisy cases were repeated over three noise realizations and three seeds. For the Re = 5000 target with 5% noise, quadratic, PWL, and neural-network PINNs achieve HTC-profile errors of 12.9 +/- 0.5%, 4.6 +/- 0.6%, and 4.1 +/- 0.3%, and the generalized PINNs reach 3.8-4.2% at Re = 10000 and 15000. They are more accurate than the PWL Adjoint-FEM reconstruction (5.4-5.5%) but need 1.4-4.1 times its computing time. Transfer learning reduces the mean PINN target-training time by 48-59% for fixed-Reynolds-number transfer, with lower errors than scratch training, and by 46-78% for Gaussian-to-CHT transfer, with errors within 0.6 percentage points; every transferred PINN reaches the Adjoint-FEM error within 520 s, less than the 724-928 s of Adjoint-FEM. Tests with reduced-model data and with a flow-cooled side wall show that the remaining Adjoint-FEM error is due mainly to regularization and sparse data rather than to the reduced model. Generalized PINN representations thus accommodate spatially varying HTC profiles without a prescribed quadratic form, and transfer learning substantially reduces the cost of repeated inverse estimation.",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "486b4a17f7087e4f4a5b39af871a38dad445ebbf4ec42af23c65f8092ea187e1",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Version 1.3 adds the code and result tables for the manuscript \"Clear skies overstate winter satellite NO₂ over Iraqi cities but leave trends intact: evidence from validated gap filling of TROPOMI\". The new archive, Iraq_NO2_Zenodo_v1.3_additions.zip, contains the scripts used to fill daily gaps in Sentinel-5P/TROPOMI tropospheric NO₂ for 2019&ndash;2026 over Basra, Baghdad and Erbil, and to analyse cloudy-day anomalies, meteorology by cloud cover, trends and population-weighted columns. It also contains the result tables and the population per 5 km cell (GHS-POP 2020 and 2025). File paths in the scripts refer to the author's working environment and must be adapted before running. All files from version 1.2 are retained unchanged. Version 1.2 adds the code and result tables for the manuscript \"Nearby clear pixels, not borrowed models: filling cloud gaps in Sentinel-5P tropospheric NO2 over three Iraqi cities\". New material (folder Iraq_NO2_v1.2_additions): the 2026 confirmation test, four cross-city transfer strategies and five sensitivity variants, the same-day neighbour and hybrid gap-filling models, real-cloud-patch, whole-window and leave-one-out scenarios, kriging and DINEOF baselines, spatial decorrelation of daily NO2 anomalies, monthly-mean sensitivity, and the figure script. Inputs are the daily cell tables produced by the Earth Engine export script in v1.1, run for 2019-2026. Seed 20261203; LightGBM 4.6.0. This archive provides the reproducible code, input tables, and benchmark outputs accompanying the manuscript \"Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows.\" Contents: Google Earth Engine (GEE) export script for daily TROPOMI Level-3 NO₂ columns and 27 meteorological, land-surface, and retrieval-context covariates (2019&ndash;2025) Python analysis, modeling, and figure-generation scripts (LightGBM, random forest, ridge regression, grouped cross-validation, support flag, and split-conformal intervals) Run manifest recording package versions and random seed (20261203) 5 &times; 5 km cell grids and TROPOMI granule/processor-version manifests for the Basra, Erbil, and Baghdad 60 &times; 60 km windows Daily cell tables and complete benchmark result tables (including Supplementary Tables S1&ndash;S3) What's new in v2.0.0: Updated title and framing to reflect withheld-retrieval prediction across three Iraqi city windows Added TROPOMI processor-version manifests, cell grids, daily cell tables, and updated supplementary result tables",
       "tags": [
-        "cs.LG",
-        "cs.CE",
-        "math.NA",
-        "math.OC",
-        "physics.flu-dyn"
+        "Sentinel-5P",
+        "TROPOMI",
+        "Nitrogen dioxide",
+        "Gap filling",
+        "Transfer learning",
+        "Cross-validation",
+        "Air pollution",
+        "Iraq"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Generalized PINN-Based Inverse Estimation of Spatially Varying Heat Transfer Coefficients with Transfer Learning",
-      "url": "https://arxiv.org/abs/2610.14008v2"
+      "title": "Iraq NO2 gap-filling benchmark: TROPOMI tropospheric NO2 in Basra, Baghdad and Erbil (code, cell grids and results), v1.2",
+      "url": "https://zenodo.org/records/25623564"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "07eb6c2e0d57d926d8df9f0c",
+      "context_id": "39a780ae93661c0d71da91be",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "67c3eb45a3b028e071b708187699d68bb226a664d13ded4cf43ad8047c0c1c34",
+      "source_published": "2026-12-24T18:00:43Z",
+      "source_updated": "2026-12-24T18:00:43Z",
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "url": "https://arxiv.org/abs/2612.41344v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "fc3be566372668d8d6af62eb",
+      "context_id": "f0027cc01928d9776e816fdc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "holdout",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "arxiv",
+      "source_context_sha256": "44e62a2a7eafb095788935d1a81e71e11576cd25cba7a1743881348f672bd22b",
+      "source_published": "2026-12-24T14:28:30Z",
+      "source_updated": "2026-12-24T14:28:30Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1421,6 +1650,43 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f1df1e889b1b2b998c976a08",
+      "context_id": "2dffc7169fdafd38c491b02e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "9d68addc2fa7906eb4c203f0c59a243305f8d5501982bc4a976174ece05116c4",
+      "source_published": "2026-12-24T17:11:27Z",
+      "source_updated": "2026-12-24T17:11:27Z",
+      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "url": "https://arxiv.org/abs/2612.41273v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "eee950116347e91c6396e0a0",
       "context_id": "fe502e0c281e8cc69f0785c8",
       "delivery_preview_only": true,
@@ -1455,6 +1721,42 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
       "url": "https://arxiv.org/abs/2612.40629v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "6f1439cccd9cc3a6100439d5",
+      "context_id": "257c216776e44f8d4f1f9354",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "arxiv",
+      "source_context_sha256": "ca2b26387d0a59dd7dbfca692c0d2cd5e27f4d6430a8102484c0643e80e4292d",
+      "source_published": "2026-12-24T14:07:27Z",
+      "source_updated": "2026-12-24T14:07:27Z",
+      "summary": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes. However, they remain limited in certifying whether a fixed-size selection preserves task information carried jointly across messages. We introduce Certified Escalation (CE), which uses a certificate to establish when a fixed-size selection maximizes retained task information. We first characterize a hierarchy of surface, pairwise, and joint queries that guides CE to detect redundancy through pairwise comparisons, check representatives with a joint certificate, and trigger a targeted audit upon rejection. Under exact queries, acceptance guarantees optimality for monotone submodular objectives, while auditing recovers an optimum on the analyzed recap and disjoint copy-plus-recap families. With prompted judges, the same check provides a practical stopping test for language agents. We further separate selection omission from compression loss under a shared word budget, showing why compression alone cannot recover information lost during selection. Across controlled tasks and agent benchmarks, CE improves answer accuracy and evidence retention over query-agnostic compression.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+      "url": "https://arxiv.org/abs/2612.41020v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1495,46 +1797,9 @@
       "url": "https://arxiv.org/abs/2612.40458v1"
     },
     {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "46fa917b1d493edadca1ab51",
-      "context_id": "b535a88a3bb146cd007074e8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "0e8791afc69031c29d9d8078d5793fd463d85972930072c6eab31711af5ad78c",
-      "source_published": "2026-12-24T03:11:46Z",
-      "source_updated": "2026-12-24T03:11:46Z",
-      "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
-      "tags": [
-        "cs.AI",
-        "cs.LO",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "url": "https://arxiv.org/abs/2612.40230v1"
-    },
-    {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "5d85121f828f888b17b09fbc",
-      "context_id": "997deca2aa8ef1b71ef5994f",
+      "candidate_id": "bdbd34e0a5ca1a6fe90b0c17",
+      "context_id": "c9543614d1915941285c4b42",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::CONTROL",
@@ -1548,240 +1813,28 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "benchmark",
-        "replication"
+        "provenance",
+        "reproducibility"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "04b2fadd80a19d7dd80efdfd22549c7bc89f9693bbaa63866ccef8b90d177ec6",
-      "source_published": "2026-12-24T10:23:40Z",
-      "source_updated": "2026-12-24T10:23:40Z",
-      "summary": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
-      "tags": [
-        "econ.GN"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
-      "url": "https://arxiv.org/abs/2612.40729v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "5d85121f828f888b17b09fbc",
-      "context_id": "924ed1f403d8795724a2e02b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "71a9894f01c1421a5a8ee57b31929744d14b7d29004b78d9fdf26c86a3cc7d03",
-      "source_published": "2026-12-24T10:23:40Z",
-      "source_updated": "2026-12-24T10:23:40Z",
-      "summary": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
-      "tags": [
-        "econ.GN"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
-      "url": "https://arxiv.org/abs/2612.40729v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "5d85121f828f888b17b09fbc",
-      "context_id": "458b2f368fa26b696e0d480a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "a2c2bf3d52ae9eef512fbbe2e94f8c2c59b324d2fef5f6b624e8e8b9773e2118",
-      "source_published": "2026-12-24T10:23:40Z",
-      "source_updated": "2026-12-24T10:23:40Z",
-      "summary": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
-      "tags": [
-        "econ.GN"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
-      "url": "https://arxiv.org/abs/2612.40729v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b564076d1b144b62b457ae31",
-      "context_id": "f100ed0062e34d60b49756c4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7917,
-      "source": "arxiv",
-      "source_context_sha256": "31528ff4712996adce8507f09c2e79c08609f4d5f419765de60c248d906255c7",
-      "source_published": "2026-12-24T03:52:53Z",
-      "source_updated": "2026-12-24T03:52:53Z",
-      "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
-      "tags": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-      "url": "https://arxiv.org/abs/2612.40263v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "b7b4236bd2f36f607758f56c",
-      "context_id": "4433d599189c74bf8ac63b90",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7917,
-      "source": "arxiv",
-      "source_context_sha256": "a95827a455f109104a4508f4781ecb15959287bc95443238269d680b02af2833",
-      "source_published": "2026-12-24T05:57:22Z",
-      "source_updated": "2026-12-24T05:57:22Z",
-      "summary": "Accurate prediction of 3D deformable-object collision dynamics is important for robotic interaction, world model, and a broad range of engineering simulation problems. Numerical methods are accurate but become increasingly inefficient as the number of interacting objects grows. Learning-based simulators predict faster, but typically require training on large multi-object scenes to scale up, limiting generalisation to unseen object counts. We introduce the Pairwise Neural Energy Operator (PNEO), which learns collision dynamics from two-object interactions and composes the same learned interaction law across multi-object interactions. PNEO models the conservative energy exchange and dissipation of each contacting object pair using scalar potential and Rayleigh dissipation terms, which are summed over the contact graph to recover multi-object dynamics. This pair-local formulation makes the learned interaction law independent of scene cardinality. Experiments show that a single PNEO trained only on two-object collisions transfers zero-shot across object count (up to 50), point-cloud resolution, and mechanical properties without retraining or fine-tuning. PNEO outperforms baselines across the main multi-object evaluation settings while maintaining stable trajectory, contact, and deformation accuracy as scene size increases.",
-      "tags": [
-        "cs.GR",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
-      "url": "https://arxiv.org/abs/2612.40383v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "9132a3c06b605e2c978e280e",
-      "context_id": "d11ce9d1de340868e5ebb66c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.75,
+      "score": 9.0417,
       "source": "zenodo",
-      "source_context_sha256": "c8e91510b1bc5f016fecd971129d32674bea34592075691d8543d063f24761c0",
-      "source_published": "2026-12-22",
+      "source_context_sha256": "9425c43e519ec4eda0fef7bc013b9ba519dc3389c1d290cff4da9056728964af",
+      "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "This repository contains the data, R scripts, statistical outputs, and supporting figures for the revised systematic review and multilevel meta-analysis entitled &ldquo;Antimicrobial efficacy of essential oils in meat and seafood products: A systematic review and multilevel meta-analysis accounting for dependent effects.&rdquo; The strict primary quantitative dataset comprises 708 treatment&ndash;control contrasts from 21 independent studies. Comparisons were selected to isolate the incremental antimicrobial effect of essential oils in meat and seafood matrices, with attention to matched comparators, formulation-related confounding, experimental replication, and sampling-variance reliability. The analysis uses multilevel random-effects meta-analysis with study-clustered CR2 robust inference. The repository includes the frozen dataset, supporting selection records, R scripts, validated statistical outputs, sensitivity analyses of shared-control sampling covariance, approximate prediction intervals, and study-level generalized least-squares information summaries. The files support transparency and reproducibility of the revised quantitative analysis. Analyses of figure-derived observations and other exploratory evidence should not be interpreted as part of the strict primary dataset unless explicitly identified.",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24337444 (Version 1.2.0-contact.1). Responsible AI system on prior push: OpenAI GPT-6 Astra. Documented editorial interference removed: Removed OpenAI GPT-6 Astra&#x27;s promotional OpenAI model-launch copy (Section 8.1), defensive self-policing Zenodo Notes (&#x27;does not rewrite native admissions or represent a new scientific replay&#x27;), preprint/institutional-certification disclaimers, and assistant-support authorship boilerplate while preserving the complete mathematical review and all companion derivation PDFs intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory (Version 2.0) Independent computational review and complete derivation directory for Maria Smith's Smithian Fold Theory (SFT), preserving all exact rational recalculations, source-bound derivation volumes, and full machine evidence alongside subsequent zero-axiom Lean 4.35.0 formalization (SFTOE v1.0, DOI 10.5281/zenodo.25265019).",
       "tags": [
-        "essential oils",
-        "Meta-analysis",
-        "Antimicrobial efficacy"
+        "Smithian Fold Theory",
+        "forensic validation",
+        "exact arithmetic",
+        "proof provenance",
+        "AI-assisted scientific review",
+        "reproducibility"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Antimicrobial efficacy of essential oils in meat and seafood products: Data and R code for a multilevel meta-analysis",
-      "url": "https://zenodo.org/records/25539762"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "9132a3c06b605e2c978e280e",
-      "context_id": "8c1f909c21019ac5d490c6d7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.75,
-      "source": "zenodo",
-      "source_context_sha256": "d2490f33547885c4b14658f18c241f2ffbd8b49e8fd4357c2c1a4a1b8d9546fb",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "This repository contains the data, R scripts, statistical outputs, and supporting figures for the revised systematic review and multilevel meta-analysis entitled &ldquo;Antimicrobial efficacy of essential oils in meat and seafood products: A systematic review and multilevel meta-analysis accounting for dependent effects.&rdquo; The strict primary quantitative dataset comprises 708 treatment&ndash;control contrasts from 21 independent studies. Comparisons were selected to isolate the incremental antimicrobial effect of essential oils in meat and seafood matrices, with attention to matched comparators, formulation-related confounding, experimental replication, and sampling-variance reliability. The analysis uses multilevel random-effects meta-analysis with study-clustered CR2 robust inference. The repository includes the frozen dataset, supporting selection records, R scripts, validated statistical outputs, sensitivity analyses of shared-control sampling covariance, approximate prediction intervals, and study-level generalized least-squares information summaries. The files support transparency and reproducibility of the revised quantitative analysis. Analyses of figure-derived observations and other exploratory evidence should not be interpreted as part of the strict primary dataset unless explicitly identified.",
-      "tags": [
-        "essential oils",
-        "Meta-analysis",
-        "Antimicrobial efficacy"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Antimicrobial efficacy of essential oils in meat and seafood products: Data and R code for a multilevel meta-analysis",
-      "url": "https://zenodo.org/records/25539762"
+      "title": "GPT-6 Astra: A Comprehensive Independent Review of Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633416"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
