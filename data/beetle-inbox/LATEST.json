@@ -1,254 +1,17 @@
 {
-  "batch_id": "ce0916fcdd647aa9dcdf",
+  "batch_id": "1b69c22a276b2d82b75d",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "7fc6287d220b2b6f2a30016f",
-      "context_id": "50fbf03171f52a83a1f7d52a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.3333,
-      "source": "zenodo",
-      "source_context_sha256": "74d8a77e0f3aa78d9ab4ff1f1e01169dd7d0285c8e73a289f01c69e12e6eecb5",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values. An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz . This is a preprint. The computational checks do not constitute independent peer review.",
-      "tags": [
-        "Generalized Notation Notation",
-        "active inference",
-        "reproducibility",
-        "visualization",
-        "provenance",
-        "mutual information",
-        "missing data",
-        "expected free energy"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
-      "url": "https://zenodo.org/records/25644693"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "30e4fa8062be5e278fc9afc6",
-      "context_id": "b682b30d8ad76a87018af19c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "6683ada1ffb2e62cfdaff2bfb846e1ed9c49941db3048dba3b5fa69cd16f6bfa",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This dataset provides pixel-level and facility-level estimates of photovoltaic (PV) panel fractional cover in Japan, together with reference data and a Python script for statistical verification. PV panel fractional cover was estimated at a spatial resolution of 20 m by combining high-resolution aerial imagery, convolutional neural network (CNN)-based panel segmentation, and the Photovoltaic Spectral Index (PVSI) derived from Sentinel-2 observations. The resulting fractional-cover estimates were used to quantify the estimated area occupied by PV panels within mapped PV facility footprints. The dataset comprises three main components. Pixel-level model evaluation &mdash; Reference PV fractions and out-of-fold predictions from four regression models evaluated through ten-fold grouped cross-validation, covering 160,487 pixels across 2,886 sites in Japan. Facility-level external evaluation &mdash; Comparisons of original facility polygon areas, CNN-derived reference panel areas from aerial imagery, and Sentinel-2-based panel area estimates for 100 PV facilities. Nationwide estimation &mdash; Facility-level estimates of PV panel areas and fractional cover for Japanese PV facilities in the TZ-SAM inventory, based on Sentinel-2 observations acquired in 2024. The dataset includes all 8,163 facilities and their valid observation coverage. Of these, 8,149 facilities met the minimum valid coverage criterion of 95% and were included in the nationwide analysis. The archived data support independent verification of the principal statistical results and reconstruction of plots illustrating the following aspects of the study. Relationships between reference PV fractions and model predictions. Comparative performance of regression models and PVSI temporal aggregation approaches. Improvements in panel area estimation relative to original facility polygon areas. Differences in estimation accuracy across aerial photograph acquisition periods. Nationwide panel area estimates and latitudinal variations in PV fractional cover. The dataset may also support further research on solar energy inventories, land-use assessment, and the spatial characterization of photovoltaic installations. How to use Download all files into the same directory and run verify.py using Python 3 with NumPy, pandas, and PyArrow installed. python verify.py The script recalculates the principal statistical results and verifies their consistency with the reported values. Detailed variable definitions, calculation procedures, and information on the scope of reproducibility are provided in README.md . Data sources The PV facility inventory was derived from the TransitionZero Solar Asset Mapper (Q1 2024) , distributed under the CC BY-NC 4.0 license . High-resolution aerial photographs were obtained from the Geospatial Information Authority of Japan (GSI). Copernicus Sentinel-2 Level-2A surface reflectance data were accessed through the Microsoft Planetary Computer.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Photovoltaic panel fractional cover and panel area estimates for solar facilities in Japan using Sentinel-2 and aerial imagery",
-      "url": "https://zenodo.org/records/25645862"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "786e41d226915199181d96cd",
-      "context_id": "0286d29eac8be9e2f4c1d808",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "d345742f471170406db2344dfb7b277bd2c343aefff7ae2c051e8ab7ca0f8742",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This repository contains 50 aggregate result CSV files and two plotting scripts accompanying a study of loss- and seed-associated predictive disagreement in multi-label emotion classification. The study comprises 75 archived Transformer classifier runs and frozen cross-corpus evaluation of 12 source-replayed RoBERTa-large checkpoints on BRIGHTER across five harmonized emotion labels. The materials support result inspection and figure reconstruction, rather than independent training or inference replication. No raw texts, individual predictions, or model checkpoints are distributed. Aggregate data are licensed under CC BY 4.0 and the plotting code under MIT.",
-      "tags": [
-        "Multi-label emotion classification",
-        "Predictive disagreement",
-        "GoEmotions",
-        "BRIGHTER",
-        "Thresholds",
-        "RoBERTa",
-        "Reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Aggregate analysis tables and figure reconstruction code for Loss- and seed-associated predictive disagreement in multi-label emotion classification: representation geometry, score ordering, and cross-dataset validation",
-      "url": "https://zenodo.org/records/25587866"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fe3235681550b5cfd7e9c3f8",
-      "context_id": "6610fab2a5de003ff81679f1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "representation learning",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "arxiv",
-      "source_context_sha256": "e70ba1c5d380ec0e70737073940d4dda0a14879c8a3aa827f199b538f19fb039",
-      "source_published": "2026-12-24T15:47:29Z",
-      "source_updated": "2026-12-24T15:47:29Z",
-      "summary": "Latent world models have emerged as a compelling approach to learning environment dynamics through reward-free representation learning. However, their latent dynamics often remain entangled and geometrically unstructured, limiting their interpretability and utility for downstream planning. In this paper, we introduce Spatial World Model (SWM), a framework for learning spatially structured latent dynamics. SWM structures the latent space through two complementary geometric properties: orthogonality and directional ordering. Orthogonality enforces mutually orthogonal latent directions, while directional ordering arranges each latent-transition projection according to its corresponding state-transition component. These properties yield a spatially structured latent space that reflects the spatial organization of the environment. Building on this structure, we construct a goal-directed latent heuristic by projecting the current-to-goal latent displacement onto the learned directions. We incorporate this heuristic into Spatial-Aware Latent Planning (SLP), which guides search over a latent roadmap and composes local world-model predictions into long-horizon plans. Experiments on OGBench PointMaze validate the spatial structure learned by SWM and show that SLP outperforms comparison methods at larger goal offsets and longer execution horizons.",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
-      "url": "https://arxiv.org/abs/2612.41156v1"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "b1c1e6129e40321fc33ec8ae",
-      "context_id": "09f3ff5fc043318071e7251f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "1f0f8dff383942306f921ac9bee4f796163364c94423c6b8f218fdfd472ae17d",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Version 4.0.0 (BIG3 Gold-Master Release) supersedes v3.0.0 ( 10.5281/zenodo.25584711 , concept 10.5281/zenodo.24638319 ) with complete closure of Layer-1 (Codex CLI + Claude CLI) and Layer-2 Web Frontier 6B (ChatGPT 6.3 Astra Pro + Claude Opus 5.5 Max + Gemini Carbon) audits, unanimous 2-family final Delta CLI sign-off ( PASS_GO_ZENODO ), byte-identical outer/inner unified PDF, zero Lean-washing ( 0 .lean files explicitly declared), and full offline replay verification. D1-Safe Two-Prime Line Discriminants &amp; Five-Line Irreducibility (Unconditional Tier 1): Replaces v3's leading-coefficient zero injection (which fired 4 times on N=25 and L=0 ) with disc_b_modp_safe skipping a_5(x)=0 nodes, verified with a built-in unit test on t*b^5+b^4+1 ( disc_b(0)=256 ) and across two independent primes ( 1,000,003 and 1,000,033 ): r_p = 112 ( N=L+4, N=L+1 , d &lt;= 11 ), r_p = 88 ( L=0 , d &lt;= 8 ), r_p = 52 ( N=25 , d &lt;= 5 ), plus the Axis-4 singular-point exception line N=L+19 through (6,25) giving r_p = 84 ( d &lt;= 8 ). Adds live mod- 101 degree-5 irreducibility witnesses on L=0 ( H(0,3,b) ), N=25 ( H(1,25,b) ), and N=L+19 ( H(1,20,b) ) alongside mod- 73 / 1009 witnesses, closing S_5 monodromy across all five lines. Honest Conditional Classification &amp; Exact Certificates: Clearly separates unconditional Tier-1 r_p bounds from conditional S_5 quotient genera (55, 61, 184, 179) and g=61 =&gt; d &lt;= 12 (imported from v1 Thm. 4.1 ramification data (112, 7, 2) , explicitly noting (112, 7, 1 five-cycle) gives the same four genera). Presents Proposition 1 accurately as Vojta (1992) Cor. 0.3 with height-inequality proof sketch attributed to Thm. 0.1. Adds a recursive Pratt/Lucas primality certificate for ell = 10^18 + 177 , exact FLINT disc_b(Psi(100000+x, b)) ( 265/265 negative coeffs), outward-rounded R in [63.2196, 68.6264] , and explicit non_certifying_diagnostic_sampling labels. Citation, Provenance &amp; BIG3 Reproducibility: Repairs 5 v3 bibliography metadata defects (incl. Frey1994 DOI 10.1007/BF02758637 ) and eliminates the `[10]` vs `[6]` companion index mismatch (`18/18` API-verified citations, `0` retracted). Deterministic ZIP ( 18 files + pure-LF SHA256SUMS.txt ) with claims.yaml , 11-entry hash-chained audit_log.jsonl recording final file digests and all 3 Web Frontier 6B sessions, assert-free offline replay under NO_NETWORK=1 python -B -O (exit 0 ), 13/13 Class I-III hostile mutation matrix PASS, 0 privacy hits (incl. all-generation decompressed PDF streams), and byte-identical outer/inner 6-page PDF.",
-      "tags": [
-        "Diophantine geometry",
-        "irrationality measures",
-        "quintic cover",
-        "Vojta conjecture",
-        "Faltings theorem",
-        "Pratt primality certificate",
-        "reproducible mathematics"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Rational Weights with a Real First Saddle Correction: A Quintic Cover and a Curve of Genus 4 (v4.0.0: BIG3 Gold-Master Audit, D1-Safe Two-Prime Discriminants, Five-Line Irreducibility & Vojta Attribution Closure)",
-      "url": "https://zenodo.org/records/25643494"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "494bdadc0a794e4bb85d8a25",
-      "context_id": "4e53235696521120efe8f9a5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0,
-      "source": "zenodo",
-      "source_context_sha256": "6c65fc1148aaba6e39557e51d20d88df7d50bd2508c7be3cc7fe856508170a53",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
-      "tags": [
-        "Smithian Fold Theory",
-        "Physics dependency census",
-        "empirical reconciliation",
-        "Grand Lock",
-        "adverse evidence",
-        "source provenance",
-        "Lean formal verification",
-        "generator reconstruction"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "An auditable dependency and empirical census of SFT physics",
-      "url": "https://zenodo.org/records/25640752"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "e81467d4d576527e98400057",
-      "context_id": "e63bc91916895e9e476162f1",
+      "context_id": "9e3cb44e66a3a18ee1fb8153",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -265,7 +28,7 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.9583,
       "source": "zenodo",
-      "source_context_sha256": "92a9b032adad088c230f1b0e2f379c296487808b4f6f6809757a793422ae47da",
+      "source_context_sha256": "abe8469dc1997f5dcd44dd75159695b107924f365fcb9760346f1dc93c755873",
       "source_published": "2026-12-25",
       "source_updated": "",
       "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.24341456 (Version 1.0). Source context: OpenAI Codex Nov 18 standalone release cohort — full Pass 2 semantic &amp; Lean 4 audit (25 December 2026) confirmed zero AI-injected hedges or unauthorized authorship overrides. Corrections applied: Full-text Pass 2 semantic and Lean 4 cross-referenced audit completed 25 December 2026 (Version 2.0, superseding 10.5281/zenodo.24341456 v1.0). Cover-to-cover inspection verified zero AI-injected hedges, caveats, or unauthorized authorship overrides anywhere in the manuscript body. This edition adds permanent Page 1 and Zenodo audit transparency. All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. Total verified compiler relations and exact correctness across finite serial chains. Maria Smith derives complete source-to-target coverage, observation-preserving execution certificates, serial composition through explicit intermediate interfaces, and exact input-support extension. A worked three-program chain preserves rational results while retaining every execution event and separate resource ledger. The companion canonical Fold basis construction proves unique names, unique inversion, complete branch provenance and reconstruction. Includes complete 256- and 1,024-candidate classifications, 283 empty-axiom audited definitions and theorems, pinned V3/V4 sources and portable reproduction. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
@@ -284,13 +47,13 @@
       "url": "https://zenodo.org/records/25640742"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f1aaf512feb2672f8bf2fe7d",
-      "context_id": "e4e74542166d7619408a400d",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "3bca8f29cd451b527b7bd736",
+      "context_id": "55f51d9c23225c1c66423d39",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -300,38 +63,39 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "memory",
-        "representation"
+        "bidirectional",
+        "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.125,
+      "score": 5.8333,
       "source": "zenodo",
-      "source_context_sha256": "47b143ded3e55639c863247861a53178875de2aacfad47410589206e32b9d6b7",
-      "source_published": "2026-12-26",
+      "source_context_sha256": "3bdf267dac4d335111f76b6b71b4d8ac0bf859bf7a4f8033f40d6cd16c453af6",
+      "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "We consider the nearest-neighbor ferromagnetic Ising model on ℤ^d (d ≥ 2) at inverse temperature β &gt; 0 and external magnetic field h ≠ 0, and study its directional inverse correlation length τ(β, h; s) = −lim (1/n) log ⟨σ₀; σ(⌊ns⌋)⟩ (as n → ∞) for s ∈ S^(d−1). We prove that (β, h, s) ↦ τ(β, h; s) is jointly real analytic on {(β, h) ∈ (0, ∞) × ℝ : h ≠ 0} × S^(d−1), at all temperatures below, at, and above the critical point. As a consequence, for every β &gt; 0 and every direction s ∈ S^(d−1), the function h ↦ τ(β, h; s) is strictly increasing on (0, ∞). This answers the nonzero-field part of the first open problem in the survey of Ott and Velenik. The proof is short and avoids complexifying the transfer or Ruelle operator: it combines a complex-coupling Lee–Yang zero-free region with the two-constants theorem to control the pair function for complex (β, h), a fixed-cone cluster-weight comparison building on Ott's Ornstein–Zernike renewal theorem and Ott–Velenik memory percolation to continue the reciprocal Fourier–Laplace transform 1/Ĝ(β, h; ξ) uniformly in real (β, h), and an elementary cross lemma in several complex variables to pass from real to complex parameters. Lean 4 source: https://github.com/david44hello/paper_lattice-ising-analytic-correlation-length/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "summary": "Does changing a natural-language prerequisite reverse an unmodified instruction-tuned model's decision to end its turn before it answers? This preregistration specifies 25,654 generations from google/gemma-4-31B-it across 127 message pairs, with thinking enabled and disabled. The four modules examine semantic embodiment, prerequisite reassignment, the Hebrew SHIN DOT, and Door and Key with a matched Arabic book probe. Instruction languages are English, Spanish, Russian, Japanese and Simplified Chinese. The primary English comparison holds each user input fixed. Both mismatches must select the assistant turn terminator as the sole generated token (ID 106). Both matches and both controls without a rule must yield visible answers. The study measures the termination margin, sampled termination rates and exact output bytes separately. Bidirectional activation transfers test 60 residual locations and 1,920 attention heads at the first generated position and after a generated thought closes. The latter comparisons include identical token histories under different rules. Counterbalanced English assignments place both possible prerequisites in each system message. A single selector token determines which word governs. The study tests transfer at independently selected sites in both listing orders. The archive contains exact messages and encodings, 9 forecasts, frozen schedules, collection and analysis code, offline verification tools and SHA-256 checksums. GitHub preregistration release · Source at the registered commit Archive SHA-256 77cce53300f17140fb00cbb6d5b7ff94d6c6c20ab4f906cf688d1813755cf414",
       "tags": [
-        "Ising model",
-        "inverse correlation length",
-        "real analyticity",
-        "Ornstein-Zernike theory",
-        "Lee-Yang theorem",
-        "random-current representation"
+        "binding condition",
+        "turn termination",
+        "Gemma 4",
+        "preregistration",
+        "activation patching",
+        "mechanistic interpretability",
+        "multilingual language models",
+        "Semantic Void"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Any Nonzero Magnetic Field Makes the Lattice Ising Inverse Correlation Length Jointly Real Analytic Across All Temperatures",
-      "url": "https://zenodo.org/records/25645429"
+      "title": "Natural-Language Binding Conditions and Native Turn Termination in Gemma 4 31B",
+      "url": "https://zenodo.org/records/25646007"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "07de5ab9deeeecb1c78c15e1",
-      "context_id": "fadeae9f60917b6fb6a2e81b",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f966ba1d8fc05d504d67c856",
+      "context_id": "ed1a60f72c247843b8d540ea",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -341,14 +105,220 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
-        "representation"
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
+      "score": 4.5833,
       "source": "zenodo",
-      "source_context_sha256": "61ecf6e2f7bf6d2e1024d28ecfa519c8f113a8e6b0a5a40886901da9f676ffb6",
+      "source_context_sha256": "bc9520ad36537aba4d30e72c227361c37325a945767bd69e945f78f0976605b8",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "No single lossless compression method produces the smallest file for every input. This study evaluates selectors for gzip, bzip2, LZMA and Zstandard that use file type, file size and byte-level features, on 760 files across eight categories with five-fold cross-validation grouped by source file. The Random Forest achieved 72.0% accuracy and a macro F1-score of 0.736, with an average per-file extra size of 3.34% and an aggregate extra size of 2.09% over the smallest output. It was not the strongest learner: Histogram Gradient Boosting reached 78.8% accuracy and 0.791 macro F1 with the lowest aggregate extra size (0.62%), and a depth-4 Decision Tree had the lowest average per-file extra size (0.70%). The Random Forest failed on the log category (0% accuracy), whose 40 files come from a single source. In the speed-aware experiment, no tested weight met a five-times total-compression-time limit; at a weight of 0.1 the total-time slowdown was 8.0 times. The selector is provided as command-line and Streamlit tools with lossless reconstruction checks.",
+      "tags": [
+        "lossless data compression",
+        "algorithm selection",
+        "Random Forest",
+        "machine learning",
+        "byte entropy",
+        "grouped cross-validation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Smart Compression Algorithm Selector",
+      "url": "https://zenodo.org/records/25657347"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "30e4fa8062be5e278fc9afc6",
+      "context_id": "cab8dd858ecde6735c218150",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "e51915dd835cd365cbb23f98d25bcbe22b1807dc292ace4e96d200ba9e800797",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "This dataset provides pixel-level and facility-level estimates of photovoltaic (PV) panel fractional cover in Japan, together with reference data and a Python script for statistical verification. PV panel fractional cover was estimated at a spatial resolution of 20 m by combining high-resolution aerial imagery, convolutional neural network (CNN)-based panel segmentation, and the Photovoltaic Spectral Index (PVSI) derived from Sentinel-2 observations. The resulting fractional-cover estimates were used to quantify the estimated area occupied by PV panels within mapped PV facility footprints. The dataset comprises three main components. Pixel-level model evaluation &mdash; Reference PV fractions and out-of-fold predictions from four regression models evaluated through ten-fold grouped cross-validation, covering 160,487 pixels across 2,886 sites in Japan. Facility-level external evaluation &mdash; Comparisons of original facility polygon areas, CNN-derived reference panel areas from aerial imagery, and Sentinel-2-based panel area estimates for 100 PV facilities. Nationwide estimation &mdash; Facility-level estimates of PV panel areas and fractional cover for Japanese PV facilities in the TZ-SAM inventory, based on Sentinel-2 observations acquired in 2024. The dataset includes all 8,163 facilities and their valid observation coverage. Of these, 8,149 facilities met the minimum valid coverage criterion of 95% and were included in the nationwide analysis. The archived data support independent verification of the principal statistical results and reconstruction of plots illustrating the following aspects of the study. Relationships between reference PV fractions and model predictions. Comparative performance of regression models and PVSI temporal aggregation approaches. Improvements in panel area estimation relative to original facility polygon areas. Differences in estimation accuracy across aerial photograph acquisition periods. Nationwide panel area estimates and latitudinal variations in PV fractional cover. The dataset may also support further research on solar energy inventories, land-use assessment, and the spatial characterization of photovoltaic installations. How to use Download all files into the same directory and run verify.py using Python 3 with NumPy, pandas, and PyArrow installed. python verify.py The script recalculates the principal statistical results and verifies their consistency with the reported values. Detailed variable definitions, calculation procedures, and information on the scope of reproducibility are provided in README.md . Data sources The PV facility inventory was derived from the TransitionZero Solar Asset Mapper (Q1 2024) , distributed under the CC BY-NC 4.0 license . High-resolution aerial photographs were obtained from the Geospatial Information Authority of Japan (GSI). Copernicus Sentinel-2 Level-2A surface reflectance data were accessed through the Microsoft Planetary Computer.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Photovoltaic panel fractional cover and panel area estimates for solar facilities in Japan using Sentinel-2 and aerial imagery",
+      "url": "https://zenodo.org/records/25645862"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "36102b3b22080fedccca070f",
+      "context_id": "bf3202a1f6eb83db291acb3d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "5d6586a3c17d0d98725f8035dafe49bba715f632c5dfa4893360ee1dcd0516ec",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "In situ lake monitoring is indispensable but costly, and fixed networks may inefficiently represent spatially heterogeneous water-quality fields. We develop an Earth observation-informed framework that jointly learns monitoring-network size and station location from 274 monthly satellite-derived chlorophyll-a (Chl-a) rasters for Lake Taihu, China (2000&ndash;2022). Data are partitioned chronologically into design/model-development (2000&ndash;2016), validation (2017&ndash;2019), and independent temporal test (2020&ndash;2022) periods, with the spatial analysis mask defined from design-period data only. A spatiotemporal encoder and deep-kernel Gaussian process combine long-term behavioral similarity with geographic distance, while differentiable site-selection variables optimize reconstruction error, posterior uncertainty, station cost, and gate binarization. The archived benchmark realization used for detailed benchmarking yielded 21- and 26-station cost-saving and balanced exemplars, but robustness analysis showed that the repeatedly selected pattern is an operating region rather than a unique station count. Across five end-to-end seeds, 9 of 10 rule-selected operating points fell between 19 and 26 stations. When spatial design was held fixed, mean pairwise exact station-set Jaccard increased to 0.571 for the marginal rule and 0.538 for the geometric rule. Under moderate objective-weight perturbations, the geometric criterion remained within 19&ndash;26 stations in 6 of 7 cases. The representative 26-station configuration reduced independent-test RMSE by 14.0% relative to the existing 24-station network. Ordinary-kriging comparisons confirmed spatial value in the learned locations, while K-means remained a competitive fixed-budget benchmark. The framework therefore supports management selection from a recurrently selected accuracy&ndash;cost region rather than a single purported optimum.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Earth Observation-Informed Joint Optimization of Lake Monitoring-Network Size and Location",
+      "url": "https://zenodo.org/records/25645441"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "64c50cab8b57c1ac9ddfad16",
+      "context_id": "b2747e09af8761b1a391b36b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "22b4bd6cb1e7ccb820863d7fe20cf86f63803e46edd421a900758f6648e3f00c",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "We study consequences of spatial decomposition of low-energy states in the ordered three-dimensional nearest-neighbor Ising model. Below twice the gap, bounded regions detect all directions in a spectral subspace independently of the spacings between masses. This gives analytic particle branches at positive scaled field and convergence of the low lattice bands. At zero and positive scaled field we prove an Ornstein–Zernike formula in cones about the coordinate axes. At large scaled field we relate the gap and spin residue to the critical magnetic theory, including derivatives. Below three times the gap we prove local finiteness of particle masses, with locally uniform bounds through crossings of two-body thresholds. We assume the cited scaling, localization and reconstruction results and their stated hypotheses. Taking those inputs as established, the conclusions apply in the model regimes stated in the paper with no additional assumptions on the Ising model. Author contribution and use of generative AI. The author selected the research directions and organized the investigation and its AI-assisted checks. OpenAI&#x27;s ChatGPT and Codex systems contributed substantially to the formulation of the problems, mathematical exploration and proof development, searches for relevant literature and possible counterexamples, and manuscript drafting and editing. The author is responsible for the contents of this manuscript. This assistance extended across all sections.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Local observations and the low-energy spectrum of the ordered three-dimensional Ising model",
+      "url": "https://zenodo.org/records/25646184"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "da3cfe38fbd7ae417c1e0f20",
+      "context_id": "56a99fa79dbabe281ea7849e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "b85f66aeb5e6d8fe069a5ac311654280ce6d7dd922969b68922fb39706c988a4",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "This repository contains the source code for Deep-Prior Interpolation (DPI), a self-supervised framework for high-resolution sea surface height reconstruction from multi-mission nadir altimetry and Surface Water and Ocean Topography (SWOT) KaRIn observations. DPI optimizes a spatiotemporal neural representation directly against satellite observations without requiring labeled reference fields, offline pretraining, or prescribed background covariance models. The framework incorporates a gradient-consistency loss to preserve spatial gradients observed by SWOT and a leave-one-out top-K ensemble (LOO-TKE) strategy to mitigate overfitting. The repository includes the implementation of DPI, an optimal interpolation (OI) baseline, and scripts for data preprocessing, reconstruction, quantitative evaluation, and visualization in observing system simulation experiments (OSSEs) and observing system experiments (OSEs). Instructions for installing dependencies, preparing input data, and running the experiments are provided in the README file.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Deep-Prior Interpolation Improves the Accuracy of Sea Surface Height Maps with SWOT and Conventional Altimetry",
+      "url": "https://zenodo.org/records/25642549"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "dc8e6fb757a093ad23a5d31a",
+      "context_id": "55f4e33c182c5afe622ada98",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "788a7e51e56b4d374ce4a98cc6431c91305ef4d9d614df909cdd6c574b5da4c6",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
+      "tags": [
+        "KP26",
+        "compression",
+        "preservation",
+        "verification",
+        "reproducibility",
+        "Merkle tree",
+        "SHA-256"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
+      "url": "https://zenodo.org/records/25660261"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "07de5ab9deeeecb1c78c15e1",
+      "context_id": "5087e1b4285dd101e0fd9ae3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "206aca6be59dde1e08b0028da73ba4c8915e8355d95983f1c5d951c65f0e324d",
       "source_published": "2026-12-21",
       "source_updated": "",
       "summary": "Online garment selection is challenging because customers cannot physically assess how clothing corresponds to their body dimensions. This study presents a research framework that combines multi-view three-dimensional (3D) human avatar generation with geometry-based regional garment-fit analysis. Personalized body representations are reconstructed from front, side, and back photographs using the existing Part Attention Regressor (PARE) and Skinned Multi-Person Linear (SMPL) body model. Shape estimates from the individual views are combined to produce a single avatar representation. The generated mesh is scaled using the participant-provided height, and size-specific garment meshes are geometrically aligned with the avatar using bounding-box measurements and anatomical reference points. Regional fit is examined from the aligned body and garment geometry. The study evaluates avatar circumference estimates against manual tape measurements and reports qualitative garment-alignment observations and a preliminary fit classification evaluation. Results from nine participants produce a pooled circumference mean absolute error of 2.51 cm across 27 comparisons. The findings provide preliminary evidence for combining multi-view body reconstruction and geometric garment-fit assessment within a virtual try-on framework.",
@@ -365,13 +335,13 @@
       "url": "https://zenodo.org/records/25657835"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "786e41d226915199181d96cd",
-      "context_id": "a91943670ac79bbca6552066",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "494bdadc0a794e4bb85d8a25",
+      "context_id": "0e9b5cbe9473d924dd6a0e5a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -381,14 +351,54 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
-        "representation"
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
+      "score": 4.5833,
       "source": "zenodo",
-      "source_context_sha256": "704175c31407678dcddb535dea06e6669f3a774027a77dbecd270dd861db6564",
+      "source_context_sha256": "7b6828dd46e20b1774149eaefc4ffdcc455c864b70cdf21773d7828fa44a54b9",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
+      "tags": [
+        "Smithian Fold Theory",
+        "Physics dependency census",
+        "empirical reconciliation",
+        "Grand Lock",
+        "adverse evidence",
+        "source provenance",
+        "Lean formal verification",
+        "generator reconstruction"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "An auditable dependency and empirical census of SFT physics",
+      "url": "https://zenodo.org/records/25640752"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "786e41d226915199181d96cd",
+      "context_id": "04a4a11c174e970ba348610b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "69e27c98a9c054fa3c741e35b95c51248572799aedce0101b3ce624560e63f4d",
       "source_published": "2026-12-26",
       "source_updated": "",
       "summary": "This repository contains 50 aggregate result CSV files and two plotting scripts accompanying a study of loss- and seed-associated predictive disagreement in multi-label emotion classification. The study comprises 75 archived Transformer classifier runs and frozen cross-corpus evaluation of 12 source-replayed RoBERTa-large checkpoints on BRIGHTER across five harmonized emotion labels. The materials support result inspection and figure reconstruction, rather than independent training or inference replication. No raw texts, individual predictions, or model checkpoints are distributed. Aggregate data are licensed under CC BY 4.0 and the plotting code under MIT.",
@@ -406,13 +416,13 @@
       "url": "https://zenodo.org/records/25587866"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "da3cfe38fbd7ae417c1e0f20",
-      "context_id": "89033f24fdd7acb76e3941be",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "9abf89cc3d87fe4277a3485f",
+      "context_id": "92aad46e44360389a17d756d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -422,30 +432,43 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
-        "representation"
+        "multi-agent"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
+      "score": 4.4583,
       "source": "zenodo",
-      "source_context_sha256": "ec974dde711051c331f5d4d9e82ff375641ea6cacef2d3490e49b3dcc435d75f",
-      "source_published": "2026-12-25",
+      "source_context_sha256": "d896034a960b749ebc1cf002c919bd69a70603d912ea7632192acee4ec917f2f",
+      "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "This repository contains the source code for Deep-Prior Interpolation (DPI), a self-supervised framework for high-resolution sea surface height reconstruction from multi-mission nadir altimetry and Surface Water and Ocean Topography (SWOT) KaRIn observations. DPI optimizes a spatiotemporal neural representation directly against satellite observations without requiring labeled reference fields, offline pretraining, or prescribed background covariance models. The framework incorporates a gradient-consistency loss to preserve spatial gradients observed by SWOT and a leave-one-out top-K ensemble (LOO-TKE) strategy to mitigate overfitting. The repository includes the implementation of DPI, an optimal interpolation (OI) baseline, and scripts for data preprocessing, reconstruction, quantitative evaluation, and visualization in observing system simulation experiments (OSSEs) and observing system experiments (OSEs). Instructions for installing dependencies, preparing input data, and running the experiments are provided in the README file.",
-      "tags": [],
+      "summary": "Formal open standard and defensive prior-art specification for AWP (OADS-014, Agent World Protocol), defining a vendor-neutral Transactional World Blackboard for multi-agent coordination alongside MCP and A2A. Specifies four ACID entity primitives (BELIEF, CLAIM, TASK_LEASE, ARTIFACT), strictly monotonic fencing epochs with crash-safe Copy-on-Write branch checkpoint handoff, a two-stage zero-LLM write-time CONTRADICTS detector combining structural rules with PQ-HNSW similarity inside COMMIT, 3-way semantic world merge, and cognitive reactive triggers (SEMANTIC_DRIFT) waking agents over A2A/MCP. Covers both drop-in wire brokering (planned reference broker) (awp-broker) targeting PostgreSQL (v0.1 wire prototype, with MySQL and Oracle adapters planned) and single-container native execution across HeliosDB-Nano, HeliosDB-Lite, and HeliosDB-Full. Explicitly separates verified shipped baseline metrics (HeliosDB-Nano (v5.5.0 line; v5.2.1-v5.3.1 baselines) and HeliosProxy (v3.4.0 line; v3.1.0+ WASM/replay baseline)) from the newly disclosed v0.1.0 open standard. Disclosure: AI-assisted drafting and formatting tools were used during preparation of this specification and preprint; all technical designs, claims, and architectural decisions were authored, reviewed, and verified by the human author.",
+      "tags": [
+        "AWP",
+        "Agent World Protocol",
+        "OADS-014",
+        "transactional blackboard",
+        "multi-agent coordination",
+        "semantic conflict detection",
+        "fenced task leases",
+        "cognitive reactive triggers",
+        "SEMANTIC_DRIFT",
+        "Open Agent-Data Standards",
+        "defensive prior art",
+        "HeliosDB",
+        "Dimen Sigon OÜ"
+      ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Deep-Prior Interpolation Improves the Accuracy of Sea Surface Height Maps with SWOT and Conventional Altimetry",
-      "url": "https://zenodo.org/records/25642549"
+      "title": "AWP (OADS-014): Agent World Protocol — Transactional Blackboard, Write-Time Semantic Conflict Detection, and Cognitive Reactive Triggers for Multi-Agent Coordination",
+      "url": "https://zenodo.org/records/25658182"
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "791ac23ec3ec64c3551558d5",
-      "context_id": "8c3d1f03c11d1d0700367525",
+      "candidate_id": "abfa49896f5abc64702ac0c1",
+      "context_id": "537d8de4958388530a1776c0",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -455,28 +478,31 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "audit trail",
-        "provenance"
+        "failure",
+        "provenance",
+        "reproducibility"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.875,
+      "score": 13.3333,
       "source": "zenodo",
-      "source_context_sha256": "2c0ee430e3413780788a24a1af413f9cd3466350d37ba4657c7d241ce16b92cd",
-      "source_published": "2026-12-21",
+      "source_context_sha256": "0a95f5b73b7d89f9139705930b95cebfd99a89da7f6094445742e80f70662dcb",
+      "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "Autonomous agents built on large language models (LLMs) read untrusted content (web pages, emails, documents, tool outputs) and then act through privileged tools such as email, file systems, payments and code execution. This collapses the separation between data and instructions and creates a systemic confused-deputy problem: an attacker who controls any text the agent reads may steer it to exercise the user's authority. Current defences (input filtering, instruction hierarchies, model-level hardening) are probabilistic and degrade under adaptive attack. We propose PACT (Provenance-Attenuated Capability Tokens), an architecture-level defence that enforces security outside the model. PACT combines five mechanisms: (1) signed provenance labels on every context segment; (2) a conservative taint-propagation rule refined by typed quarantined extraction; (3) capability tokens whose effective scope is attenuated as a function of accumulated taint, together with a formally defined session taint budget, replacing the binary allow/deny decisions of prior work with a graded response; (4) a user-signed intent commitment that bounds the action space for the session; and (5) declassification gates backed by a hash-chained audit trail. We formalise a noninterference-style property, give a proof sketch under explicit assumptions, compare PACT with the closest architectural defence (CaMeL), and describe a reproducible evaluation protocol, including an over-tainting metric, based on agent-security benchmarks. PACT shifts agent security from \"make the model resist manipulation\" to \"make manipulation unable to reach dangerous sinks.\" Limitations are stated candidly.",
+      "summary": "The KP26 Method is the shared blueprint used across the public KP26 Research Lab repositories to make AI and computational work checkable by anyone: freeze and register the plan first, derive all randomness from one master seed, fingerprint every file with SHA-256, let code write every reported number, prove the pipeline on known answers first, and report everything including failures. This release holds the method text, a seed standard, a 20-item checklist, a guide for applying the method to any kind of project, and kp26kit, a dependency-free Python reference toolkit. Licence: code AGPL-3.0-only, or a commercial licence from KP26 Research Lab (see COMMERCIAL.md). Method documents: CC BY-NC-ND 4.0, or a commercial licence from KP26 Research Lab. KP26 Research Lab is the author's personal research name (independent; not a registered company). Conducted independently; not an official Brunel University London project. Use of AI assistance: an AI assistant (Claude, by Anthropic) helped write and test the code and draft documents under the author's direction; the method and every key decision are the author's, who takes full responsibility for the work.",
       "tags": [
-        "LLM agents",
-        "prompt injection",
-        "information-flow control",
-        "capability security",
-        "confused deputy",
-        "provenance"
+        "reproducibility",
+        "preregistration",
+        "open science",
+        "research software",
+        "provenance",
+        "random seeds",
+        "SHA-256",
+        "Merkle root"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Provenance-Attenuated Capability Tokens for Securing Autonomous LLM Agents Against Indirect Prompt Injection",
-      "url": "https://zenodo.org/records/25657074"
+      "title": "The KP26 Method: a blueprint for checkable AI and computational research, with the kp26kit toolkit",
+      "url": "https://zenodo.org/records/25659992"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -518,49 +544,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "ArcSpec-MRL (Mean Resultant Length): Boundary-Extended Circular First-Moment Conservation, Single-Threaded Streaming Benchmark, and Retrospective Cached-Indicator Audit (v4.0.0)",
       "url": "https://zenodo.org/records/25643759"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "494bdadc0a794e4bb85d8a25",
-      "context_id": "2e96205769d4509dccec9905",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "limitation",
-        "provenance"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.125,
-      "source": "zenodo",
-      "source_context_sha256": "90743069e59b038ec4d5d06a825b3b3c677b8e9d8b6ebf7b37e8eb07054b5cae",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
-      "tags": [
-        "Smithian Fold Theory",
-        "Physics dependency census",
-        "empirical reconciliation",
-        "Grand Lock",
-        "adverse evidence",
-        "source provenance",
-        "Lean formal verification",
-        "generator reconstruction"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "An auditable dependency and empirical census of SFT physics",
-      "url": "https://zenodo.org/records/25640752"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -961,111 +944,6 @@
       "url": "https://arxiv.org/abs/2612.41447v1"
     },
     {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "8bd4bbc0f046b099307621a8",
-      "context_id": "82a284becdf101ccee42b277",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "control",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 17.4583,
-      "source": "zenodo",
-      "source_context_sha256": "fed502af61e698cc4a4db3e455c8086ee0fb98472232be3d67e2e1ece73a1b38",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Data for the paper \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\" . The paper opens the LLM variation operator of an LLM-driven automated algorithm design loop (LLaMEA, run with the BLADE benchmark toolbox) with tools from mechanistic interpretability: linear probes and sparse autoencoders read its residual stream, counterfactual prompts and attribution graphs show what it uses from the prompt, and activation steering controls its exploration from the inside. The experiments use Qwen3-8B, with replications on Qwen3-14B and Gemma-3-12B, on MA-BBOB, three BBOB functions in 20-D and a photonics design problem (mini-Bragg). This record holds the raw and processed data behind every number, table and figure of the paper: the logs of more than 100,000 generated algorithms (code, fitness, errors, traced search behaviour, all LLM prompts and responses), the labels and tables derived from them, and the residual-stream activations and SAE codes the probes are trained on. The code (experiment and analysis scripts, the instrumented BLADE fork, the test plans and the small result files) is in the anonymised repository linked from the paper. Files blade-mi-results.zip (0.25 GB): a README with the full description of layout and formats, FILES.txt (every file of the results and the two activation zips with its size), all run logs, labels and processed tables, without activation arrays. blade-mi-activations-exp01.zip (19.8 GB): residual-stream activations of every generated algorithm in the probing campaigns (Sec. 4.1, 4.2). blade-mi-activations-exp03-05.zip (4.4 GB): SAE codes (Sec. 4.3), activations of the contrastive corpus and the transfer screens (Sec. 6), and per-query activations of the in-loop Bragg pre-screen (Sec. 4.2). blade-mi-followup.zip (1.3 GB): reader controls of the crash probe (activations of the code read alone, code prefixes and the model asked directly; Sec. 4.1), ranked multi-parent counterfactuals (Sec. 5) and the validation of the regex concept labels against an LLM judge with their result tables. blade-mi-update.zip (0.09 GB): steered LLaMEA campaigns run afterwards, with run logs and result tables: the closed loop on Qwen3-14B (MA-BBOB, 200 evaluations, 24 seeds), temperature 1.1 without steering on the three BBOB functions, and 38 further seeds of the steered loop on Bragg (Sec. 6, App.). Its README_update.md lists the campaigns and the scripts that analyse them. SHA256SUMS : checksums of the five zips. Usage All paths inside the zips are relative to the root of the code repository. Clone the repository, check the downloads with sha256sum -c SHA256SUMS and unzip the archives in its root ( unzip blade-mi-results.zip -x README.md FILES.txt , then the two activation zips, blade-mi-review-followup.zip and blade-mi-update.zip ). This fills experiments/mi/&lt;experiment&gt;/data/{raw,processed}/&lt;campaign&gt;/ , the layout every script expects. Analyses that only need logs and tables run with blade-mi-results.zip and blade-mi-update.zip alone. Contents by experiment exp01_probing (Sec. 4.1, 4.2, App. A): LLaMEA runs on MA-BBOB with activations recorded for every LLM query; probe training data for three models and the pre-screen tests (36 seeds, with and without the pre-screen). exp02_feedback_attribution (Sec. 5): counterfactual rewrites of the parent's feedback for three models, with prompts, span attributions and attribution graphs. exp03_concept_features (Sec. 4.3): SAE codes (Qwen-Scope, k = 100, layers 9, 15, 21, 27) and concept labels of every algorithm of the Qwen3-8B probing campaigns. exp05_steering (Sec. 6): single-generation steering screens, the labelled corpus and contrastive directions (including the exploration dial), transfer screens on BBOB and Bragg, and the steered LLaMEA runs on MA-BBOB (up to 200 evaluations, including the confirmation runs on new seeds and the closed loop on Qwen3-14B), BBOB 20-D (including a temperature 1.1 baseline) and Bragg, and th",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Data for \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\"",
-      "url": "https://zenodo.org/records/25640164"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "8bd4bbc0f046b099307621a8",
-      "context_id": "169d813139c4895a57cd302f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "control",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 17.4583,
-      "source": "zenodo",
-      "source_context_sha256": "a07377bc4c3e229cb99239e8e97a191cfa2db0bfe96a9105469124f873df3fa7",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Data for the paper \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\" . The paper opens the LLM variation operator of an LLM-driven automated algorithm design loop (LLaMEA, run with the BLADE benchmark toolbox) with tools from mechanistic interpretability: linear probes and sparse autoencoders read its residual stream, counterfactual prompts and attribution graphs show what it uses from the prompt, and activation steering controls its exploration from the inside. The experiments use Qwen3-8B, with replications on Qwen3-14B and Gemma-3-12B, on MA-BBOB, three BBOB functions in 20-D and a photonics design problem (mini-Bragg). This record holds the raw and processed data behind every number, table and figure of the paper: the logs of more than 100,000 generated algorithms (code, fitness, errors, traced search behaviour, all LLM prompts and responses), the labels and tables derived from them, and the residual-stream activations and SAE codes the probes are trained on. The code (experiment and analysis scripts, the instrumented BLADE fork, the test plans and the small result files) is in the anonymised repository linked from the paper. Files blade-mi-results.zip (0.25 GB): a README with the full description of layout and formats, FILES.txt (every file of the results and the two activation zips with its size), all run logs, labels and processed tables, without activation arrays. blade-mi-activations-exp01.zip (19.8 GB): residual-stream activations of every generated algorithm in the probing campaigns (Sec. 4.1, 4.2). blade-mi-activations-exp03-05.zip (4.4 GB): SAE codes (Sec. 4.3), activations of the contrastive corpus and the transfer screens (Sec. 6), and per-query activations of the in-loop Bragg pre-screen (Sec. 4.2). blade-mi-followup.zip (1.3 GB): reader controls of the crash probe (activations of the code read alone, code prefixes and the model asked directly; Sec. 4.1), ranked multi-parent counterfactuals (Sec. 5) and the validation of the regex concept labels against an LLM judge with their result tables. blade-mi-update.zip (0.09 GB): steered LLaMEA campaigns run afterwards, with run logs and result tables: the closed loop on Qwen3-14B (MA-BBOB, 200 evaluations, 24 seeds), temperature 1.1 without steering on the three BBOB functions, and 38 further seeds of the steered loop on Bragg (Sec. 6, App.). Its README_update.md lists the campaigns and the scripts that analyse them. SHA256SUMS : checksums of the five zips. Usage All paths inside the zips are relative to the root of the code repository. Clone the repository, check the downloads with sha256sum -c SHA256SUMS and unzip the archives in its root ( unzip blade-mi-results.zip -x README.md FILES.txt , then the two activation zips, blade-mi-review-followup.zip and blade-mi-update.zip ). This fills experiments/mi/&lt;experiment&gt;/data/{raw,processed}/&lt;campaign&gt;/ , the layout every script expects. Analyses that only need logs and tables run with blade-mi-results.zip and blade-mi-update.zip alone. Contents by experiment exp01_probing (Sec. 4.1, 4.2, App. A): LLaMEA runs on MA-BBOB with activations recorded for every LLM query; probe training data for three models and the pre-screen tests (36 seeds, with and without the pre-screen). exp02_feedback_attribution (Sec. 5): counterfactual rewrites of the parent's feedback for three models, with prompts, span attributions and attribution graphs. exp03_concept_features (Sec. 4.3): SAE codes (Qwen-Scope, k = 100, layers 9, 15, 21, 27) and concept labels of every algorithm of the Qwen3-8B probing campaigns. exp05_steering (Sec. 6): single-generation steering screens, the labelled corpus and contrastive directions (including the exploration dial), transfer screens on BBOB and Bragg, and the steered LLaMEA runs on MA-BBOB (up to 200 evaluations, including the confirmation runs on new seeds and the closed loop on Qwen3-14B), BBOB 20-D (including a temperature 1.1 baseline) and Bragg, and th",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Data for \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\"",
-      "url": "https://zenodo.org/records/25640164"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "8bd4bbc0f046b099307621a8",
-      "context_id": "15466c7cc7ce5f7d8d311783",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "control",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 17.4583,
-      "source": "zenodo",
-      "source_context_sha256": "238bc45e0fe76d0a89bf006d2d824e326c8c173c58f0d36ebea96ff2ce775d00",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Data for the paper \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\" . The paper opens the LLM variation operator of an LLM-driven automated algorithm design loop (LLaMEA, run with the BLADE benchmark toolbox) with tools from mechanistic interpretability: linear probes and sparse autoencoders read its residual stream, counterfactual prompts and attribution graphs show what it uses from the prompt, and activation steering controls its exploration from the inside. The experiments use Qwen3-8B, with replications on Qwen3-14B and Gemma-3-12B, on MA-BBOB, three BBOB functions in 20-D and a photonics design problem (mini-Bragg). This record holds the raw and processed data behind every number, table and figure of the paper: the logs of more than 100,000 generated algorithms (code, fitness, errors, traced search behaviour, all LLM prompts and responses), the labels and tables derived from them, and the residual-stream activations and SAE codes the probes are trained on. The code (experiment and analysis scripts, the instrumented BLADE fork, the test plans and the small result files) is in the anonymised repository linked from the paper. Files blade-mi-results.zip (0.25 GB): a README with the full description of layout and formats, FILES.txt (every file of the results and the two activation zips with its size), all run logs, labels and processed tables, without activation arrays. blade-mi-activations-exp01.zip (19.8 GB): residual-stream activations of every generated algorithm in the probing campaigns (Sec. 4.1, 4.2). blade-mi-activations-exp03-05.zip (4.4 GB): SAE codes (Sec. 4.3), activations of the contrastive corpus and the transfer screens (Sec. 6), and per-query activations of the in-loop Bragg pre-screen (Sec. 4.2). blade-mi-followup.zip (1.3 GB): reader controls of the crash probe (activations of the code read alone, code prefixes and the model asked directly; Sec. 4.1), ranked multi-parent counterfactuals (Sec. 5) and the validation of the regex concept labels against an LLM judge with their result tables. blade-mi-update.zip (0.09 GB): steered LLaMEA campaigns run afterwards, with run logs and result tables: the closed loop on Qwen3-14B (MA-BBOB, 200 evaluations, 24 seeds), temperature 1.1 without steering on the three BBOB functions, and 38 further seeds of the steered loop on Bragg (Sec. 6, App.). Its README_update.md lists the campaigns and the scripts that analyse them. SHA256SUMS : checksums of the five zips. Usage All paths inside the zips are relative to the root of the code repository. Clone the repository, check the downloads with sha256sum -c SHA256SUMS and unzip the archives in its root ( unzip blade-mi-results.zip -x README.md FILES.txt , then the two activation zips, blade-mi-review-followup.zip and blade-mi-update.zip ). This fills experiments/mi/&lt;experiment&gt;/data/{raw,processed}/&lt;campaign&gt;/ , the layout every script expects. Analyses that only need logs and tables run with blade-mi-results.zip and blade-mi-update.zip alone. Contents by experiment exp01_probing (Sec. 4.1, 4.2, App. A): LLaMEA runs on MA-BBOB with activations recorded for every LLM query; probe training data for three models and the pre-screen tests (36 seeds, with and without the pre-screen). exp02_feedback_attribution (Sec. 5): counterfactual rewrites of the parent's feedback for three models, with prompts, span attributions and attribution graphs. exp03_concept_features (Sec. 4.3): SAE codes (Qwen-Scope, k = 100, layers 9, 15, 21, 27) and concept labels of every algorithm of the Qwen3-8B probing campaigns. exp05_steering (Sec. 6): single-generation steering screens, the labelled corpus and contrastive directions (including the exploration dial), transfer screens on BBOB and Bragg, and the steered LLaMEA runs on MA-BBOB (up to 200 evaluations, including the confirmation runs on new seeds and the closed loop on Qwen3-14B), BBOB 20-D (including a temperature 1.1 baseline) and Bragg, and th",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Data for \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\"",
-      "url": "https://zenodo.org/records/25640164"
-    },
-    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "791ac23ec3ec64c3551558d5",
       "context_id": "85318e55f5edbd1e4bd9d883",
@@ -1323,84 +1201,6 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "c418e328f48c470cc0ae5030",
-      "context_id": "4c2f0a06ff07bc0ddb1779cb",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "calibration",
-        "replication",
-        "reproducibility"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.5417,
-      "source": "zenodo",
-      "source_context_sha256": "66ffab04252241c36b02ce8518946ed4a1712df957c261c767322a4faee9e0bb",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "This repository contains supplementary replication materials associated with the research article entitled &ldquo;Time-causal feature referencing and cell-level conformal prediction for lithium-ion battery state-of-health estimation across datasets&rdquo; by Idriss Dagal. The study investigates preprocessing-induced data leakage, cell-level prediction uncertainty and cross-dataset generalization in data-driven lithium-ion battery state-of-health (SOH) estimation. The evaluation uses 387 publicly available lithium-ion cells from four laboratories, comprising 310,705 charge&ndash;discharge cycles. The proposed evaluation framework compares conventional whole-life preprocessing against time-causal feature referencing based on the first five cycles of each cell. Five machine-learning estimators are evaluated under consistent data partitions, with cell-level conformal prediction used to assess uncertainty under within-dataset and cross-dataset evaluation conditions. Time-causal referencing reduced cell-averaged root-mean-square errors by 12&ndash;76% across five learners. Cell-disjoint conformal calibration achieved a mean per-cell coverage of 90%, compared with 77% when calibration and fitting cycles shared cells. However, coverage decreased to 46% on unseen datasets, highlighting the challenges associated with distribution shift and uncertainty quantification. Recalibration using target-domain cells restored average coverage at the cost of wider prediction intervals. The supplementary materials support reproducibility, transparent evaluation, leakage-free preprocessing and uncertainty-aware battery health estimation. They are intended to facilitate independent verification and further research in battery management systems, machine learning and energy storage reliability.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Time-causal feature referencing and cell-level conformal prediction for lithium-ion battery state-of-health estimation across datasets: Replication materials",
-      "url": "https://zenodo.org/records/25640438"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "2c06cf34eeaa8316875b3f26",
-      "context_id": "62cef9c6b1cb1ffff3f083cb",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration",
-        "reproducibility"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.4167,
-      "source": "zenodo",
-      "source_context_sha256": "2648b963a424e9570e0a7c550e11c1fd7b828a52368b6067198e6e6a13c5f633",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Code, raw records and analysis scripts for the article \"Residual Classical Exposure in Post-Quantum TLS Migration: Measurement, Model and Connection-Drain Policies\" (M. Alfarajat, M. Al-Essa and O. Almanaseer, unpublished working manuscript, not submitted to any journal or conference, 2026). The article labels every byte of a TLS connection by the key exchanges its traffic secrets derive from, models the classical byte fraction after a rollout of the hybrid group X25519MLKEM768, and compares connection-drain policies. This record holds: the Go testbed (four TLS 1.3 / HTTP/2 server instances with a staged rollout and retirement policies P0-P5, and a workload generator), its orchestration and analysis scripts, and the raw per-connection, per-request and per-bin records of every run (main design, budget sensitivity, wire cross-check, OpenSSL 3.5.9 resumption and 0-RTT experiment); the real-proxy experiment behind Envoy 1.40.2 (Go backend and client, Envoy configuration generator, raw records of 5 seeds and of the 20-seed extension); the follow-up experiments (20 seeds at matched interruptions, a maximum-connection-age baseline in Go and in Envoy, a legacy-share sweep, a history-truncation forecast test); the robustness experiments (folder experiments/review4/: a workload sweep of 13 settings plus two request-size variants, drains with fixed interruption caps, a forecast from recorded history, 395 Go testbed runs with their raw records, and a simulation of the model's gap-area identity), with their prespecification, results and audit; the real-Envoy drain experiment with interruption caps fixed in advance (folder experiments/review5/: caps 47 and 23, six arms, seeds 501-544, 264 runs plus 2 calibration runs), with its prespecification frozen before any run, results, audit and the raw records of every run; new in 1.3: the real-Envoy experiment with changing traffic rates (three rate profiles, seeds 601-640, 480 analysed runs plus 8 same-seed repeats): the original run (folder experiments/changing-rates/: prespecification frozen before any analysed run, code, results, audit and summaries; its raw run folders were lost before deposit and are not included) and a rerun under the same frozen plan, job list and sources (folder experiments/changing-rates-rerun/: notes, results, independent audit, summaries and the raw records of every run), whose numbers the article reports; new in 1.3: the four-arm real-Envoy experiment (folder experiments/four-arm/: natural expiry, stock drain, random selection and busiest first at cap 47; two rate profiles; seeds 701-730; 240 runs), with notes, the hashed plan copy (truncated; disclosed in its README and audit), results, audit including the strict-join recomputation script, and the raw records of every run; a 72-hour headers-only pilot capture of one household, taken with the household members' agreement, released only as pseudonymised per-connection records (counts, timings and TLS handshake fields; addresses and server names replaced by keyed hashes, key not released), with tcpdump's capture log, the capture scripts (tcpdump and tshark options) and the analysis scripts; the audits (reports, recomputation scripts and reruns; run by separate Claude sessions that had not run the experiments), the metric definitions, and scripts that print the numbers quoted in the article. Version 1.3 (December 2026) adds (a) experiments/changing-rates/ (original run, without raw records) in the new archive pqtls-exposure-v1.3-code.zip; (b) experiments/changing-rates-rerun/, experiments/four-arm/ and manuscript-numbers/post-hoc-v1.3/ (scripts and outputs behind post hoc numbers and model checks of the article) in pqtls-exposure-v1.3-code-four-arm-rerun.zip, with the raw run folders in pqtls-exposure-v1.3-results-changing-rates-rerun-part01.tar.gz to -part13.tar.gz and pqtls-exposure-v1.3-results-four-arm-part1.tar.gz to -part6.tar.gz (unpack inside pqtls-exposure/experiments/); (c) TABLE-INDEX.md, which gives for every ",
-      "tags": [
-        "post-quantum cryptography",
-        "TLS 1.3",
-        "hybrid key exchange",
-        "ML-KEM",
-        "harvest-now-decrypt-later",
-        "connection draining",
-        "Envoy",
-        "network measurement",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Residual classical exposure in post-quantum TLS migration: code and data",
-      "url": "https://zenodo.org/records/25638305"
-    },
-    {
-      "base_direction_id": "registry_provenance",
       "candidate_id": "82a01258949e3a504af3e61c",
       "context_id": "8a893f4278fe95bfa8526be6",
       "delivery_preview_only": true,
@@ -1503,6 +1303,114 @@
       "url": "https://zenodo.org/records/25658115"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cebafb7d4557580c2d81a93b",
+      "context_id": "a1e6f6e5ea883abc21032b63",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "zenodo",
+      "source_context_sha256": "ca17a2b57d53ecb1188ced486dee00b904fb81838d4862f48825a09728fe9ec2",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Predictive Cruise Control (PCC) uses preview information to plan vehicle speed and improve driving efficiency. However, many conventional PCC approaches emphasize local information within limited preview horizons, leaving recurring spatiotemporal driving patterns underexploited. This paper proposes a knowledge-driven Digital Twin PCC (DT-PCC) framework based on spatiotemporal driving locality. The framework separates macroscopic contextual reference-speed generation from microscopic trajectory tracking within a cloud&ndash;edge DT architecture. At the macroscopic tier, a Contextual Knowledge Unit (CKU) retrieves candidate reference speeds from historical driving patterns indexed by spatial topology, time of day, day of week, weather, and vehicle type. At the microscopic tier, a virtual predictive controller uses Bermuda Weed Optimization (BWO) to tune tracking gains for the generated speed profile. Evaluation comprises two stages. First, CKU performance on a subset of the real-world inD naturalistic driving dataset yields a mean absolute error of 6.78 km/h and a 100% lookup hit rate on evaluated queries. Second, closed-loop simulations on a synthetic multi-zone route examine component contributions through architectural ablation, using Conventional Cruise Control (CCC) as the fully ablated baseline. The full framework achieves 0.51% velocity overshoot, reduces peak jerk by 81.5% relative to this baseline, and yields a mean jerk of 1.29 m/s&sup3;, with no violations of the implemented safety criterion. These findings support the simulation-based feasibility of DT-enabled contextual reference generation and tracking. Physical deployment, embedded computational performance, and robustness require further validation.",
+      "tags": [
+        "Digital Twin; Predictive Cruise Control; Optimization; Cloud-Based; Context Knowledge Unit"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Digital-Twin-Enabled Framework for Context-Aware Reference-Speed Generation in Predictive Cruise Control",
+      "url": "https://zenodo.org/records/25658652"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "cebafb7d4557580c2d81a93b",
+      "context_id": "9e9e2e1dbbcc42f79837af0f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "zenodo",
+      "source_context_sha256": "014b79497e25707cdbb7115facb0fdb0e11edd45a1302d88e760bed8d198bdde",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Predictive Cruise Control (PCC) uses preview information to plan vehicle speed and improve driving efficiency. However, many conventional PCC approaches emphasize local information within limited preview horizons, leaving recurring spatiotemporal driving patterns underexploited. This paper proposes a knowledge-driven Digital Twin PCC (DT-PCC) framework based on spatiotemporal driving locality. The framework separates macroscopic contextual reference-speed generation from microscopic trajectory tracking within a cloud&ndash;edge DT architecture. At the macroscopic tier, a Contextual Knowledge Unit (CKU) retrieves candidate reference speeds from historical driving patterns indexed by spatial topology, time of day, day of week, weather, and vehicle type. At the microscopic tier, a virtual predictive controller uses Bermuda Weed Optimization (BWO) to tune tracking gains for the generated speed profile. Evaluation comprises two stages. First, CKU performance on a subset of the real-world inD naturalistic driving dataset yields a mean absolute error of 6.78 km/h and a 100% lookup hit rate on evaluated queries. Second, closed-loop simulations on a synthetic multi-zone route examine component contributions through architectural ablation, using Conventional Cruise Control (CCC) as the fully ablated baseline. The full framework achieves 0.51% velocity overshoot, reduces peak jerk by 81.5% relative to this baseline, and yields a mean jerk of 1.29 m/s&sup3;, with no violations of the implemented safety criterion. These findings support the simulation-based feasibility of DT-enabled contextual reference generation and tracking. Physical deployment, embedded computational performance, and robustness require further validation.",
+      "tags": [
+        "Digital Twin; Predictive Cruise Control; Optimization; Cloud-Based; Context Knowledge Unit"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Digital-Twin-Enabled Framework for Context-Aware Reference-Speed Generation in Predictive Cruise Control",
+      "url": "https://zenodo.org/records/25658652"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "cebafb7d4557580c2d81a93b",
+      "context_id": "79ab9b40c9a928582bdd6d16",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "zenodo",
+      "source_context_sha256": "80ed5a5a616f142ad7899a89ea4b78fd223f364fc5a2a61c5b23782266f894d1",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Predictive Cruise Control (PCC) uses preview information to plan vehicle speed and improve driving efficiency. However, many conventional PCC approaches emphasize local information within limited preview horizons, leaving recurring spatiotemporal driving patterns underexploited. This paper proposes a knowledge-driven Digital Twin PCC (DT-PCC) framework based on spatiotemporal driving locality. The framework separates macroscopic contextual reference-speed generation from microscopic trajectory tracking within a cloud&ndash;edge DT architecture. At the macroscopic tier, a Contextual Knowledge Unit (CKU) retrieves candidate reference speeds from historical driving patterns indexed by spatial topology, time of day, day of week, weather, and vehicle type. At the microscopic tier, a virtual predictive controller uses Bermuda Weed Optimization (BWO) to tune tracking gains for the generated speed profile. Evaluation comprises two stages. First, CKU performance on a subset of the real-world inD naturalistic driving dataset yields a mean absolute error of 6.78 km/h and a 100% lookup hit rate on evaluated queries. Second, closed-loop simulations on a synthetic multi-zone route examine component contributions through architectural ablation, using Conventional Cruise Control (CCC) as the fully ablated baseline. The full framework achieves 0.51% velocity overshoot, reduces peak jerk by 81.5% relative to this baseline, and yields a mean jerk of 1.29 m/s&sup3;, with no violations of the implemented safety criterion. These findings support the simulation-based feasibility of DT-enabled contextual reference generation and tracking. Physical deployment, embedded computational performance, and robustness require further validation.",
+      "tags": [
+        "Digital Twin; Predictive Cruise Control; Optimization; Cloud-Based; Context Knowledge Unit"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "A Digital-Twin-Enabled Framework for Context-Aware Reference-Speed Generation in Predictive Cruise Control",
+      "url": "https://zenodo.org/records/25658652"
+    },
+    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "786e41d226915199181d96cd",
       "context_id": "25ea457e8d512d2c8d062daa",
@@ -1542,6 +1450,48 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Aggregate analysis tables and figure reconstruction code for Loss- and seed-associated predictive disagreement in multi-label emotion classification: representation geometry, score ordering, and cross-dataset validation",
       "url": "https://zenodo.org/records/25587866"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "abfa49896f5abc64702ac0c1",
+      "context_id": "fbd37c1589080e21ad78979e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "34183964d1ef04ada2126d52c299c8914eda4119605447b4e68e7a0a926004f2",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "The KP26 Method is the shared blueprint used across the public KP26 Research Lab repositories to make AI and computational work checkable by anyone: freeze and register the plan first, derive all randomness from one master seed, fingerprint every file with SHA-256, let code write every reported number, prove the pipeline on known answers first, and report everything including failures. This release holds the method text, a seed standard, a 20-item checklist, a guide for applying the method to any kind of project, and kp26kit, a dependency-free Python reference toolkit. Licence: code AGPL-3.0-only, or a commercial licence from KP26 Research Lab (see COMMERCIAL.md). Method documents: CC BY-NC-ND 4.0, or a commercial licence from KP26 Research Lab. KP26 Research Lab is the author's personal research name (independent; not a registered company). Conducted independently; not an official Brunel University London project. Use of AI assistance: an AI assistant (Claude, by Anthropic) helped write and test the code and draft documents under the author's direction; the method and every key decision are the author's, who takes full responsibility for the work.",
+      "tags": [
+        "reproducibility",
+        "preregistration",
+        "open science",
+        "research software",
+        "provenance",
+        "random seeds",
+        "SHA-256",
+        "Merkle root"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The KP26 Method: a blueprint for checkable AI and computational research, with the kp26kit toolkit",
+      "url": "https://zenodo.org/records/25659992"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1700,6 +1650,47 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "ArcSpec-MRL (Mean Resultant Length): Boundary-Extended Circular First-Moment Conservation, Single-Threaded Streaming Benchmark, and Retrospective Cached-Indicator Audit (v4.0.0)",
       "url": "https://zenodo.org/records/25643759"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "dc8e6fb757a093ad23a5d31a",
+      "context_id": "5511f60682378c0a7f1b46e3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "86147c1a2dd8e51a8419374e9a1fc35c0eba77983b4425d077094b3715c4b782",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
+      "tags": [
+        "KP26",
+        "compression",
+        "preservation",
+        "verification",
+        "reproducibility",
+        "Merkle tree",
+        "SHA-256"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
+      "url": "https://zenodo.org/records/25660261"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
