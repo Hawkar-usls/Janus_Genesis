@@ -1,17 +1,17 @@
 {
-  "batch_id": "54e33c918bb1931cfde9",
+  "batch_id": "3936388e1af8c8fc9346",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "610220263fb2096ca9d07837",
-      "context_id": "68c3d61a416e788806c620c8",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fc58c8a8a55411e33f39058e",
+      "context_id": "182065c872ae145f1a03e519",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,40 +21,155 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "provenance",
-        "reproducibility",
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "aa76694ed6dd396e04cd7002d13e1d362c46e94ef2db936035c405880ca2c2d2",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/f2c45ffe-cb63-4a2d-941d-e384b45d5e00 . The manuscript proposes a common language for deciding how long a degrading system can still be certified as able to perform its task. The central quantity is a task-weighted ratio R = δ‖WT⁻¹‖₂/τ, which compares the worst-case reconstruction error under bounded noise with a tolerance τ. Operation is certified while R ≤ 1. The author is careful to note that exceeding this value means loss of certification, not physical failure. The main results are as follows: Spectral scaling. For aligned diagonal modes, the order at which a singular value vanishes and the order at which its task weight grows add together, and the largest combined exponent governs the loss of certification. Viability under limited resources. For logarithmic margins h = −log R obeying the constant-coefficient model dh/dt = Mu − g, linear programming gives the minimum sustainable resource rate B*, exact finite-horizon conditions under rate and total budgets, and dual certificates that bound the certified duration. Worked illustrations. A four-mode example has B* = 8 and a certified horizon of 3.25/(8 − B) as B approaches 8 from below. Further illustrations cover fourth-order feedback, independent qubit dephasing, and a time-varying counterexample in which endpoint feasibility does not ensure path safety. I found no algebraic error in the stated results under their stated assumptions. The author is also commendably open about scope, and states that no new physical law, flight validation or quantum advantage is claimed. Contribution to the field. The advance is conceptual and organisational. The ingredients (inverse conditioning, linear programming duality, viability theory, barrier-type feedback and Pauli channel attenuation) are established, as the manuscript acknowledges. Its potential value lies in linking task-relative conditioning to a resource-limited certification horizon with a computable dual certificate. That link is useful, but the present version does not yet demonstrate it. The spectral and control parts are not connected by a derived model, the applications do not exercise the main theorems, and novelty relative to prior work has not been established. I consider the idea worth developing, but substantial revision is needed before its contribution can be assessed. Major issues 1. The control model is inconsistent with the spectral criticality that motivates it Sections 1 and 2 concern singular values that vanish as a power law, σ = C(t* − t)^p. Section 3 then assumes a constant drift g. These are different dynamics. With fixed weight, noise and tolerance, the power law gives dh/dt = −p/(t* − t), so the drift is not constant and diverges at the singularity. A constant g corresponds instead to exponential decay of σ, which has no finite-time singularity. The discrepancy matters in the manuscript's own example. For σ = ((100 − t)/100)⁴ and δw/τ = 10⁻⁴, certification ends at 90 s. Freezing the drift at its initial value predicts approximately 230 s. Freezing it at t = 50 s still predicts approximately 130 s. Because h is concave in time here, this extrapolation always overestimates the horizon, which is the unsafe direction. The remark that the affine model holds \"locally\" is therefore insufficient, since Theorems 1 and 2 are global statements in time. 2. The alignment assumption is restrictive, and its failure is not quantified The additive exponent rule and the modewise margins hᵢ both rely on W and T being simultaneously diagonal. The manuscript says that rotation \"may invalidate the scalar formula\" but does not show how severe the effect is. It can be severe. Take W = diag(1, ε²) and singular values (1, ε²) with ε = 0.01. In the aligned case ‖WT⁻¹‖₂ = 1. Rotating the right singular basis by only 0.01 rad raises it to approximately 100. A certificate based on aligned modes wou",
+      "tags": [
+        "Requested PREreview"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PREreview of \"Task-Relative Spectral Criticality and Resource-Constrained Operational Survival: Mathematical Foundations and Applications to Aerospace and Quantum Systems\"",
+      "url": "https://zenodo.org/records/25667220"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "124d5a95fb09e19f689292dc",
+      "context_id": "e49a06ef865cc4a8f9495ee5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "consensus",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "85661ad5ad8b0365ae046b94d156235193a30ea3791b514d1af2340794388d0e",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "v0.10.0 (2026-12-27) [!IMPORTANT] The definition of allele percentages has changed. Reads that match two or more alleles equally well are no longer included in the percentages (see below). Do not compare percentages directly with those of previous versions. Detection of low-frequency mutations depends on the read counts of both the sample and the control. The new error checks can suppress true variants. False positives remain possible, especially at low read counts. See Detection limit . 💥 Breaking Exclude reads classified as undetermined during assignment to reference alleles from Percent of reads . These reads were previously assigned to one of the alleles. Later, during clustering with --no-filter , ties between sequence patterns can still result in assignment to one group. read_summary.xlsx shows Number of undetermined reads , Percent of undetermined reads , and Alleles of undetermined reads for each sample. To estimate a percentage with all the classified reads as the denominator, multiply Percent of reads by (100 - Percent of undetermined reads ) / 100. This is slightly larger than the actual percentage when minor alleles (fewer than 5 reads or 0.5%) are removed, because Percent of reads is adjusted to 100% after their removal. Batch mode finishes with an error when any sample fails, after the remaining samples are analyzed. The names of all the failed samples are reported. 🌟 New Features Improve detection of multiple alleles with --no-filter . For reads assigned to the control reference with no knock-in sites, check recurring sequences, short insertions and combinations of substitutions before standard clustering. See simulation results and limitations . Reduce peak memory use by streaming consensus and control data and computing silhouette scores in small blocks. Share mutation processing between preprocessing and consensus calling. Show the absolute path to the results directory after single and batch analyses. Add six columns to read_summary.xlsx to help judge whether a minor allele really exists. No allele is removed by these indicators. Percent of full-length reads : the percentage of the reads that reach within 50 bases of both ends of the allele. Percent of reads with other large mutations : the percentage of the reads with a deletion, insertion, or inversion of 50 bases or more that the allele does not have. Percent of sample reads with the same mutation and Percent of control reads with the same mutation : how frequent the mutation of the allele is in the sample and in the control. The denominators are the reads that have the mutation, the original sequence, or the sequence of another reported allele at the locus. Mutations shared with a more or equally abundant allele are not evaluated, if the allele has others. When alleles share a large insertion, the mutations inside it are evaluated only in the sample. The columns are empty when no reads of the control can be evaluated, which is different from 0%. For an allele with the same sequence as the control allele, the column of the sample shows the percentage of the reads that have the original sequence at the mutations of the more abundant alleles. Possible sequencing errors of : a more abundant mutant allele from which the allele differs by only one or two bases. It is shown for an allele with the same sequence as the control allele only when its reads can be explained by errors that restore the original base, or when no reads have the original sequence. The latter can be a mixture of reads with different errors at the mutations, which can be reported as control intact of a few percent (e.g. in samples homozygous for the substitutions of a codon). A true control allele can also be shown when all of its few reads have errors near the mutations. Possible PCR chimera of : two alleles, twice or more as abundant as the allele, whose first and second parts compose it (e.g. an allele with only one of the two loxP sites). 🐛 Bug Fixes Reduce false alleles caused by seque",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "akikuno/DAJIN2: 0.10.0",
+      "url": "https://zenodo.org/records/25672611"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fe22505bbf880f866ccfc7e0",
+      "context_id": "e1a63aa7b0cbc5b1ad72a7d7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "identifiability",
+        "inverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "0877a029b10d37baaf4afc51f0363f6f8ef47585e0c960c9ab269a64b2beefdd",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This mathematical preprint monograph develops the complete theory of&nbsp; Equivariant Intuitionistic-Fuzzy Complementary Symmetry Structures (EIFCSS) &mdash;extending the consolidated algebraic, combinatorial, spectral, and variational framework of Finite Complementary Symmetry Structures (FCSS; DOI: 10.5281/zenodo.25663739)&mdash;and instantiates it as a rigorous, strictly operational, non-metaphysical formalization of structural concepts in Jungian analytical psychology. Operational Non-Metaphysical Scope: Throughout this work, classical analytical-psychology terms ( archetype, Self, Persona, Shadow, Anima/Animus, Logos/Eros, enantiodromia, ego, dissociated autonomous complex, complex hijacking, therapeutic integration bridge ) are used strictly as structural-operational labels for mathematical objects&mdash;signed intuitionistic-fuzzy sets, stabilizers, Alexandrov topologies, orbit partitions, Schreier Laplacian kernels, bridge weights &epsilon; &ge; 0, and variational equilibria on the probability simplex &Delta; n &minus;1 . No metaphysical, clinical-diagnostic, or human-cohort empirical claim is made. Every assertion rests exclusively on machine-checked formal proof, exact algebra, deterministic numerical verification, and controlled synthetic Monte Carlo experiments. Structured across 9 Sections, 2 Appendices, 9 Theorems, 8 Tables, and 5 multi-panel Figures (32 pages; 25 verified references), the monograph adheres to a Five-Tier Epistemic Verification Standard separating machine-checked Lean 4 proofs (Tier 1) from exact finite algebra (Tier 2), high-precision numerics (Tier 3), controlled synthetic statistical benchmarks (Tier 4), and explicitly bounded open frontiers (Tier 5): Axiomatic Foundations &amp; The Jungian Symmetry Group G J = Dih 8 &times; C 2 (Sections 1&ndash;2): Defines equivariant intuitionistic-fuzzy structures with min&ndash;max transitive G -invariant indistinguishability kernels E = ( E &mu; , E &nu; ), constructs the faithful transitive action of G J = Dih 8 &times; C 2 (order 16, 11 involutions, 35 subgroups in 27 conjugacy classes, normal closure I norm of 5 involutions) on the 8-function space X 8 = {Te, Ti, Fe, Fi, Se, Si, Ne, Ni}, and computes exact involution closure lattice invariants L ( G , I ). Signed Stabilizers, Fixed-Point Neutrality, and Fuzzy Archetypal Topology (Section 3, Theorems 1&ndash;2): Proves that the signed stabilizer is a subgroup with K A = ker &chi; A ⊴ H A of index &le; 2, hesitation &pi; A is strictly H A -invariant, every fixed point of an anti-stabilizing symmetry obeys exact neutrality &mu; A ( x ) = &nu; A ( x ) &le; 1/2 (ruling out crisp anti-invariant archetypes on fixed points), Alexandrov closure/interior are idempotent and G -equivariant, the IF boundary &part; E ( A ) is strictly H A -invariant, and ( &alpha; , &beta; )-cut Alexandrov descent satisfies sharp finite separation rigidity ( T 0 ⟺ T 1 ⟺ discrete). Completely Positive Fuzzy Overlap Gram Theory &amp; Variational Enantiodromia (Section 4, Theorems 3&ndash;4): Establishes the completely positive membership/non-membership Grams , the exact signed polarization decomposition &Phi; &Delta; = &Phi; + + &Phi; &minus; &minus; C &minus; C ⊤ ⪰0, exact signed character orthogonality (12 exact zero pairs on X 8 ), Perron&ndash;Frobenius spectral gap inheritance ( &lambda; 1 &minus; &lambda; 2 = 10.6185 &ge; 5.0436), and symmetry-breaking differentiation on &Gamma;( X 8 , I norm ) with exact repression and saturation thresholds &lambda; crit = 3/13 &asymp; 0.2308 (first repressed state Fi) and &lambda; sat = 40/9 &asymp; 4.4444 (unilateral saturation on Te). Non-Transitive Dissociation, Autonomous Complexes &amp; Spectral Integration Bridges (Section 5, Theorems 5&ndash;7): Proves orbit clopenness with identically zero IF boundary, exact block-diagonal Gram decoupling , Schreier kernel characterization , and thresholdless complex hijacking ( &lambda; crit = 0) at zero bridge coupling. Introducing b symmetric brid",
+      "tags": [
+        "finite complementary symmetry structures",
+        "equivariant intuitionistic fuzzy topology",
+        "intuitionistic fuzzy sets",
+        "finite group actions",
+        "dihedral groups",
+        "signed stabilizers",
+        "completely positive Gram matrices",
+        "non-transitive group actions",
+        "algebraic connectivity",
+        "quasi-symmetry stability",
+        "Burnside mark theory",
+        "inverse problems",
+        "analytical psychology",
+        "formal verification",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Equivariant Intuitionistic-Fuzzy Complementary Symmetry Structures: Signed Topologies, Non-Transitive Dissociation, Quantitative Stability, Higher-Order Burnside Identifiability, and an Operational Formalization of Jungian Analytical Psychology",
+      "url": "https://zenodo.org/records/25671072"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c169df5f39cf5e431177ec25",
+      "context_id": "6506c46c8f9cda9902120c87",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
         "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.3333,
+      "score": 5.8333,
       "source": "zenodo",
-      "source_context_sha256": "984b341a4408b3d1a61bf0a01a12e22920fde0fb522416be200c5560cfd7df38",
+      "source_context_sha256": "aee60713361ee6f704bff928df7170e22cbe114c8954956e6b3bd8eec6f50186",
       "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values. An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz . This is a preprint. The computational checks do not constitute independent peer review. This edition corresponds to repository commit 66ad86c10cda0f55d6d0021c05bf9480d9edf8b7 .",
+      "summary": "Cross-Silo Bridge: SEA-AD links lower L2_3IT_1 neuronal CUL9 RNA to AD pathology; outside AD, UBE2F-neddylated CUL9-RBX1 promotes proteasomal clearance of cytosolic cytochrome c opposed by APAF1 (PMID 25028717; PMID 38605244), though L4IT_1 APAF1/CYCS mapping and Cul9/Parkin mouse redundancy leave causality unresolved (PMID 33037272). Abstract Upper-layer cortical excitatory neurons degenerate progressively in Alzheimer's disease (AD), yet bulk transcriptomics and GWAS miss stress-dependent post-transcriptional switches governing whether sublethal mitochondrial cytochrome c release triggers apoptosis. Outside AD, intracellular CUL9 assembles with RBX1 via UBE2F-dependent neddylation (PMID 38605244) to promote proteasomal clearance of cytosolic cytochrome c, opposed by APAF1 in mouse neurons (PMID 25028717), although combined Cul9 and Parkin loss left redundancy unresolved (PMID 33037272). Dosage constraints are bidirectional: Cul9 deletion causes aneuploidy and tumors (PMID 21487039; PMID 24793696), whereas excess cytoplasmic CUL9 sequesters p53 and associates with acute myeloid leukemia p53 inactivation and colorectal ferroptosis resistance (PMID 12526791; PMID 26408402; PMID 35505093). In human SEA-AD cortex, CUL9 RNA declines with pathology in L2_3IT_1 excitatory neurons (slope -0.1601, adjusted P = 0.01047; PMI adjusted P = 1.0), whereas choroid plexus expression rises (GSE110226 log2 fold change 0.4341, P = 0.01267). CUL9 lacks fine-mapped AD GWAS colocalization, with unresolved regional attribution across coding neighbors SRF, DNPH1, TTBK1, and PTK7 plus trajectory-free antisense loci CUL9-AS1 and SRF-AS1; RNA alone also cannot establish active ligase levels or causality. Given its intracellular 7554-bp coding sequence, unassessed structural druggability, strong loss-of-function constraint (LOEUF 0.349), and peripheral-biased expression (CNS-to-periphery log2 ratio -0.6983), transient LNP-delivered nucleoside-modified mRNA restoring unstressed cytosolic CUL9 is prioritized. A month-1 human iPSC upper-layer neuron pilot pairing antisense-sparing depletion with wild-type or RING2-mutant mRNA rescue and brief MG132 blockade will distinguish impaired proteasomal cytochrome c clearance from adaptive downregulation. Pre-Registered Gating Card Assay System: Mature human iPSC-derived upper-layer cortical excitatory neurons from &gt;=3 donors treated with soluble amyloid-beta vs vehicle, comparing two antisense-sparing CUL9 RNA depletion reagents outside the CUL9-AS1 overlap, LNP-delivered nucleoside-modified wild-type or RING2 thioester-acceptor-alanine-mutant CUL9 mRNA rescue (retaining neddylation, assembly, and RBX1/p53 binding), and brief post-release MG132 proteasome blockade across a fractionation time course. Primary Go Gates Month-1 LNP mRNA titration: &gt;=80% of viable, subtype-marked neurons individually reach donor-matched unstressed cytosolic CUL9 levels while delivery control preserves baseline viability. Active ligase engagement: confirm total CUL9 and UBE2F-dependent neddylated-to-total CUL9 ratio in RBX1-associated complexes, plus verified soluble amyloid-beta-induced endogenous CUL9 decline before apoptosis. Release-equivalence gate: mitochondrial-pellet cytochrome c depletion (normalized to retained mitochondrial marker with verified fraction purity) stays within +/-15% of matched control through the early clearance window, including MG132 comparisons. Locus-specificity gate: all six flagged neighboring transcripts (SRF, CUL9-AS1, DNPH1, SRF-AS1, TTBK1, PTK7) remain within +/-20% of matched control before overt cell loss. Minimum worthwhile efficacy (paired donor-level benefit): &gt;=20% reduction in post-release cytosolic cytochrome c exposure and &gt;=10-percentage-point reduction in 48-hour apoptosis, with worsening after depletion reversed by wild-type rescue. Mechanistic specificity: brief post-release MG132 blockade abolishes wild-type clearance acceleration at equivalent mitochondrial release, and RING2",
       "tags": [
-        "Generalized Notation Notation",
-        "active inference",
-        "reproducibility",
-        "visualization",
-        "provenance",
-        "mutual information",
-        "missing data",
-        "expected free energy"
+        "Alzheimer's disease",
+        "MONDO:0004975",
+        "CUL9",
+        "SEA-AD",
+        "mechanistic hypothesis",
+        "falsification protocol",
+        "open science"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
-      "url": "https://zenodo.org/records/25662399"
+      "title": "Reduced excitatory-neuron CUL9 expression in Alzheimer's disease implicates impaired proteasomal clearance of cytosolic cytochrome c [Hypothesis #040 · CUL9]",
+      "url": "https://zenodo.org/records/25672588"
     },
     {
-      "base_direction_id": "registry_provenance",
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "547ce647ab68f73b47a71772",
-      "context_id": "30e9b7ed381ba1bda5417830",
+      "context_id": "861f1150caf95d9d6f0e8bc8",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -64,15 +179,14 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "provenance",
-        "recovery",
-        "reproducibility"
+        "multi-agent",
+        "recovery"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.375,
+      "score": 5.7917,
       "source": "zenodo",
-      "source_context_sha256": "a61a52fa0cf3014c39669cc149471b7853ca2d1d81d42e3e059401554dde87ff",
+      "source_context_sha256": "05a72e1e517b2b88783fc8c9248fad4b19c6879173dab9db3ad78220b5bccd73",
       "source_published": "2026-12-26",
       "source_updated": "",
       "summary": "A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models. The inferred probability of a ringing beacon progressed from 0.8 to 8/9 and remained 8/9 on the feedback step. In a second experiment, a model, a loopback language-model protocol fixture, a scripted reviewer and an authenticated worker completed four calls with a single provider request. At 8,192 retained emissions, an indexed lookup selected the same pending input in a median 0.128 ms, compared with 45.223 ms for a full-ledger read. These measurements characterize typed routing, local recovery and one database access pattern. They provide reproducible boundaries for extending model families, participant adapters and deployment settings. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-orchestrate . This is a preprint. The computational checks do not constitute independent peer review. This edition corresponds to repository commit 8e6335b22cf92aef53b18ed512406973bdeadcdd .",
@@ -91,324 +205,13 @@
       "url": "https://zenodo.org/records/25662397"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "30e4fa8062be5e278fc9afc6",
-      "context_id": "b682b30d8ad76a87018af19c",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fd53c328a504abf3db1bf999",
+      "context_id": "59cffcb2e23aead764ea1882",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "6683ada1ffb2e62cfdaff2bfb846e1ed9c49941db3048dba3b5fa69cd16f6bfa",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This dataset provides pixel-level and facility-level estimates of photovoltaic (PV) panel fractional cover in Japan, together with reference data and a Python script for statistical verification. PV panel fractional cover was estimated at a spatial resolution of 20 m by combining high-resolution aerial imagery, convolutional neural network (CNN)-based panel segmentation, and the Photovoltaic Spectral Index (PVSI) derived from Sentinel-2 observations. The resulting fractional-cover estimates were used to quantify the estimated area occupied by PV panels within mapped PV facility footprints. The dataset comprises three main components. Pixel-level model evaluation &mdash; Reference PV fractions and out-of-fold predictions from four regression models evaluated through ten-fold grouped cross-validation, covering 160,487 pixels across 2,886 sites in Japan. Facility-level external evaluation &mdash; Comparisons of original facility polygon areas, CNN-derived reference panel areas from aerial imagery, and Sentinel-2-based panel area estimates for 100 PV facilities. Nationwide estimation &mdash; Facility-level estimates of PV panel areas and fractional cover for Japanese PV facilities in the TZ-SAM inventory, based on Sentinel-2 observations acquired in 2024. The dataset includes all 8,163 facilities and their valid observation coverage. Of these, 8,149 facilities met the minimum valid coverage criterion of 95% and were included in the nationwide analysis. The archived data support independent verification of the principal statistical results and reconstruction of plots illustrating the following aspects of the study. Relationships between reference PV fractions and model predictions. Comparative performance of regression models and PVSI temporal aggregation approaches. Improvements in panel area estimation relative to original facility polygon areas. Differences in estimation accuracy across aerial photograph acquisition periods. Nationwide panel area estimates and latitudinal variations in PV fractional cover. The dataset may also support further research on solar energy inventories, land-use assessment, and the spatial characterization of photovoltaic installations. How to use Download all files into the same directory and run verify.py using Python 3 with NumPy, pandas, and PyArrow installed. python verify.py The script recalculates the principal statistical results and verifies their consistency with the reported values. Detailed variable definitions, calculation procedures, and information on the scope of reproducibility are provided in README.md . Data sources The PV facility inventory was derived from the TransitionZero Solar Asset Mapper (Q1 2024) , distributed under the CC BY-NC 4.0 license . High-resolution aerial photographs were obtained from the Geospatial Information Authority of Japan (GSI). Copernicus Sentinel-2 Level-2A surface reflectance data were accessed through the Microsoft Planetary Computer.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Photovoltaic panel fractional cover and panel area estimates for solar facilities in Japan using Sentinel-2 and aerial imagery",
-      "url": "https://zenodo.org/records/25645862"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "dc8e6fb757a093ad23a5d31a",
-      "context_id": "8e73bb7864fd1762ce863ee2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "8a394cc0df37e7546dd04dfde63d87ee3a8556e8c3e38f34ee5ad8dd14a5deba",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
-      "tags": [
-        "KP26",
-        "compression",
-        "preservation",
-        "verification",
-        "reproducibility",
-        "Merkle tree",
-        "SHA-256"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
-      "url": "https://zenodo.org/records/25660261"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "804b8f499bf0e1f41a460a94",
-      "context_id": "8d255ae5bb56263fa74b0d65",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "3708b49b4c51fc1d4fb95eb4849cdbebd924c56557c3c298549f0dd5538a4467",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This repository provides reproducibility materials for the UA-MOACS research study, including MATLAB R2019a and Python source scripts, frozen experimental reports, dataset manifests, calibration records, statistical analysis scripts, reference numerical results, figures, and documentation. The statistical replay was verified against 16 archived experimental-report packages, reproducing 45 numerical CSV files and 12 analytical figures. The package supports reproducibility of the reported offline statistical analyses. Raw third-party images and the original trained model checkpoints are not included in this release. Requirements and procedures for full experimental reproduction are documented in the repository.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reproducibility Materials for Uncertainty-Aware Multi-Objective Adaptive Compressive Sensing for Joint Image Reconstruction and Risk-Aware Watermark",
-      "url": "https://zenodo.org/records/25667060"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "e2dab861a64c7ca3c0df2aa3",
-      "context_id": "81e4bc3637a29c5ddf472d2e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.2083,
-      "source": "zenodo",
-      "source_context_sha256": "4a7ad7e582f7326d0212ce61a104afaf8eb62596c683a832cbb7a5bb86ef58d8",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
-      "tags": [
-        "KP26",
-        "compression",
-        "preservation",
-        "verification",
-        "reproducibility",
-        "Merkle tree",
-        "SHA-256"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
-      "url": "https://zenodo.org/records/25667554"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "f0c8b23f24c89b4bf63e1d1f",
-      "context_id": "8b5d71f1cfcb09cd737b06b9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "b3547a3cefad4a1fdf4507e1166b9342969b22e5244c5251db7f6daed1af6532",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This dataset documents four 48-hour field campaigns conducted at Stephens Lake, Franklin, Tennessee, USA, in October 2024, February 2025, April 2025, and July 2025. The dataset includes physicochemical water quality measurements, major and trace element concentrations, carbon chemistry, stable isotope compositions of dissolved inorganic carbon and water, hourly lake metabolism model inputs and outputs, and coupled carbon-model results. The combined dataset aligns field measurements and model results by season and timestamp while distinguishing discrete observations from interpolated model inputs and modeled outputs. Supporting files include the original source tables, a combined Excel workbook, a data dictionary, provenance information, and documentation to facilitate reproducibility and reuse. The adapted LakeMetabolizer OLS workflow is available at https://github.com/mahirtajwar/LakeMetabolizer-OLS-TimeSeries.&nbsp; The coupled carbon model is available at https://github.com/johncayers/DielLakeCarbon.",
-      "tags": [
-        "lake metabolism",
-        "diel variability",
-        "carbon cycling",
-        "carbonate equilibrium",
-        "stable isotopes",
-        "water chemistry",
-        "LakeMetabolizer"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Diel and seasonal water chemistry, stable isotope, lake metabolism and carbon-model data for Stephens Lake, Tennessee (2024–2025)",
-      "url": "https://zenodo.org/records/25665918"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "a685008a010b1a86b390ca9c",
-      "context_id": "7ebc0747785c685baa94af79",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "github_repository_search",
-      "source_context_sha256": "7430098858018a29d0b3ed45300b809265ced796b2cdc2cb865cc9bec1f91b33",
-      "source_published": "",
-      "source_updated": "2026-12-26T07:53:06Z",
-      "summary": "Strategy-free research workflow: Train/OOS/PIT/Holdout, provenance, data quality and reproducibility. Synthetic examples only. | Trao đổi AI, Quant, Bot trade: https://t.me/donkquantlab · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "CrossProductionSense/quowtu",
-      "url": "https://github.com/CrossProductionSense/quowtu"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "1bda1831c624f1407e4a453f",
-      "context_id": "7aecccd75f872d407ce6469f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "e3f878389ae37a5972d43fba340865a36ad043f5ea16be2e88e86bc98985876c",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence Bundle file digests and signatures can be checked offline with sha256sum and an ed25519 verifier; the full check uses nova verify or the bundle's own recipe. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
-      "tags": [
-        "reproducibility",
-        "provenance",
-        "AI agents",
-        "large language models",
-        "evidence",
-        "audit",
-        "lineage",
-        "replay",
-        "research software",
-        "high-performance computing",
-        "OpenTelemetry",
-        "in-toto",
-        "AI governance"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
-      "url": "https://zenodo.org/records/25669241"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "abfa49896f5abc64702ac0c1",
-      "context_id": "32565ee843aa4ad3c24c40fd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "c7c96e65b706252583f94b41f19258d5a02508c7830a3af7223d9f44bd334048",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "The KP26 Method is the shared blueprint used across the public KP26 Research Lab repositories to make AI and computational work checkable by anyone: freeze and register the plan first, derive all randomness from one master seed, fingerprint every file with SHA-256, let code write every reported number, prove the pipeline on known answers first, and report everything including failures. This release holds the method text, a seed standard, a 20-item checklist, a guide for applying the method to any kind of project, and kp26kit, a dependency-free Python reference toolkit. Licence: code AGPL-3.0-only, or a commercial licence from KP26 Research Lab (see COMMERCIAL.md). Method documents: CC BY-NC-ND 4.0, or a commercial licence from KP26 Research Lab. KP26 Research Lab is the author's personal research name (independent; not a registered company). Conducted independently; not an official Brunel University London project. Use of AI assistance: an AI assistant (Claude, by Anthropic) helped write and test the code and draft documents under the author's direction; the method and every key decision are the author's, who takes full responsibility for the work.",
-      "tags": [
-        "reproducibility",
-        "preregistration",
-        "open science",
-        "research software",
-        "provenance",
-        "random seeds",
-        "SHA-256",
-        "Merkle root"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "The KP26 Method: a blueprint for checkable AI and computational research, with the kp26kit toolkit",
-      "url": "https://zenodo.org/records/25659992"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "fc58c8a8a55411e33f39058e",
-      "context_id": "149c5f15b46747fab5a66992",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -419,31 +222,29 @@
       ],
       "keyword_hits": [
         "inverse",
-        "reconstruction"
+        "recovery"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
+      "score": 5.625,
       "source": "zenodo",
-      "source_context_sha256": "6b2c0c290bd8bd9d31beaf850281156833cc508457496e92bfa8590a8ba9f472",
-      "source_published": "2026-12-26",
+      "source_context_sha256": "2dbfc9601734ae9d8c4ed48870988cb8f20fc7736b00b748f265eb5009bbef61",
+      "source_published": "2026-12-27",
       "source_updated": "",
-      "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/f2c45ffe-cb63-4a2d-941d-e384b45d5e00 . The manuscript proposes a common language for deciding how long a degrading system can still be certified as able to perform its task. The central quantity is a task-weighted ratio R = δ‖WT⁻¹‖₂/τ, which compares the worst-case reconstruction error under bounded noise with a tolerance τ. Operation is certified while R ≤ 1. The author is careful to note that exceeding this value means loss of certification, not physical failure. The main results are as follows: Spectral scaling. For aligned diagonal modes, the order at which a singular value vanishes and the order at which its task weight grows add together, and the largest combined exponent governs the loss of certification. Viability under limited resources. For logarithmic margins h = −log R obeying the constant-coefficient model dh/dt = Mu − g, linear programming gives the minimum sustainable resource rate B*, exact finite-horizon conditions under rate and total budgets, and dual certificates that bound the certified duration. Worked illustrations. A four-mode example has B* = 8 and a certified horizon of 3.25/(8 − B) as B approaches 8 from below. Further illustrations cover fourth-order feedback, independent qubit dephasing, and a time-varying counterexample in which endpoint feasibility does not ensure path safety. I found no algebraic error in the stated results under their stated assumptions. The author is also commendably open about scope, and states that no new physical law, flight validation or quantum advantage is claimed. Contribution to the field. The advance is conceptual and organisational. The ingredients (inverse conditioning, linear programming duality, viability theory, barrier-type feedback and Pauli channel attenuation) are established, as the manuscript acknowledges. Its potential value lies in linking task-relative conditioning to a resource-limited certification horizon with a computable dual certificate. That link is useful, but the present version does not yet demonstrate it. The spectral and control parts are not connected by a derived model, the applications do not exercise the main theorems, and novelty relative to prior work has not been established. I consider the idea worth developing, but substantial revision is needed before its contribution can be assessed. Major issues 1. The control model is inconsistent with the spectral criticality that motivates it Sections 1 and 2 concern singular values that vanish as a power law, σ = C(t* − t)^p. Section 3 then assumes a constant drift g. These are different dynamics. With fixed weight, noise and tolerance, the power law gives dh/dt = −p/(t* − t), so the drift is not constant and diverges at the singularity. A constant g corresponds instead to exponential decay of σ, which has no finite-time singularity. The discrepancy matters in the manuscript's own example. For σ = ((100 − t)/100)⁴ and δw/τ = 10⁻⁴, certification ends at 90 s. Freezing the drift at its initial value predicts approximately 230 s. Freezing it at t = 50 s still predicts approximately 130 s. Because h is concave in time here, this extrapolation always overestimates the horizon, which is the unsafe direction. The remark that the affine model holds \"locally\" is therefore insufficient, since Theorems 1 and 2 are global statements in time. 2. The alignment assumption is restrictive, and its failure is not quantified The additive exponent rule and the modewise margins hᵢ both rely on W and T being simultaneously diagonal. The manuscript says that rotation \"may invalidate the scalar formula\" but does not show how severe the effect is. It can be severe. Take W = diag(1, ε²) and singular values (1, ε²) with ε = 0.01. In the aligned case ‖WT⁻¹‖₂ = 1. Rotating the right singular basis by only 0.01 rad raises it to approximately 100. A certificate based on aligned modes wou",
-      "tags": [
-        "Requested PREreview"
-      ],
+      "summary": "For heat-bath dynamics on a three-dimensional Ising torus at fixed inverse temperature above criticality, we study visits to magnetization levels in a field of order L^(−1). With a prescribed observation window and recovery interval, the stopped sequence of attempts admits an independent-trial approximation in total variation. We identify the sharp criterion for a marked Poisson approximation of the full sequence of attempt times and describe the empirical distribution of small droplets in failed attempts. For ordinary first visits, the logarithms of adjacent spectral time scales differ by o(L^(−1/2)). After entrance, passage over a diverging number of spin levels of order at most √L converges, in local units, to Brownian first passage.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "PREreview of \"Task-Relative Spectral Criticality and Resource-Constrained Operational Survival: Mathematical Foundations and Applications to Aerospace and Quantum Systems\"",
-      "url": "https://zenodo.org/records/25667220"
+      "title": "Nucleation attempts and local passage times on the three-dimensional Ising torus",
+      "url": "https://zenodo.org/records/25672890"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "791ac23ec3ec64c3551558d5",
-      "context_id": "8c3d1f03c11d1d0700367525",
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "ab69120d883642d5ee65aa09",
+      "context_id": "f0c4500f5de05bf5f22cfdbe",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -453,28 +254,223 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "audit trail",
-        "provenance"
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.875,
+      "score": 4.5833,
       "source": "zenodo",
-      "source_context_sha256": "2c0ee430e3413780788a24a1af413f9cd3466350d37ba4657c7d241ce16b92cd",
-      "source_published": "2026-12-21",
+      "source_context_sha256": "918ed1d3c8256356fff48475164a903823e3d77f5fcf61b799f5a35d03ff0ed4",
+      "source_published": "2026-05-15",
       "source_updated": "",
-      "summary": "Autonomous agents built on large language models (LLMs) read untrusted content (web pages, emails, documents, tool outputs) and then act through privileged tools such as email, file systems, payments and code execution. This collapses the separation between data and instructions and creates a systemic confused-deputy problem: an attacker who controls any text the agent reads may steer it to exercise the user's authority. Current defences (input filtering, instruction hierarchies, model-level hardening) are probabilistic and degrade under adaptive attack. We propose PACT (Provenance-Attenuated Capability Tokens), an architecture-level defence that enforces security outside the model. PACT combines five mechanisms: (1) signed provenance labels on every context segment; (2) a conservative taint-propagation rule refined by typed quarantined extraction; (3) capability tokens whose effective scope is attenuated as a function of accumulated taint, together with a formally defined session taint budget, replacing the binary allow/deny decisions of prior work with a graded response; (4) a user-signed intent commitment that bounds the action space for the session; and (5) declassification gates backed by a hash-chained audit trail. We formalise a noninterference-style property, give a proof sketch under explicit assumptions, compare PACT with the closest architectural defence (CaMeL), and describe a reproducible evaluation protocol, including an over-tainting metric, based on agent-security benchmarks. PACT shifts agent security from \"make the model resist manipulation\" to \"make manipulation unable to reach dangerous sinks.\" Limitations are stated candidly.",
+      "summary": "The article presents the results of a retrospective clinical and anatomical study of mandibular ameloblastoma and provides a comparative analysis of methods for the reconstruction of bone defects following radical tumor resection between 2015 and 2022. The relevance of the study is due to the persistent tendency toward late diagnosis of ameloblastoma, its infiltrative growth pattern, high risk of recurrence, and the complexity of selecting the optimal surgical and reconstructive strategy. The aim of the study was to investigate the clinical and anatomical features of mandibular ameloblastoma and to evaluate the effectiveness of various reconstructive methods after radical tumor removal. The study material included medical records of patients treated for mandibular ameloblastoma. An analysis was performed on tumor localization and extent, the involvement of cortical plates and surrounding soft tissues, the scope of resection, as well as postoperative complications and long-term outcomes. Depending on the clinical presentation, extent of involvement, and length of resection, different reconstructive approaches for mandibular defect restoration were applied. In cases of limited bone defects, non-vascularized bone grafts were used, providing satisfactory reparative regeneration and restoration of the anatomical integrity of the mandible. In more extensive defects associated with disruption of mandibular contours and a risk of functional impairment, alternative reconstructive options were considered, including combined bone grafting techniques using allogeneic and synthetic osteoplastic materials. Radical resection within healthy tissue margins remains the primary method for preventing recurrence. Comparative analysis demonstrated that the choice of reconstructive technique significantly influences the rate of complications, the duration of functional rehabilitation, and aesthetic outcomes. The obtained data substantiate the necessity of an individualized approach to surgical planning and reconstruction, taking into account the clinical and anatomical characteristics of the tumor process.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Clinical and Anatomical Features of Mandibular Ameloblastoma and a Comparative Analysis of Reconstruction Methods after Radical Resection (a Retrospective Study, 2015–2022).",
+      "url": "https://zenodo.org/records/25665042"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0e9416690d31bb1e8f789115",
+      "context_id": "edc7ff35dfb0299200c37aed",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "9bcb139d8223d1d51c42e601233a36af75ccda65e165d785f0a0a6ff60c47762",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This archive contains analysis scripts, source-data manifests with recorded checksums, and aggregate derived results supporting a reconstructed secondary analysis of human pulmonary arterial hypertension (PAH) transcriptomics. It documents cross-accession identity auditing, discovery meta-analysis and external directionally concordant replication, bulk robustness, donor-aware cellular coverage and an exploratory CPXM1-only disease-by-sex interaction. Public source datasets and their original publications are referenced; original measurement matrices, individual clinical metadata, donor-level expression/pseudobulk, and third-party model binaries are not redistributed. No experimental validation or clinically established diagnostic or therapeutic claim is made. The archive is a reconstruction, not an independently timestamped historical analysis freeze. Source GEO accessions: GSE15197, GSE113439, GSE53408, GSE117261, GSE254617, GSE210248 and GSE169471. CC BY 4.0 applies to creator-owned original code and derived aggregate results; third-party materials retain their respective rights.",
       "tags": [
-        "LLM agents",
-        "prompt injection",
-        "information-flow control",
-        "capability security",
-        "confused deputy",
-        "provenance"
+        "CPXM1",
+        "bioinformatics",
+        "transcriptomics",
+        "public data reuse",
+        "pseudobulk",
+        "reproducibility"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Provenance-Attenuated Capability Tokens for Securing Autonomous LLM Agents Against Indirect Prompt Injection",
-      "url": "https://zenodo.org/records/25657074"
+      "title": "Computational reproducibility archive for sample-overlap-audited transcriptomic replication and donor-aware CPXM1 analysis in pulmonary arterial hypertension",
+      "url": "https://zenodo.org/records/25689022"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f966ba1d8fc05d504d67c856",
+      "context_id": "ed1a60f72c247843b8d540ea",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "bc9520ad36537aba4d30e72c227361c37325a945767bd69e945f78f0976605b8",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "No single lossless compression method produces the smallest file for every input. This study evaluates selectors for gzip, bzip2, LZMA and Zstandard that use file type, file size and byte-level features, on 760 files across eight categories with five-fold cross-validation grouped by source file. The Random Forest achieved 72.0% accuracy and a macro F1-score of 0.736, with an average per-file extra size of 3.34% and an aggregate extra size of 2.09% over the smallest output. It was not the strongest learner: Histogram Gradient Boosting reached 78.8% accuracy and 0.791 macro F1 with the lowest aggregate extra size (0.62%), and a depth-4 Decision Tree had the lowest average per-file extra size (0.70%). The Random Forest failed on the log category (0% accuracy), whose 40 files come from a single source. In the speed-aware experiment, no tested weight met a five-times total-compression-time limit; at a weight of 0.1 the total-time slowdown was 8.0 times. The selector is provided as command-line and Streamlit tools with lossless reconstruction checks.",
+      "tags": [
+        "lossless data compression",
+        "algorithm selection",
+        "Random Forest",
+        "machine learning",
+        "byte entropy",
+        "grouped cross-validation"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Smart Compression Algorithm Selector",
+      "url": "https://zenodo.org/records/25657347"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0c55e3f5e3ddacc88d933a98",
+      "context_id": "e5521d36519d637749a10491",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "ede7ec3ee6ccb4f6589df25c3eebf6a6b473646b926f97d8f1401cd63865bb3d",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
+      "tags": [
+        "Antimicrobial peptides",
+        "Minimum inhibitory concentration",
+        "Hemolytic activity",
+        "Protein language models",
+        "Stacking meta-regression",
+        "Homology-aware benchmarking",
+        "PepMetaStack",
+        "Machine learning"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
+      "url": "https://zenodo.org/records/25679107"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "1887344afea75f7368bb0b38",
+      "context_id": "85b3f2a10f7c5e88719dde58",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "2613777a7461fe038ef64067fdddca076f03034b259ee99a35075584f198966f",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Amun Code is an open-source parallel code for simulations of astrophysical fluids and plasmas. It solves the equations of hydrodynamics and magnetohydrodynamics in two and three dimensions on uniform or adaptively refined Cartesian meshes. It covers Newtonian flows with an isothermal or adiabatic equation of state, and special relativistic hydrodynamics and magnetohydrodynamics. The code uses Godunov-type finite-volume shock-capturing methods. These include the HLL, HLLC, HLLD, LHLLD, FORCE, GFORCE, Roe, KEPES and 5-wave relaxation approximate Riemann solvers, and TVD, PPM, LimO3, WENO and monotonicity-preserving reconstructions up to ninth order. Time integration uses strong-stability-preserving and embedded Runge&ndash;Kutta methods; the embedded ones control the time step from an error estimate. An optional a posteriori limiter replaces the fluxes of cells left in an unphysical state. Magnetic-divergence errors are controlled by generalized Lagrange multiplier cleaning. Viscosity, magnetic resistivity, passive scalars and stochastic turbulence driving (the Alvelius method or an Ornstein&ndash;Uhlenbeck process) support studies of turbulence, shocks and magnetic reconnection. Amun Code is written primarily in modern Fortran (2008 and later) and runs in parallel with hybrid MPI/OpenMP. Runs are configured through parameter files. Snapshots are written either in a native XML/binary format with integrity hashes and optional compression, or in HDF5, and restart snapshots let a run continue across jobs. AmunPy, a separate Python package, reads both formats. Amun Code is developed by Grzegorz Kowal and distributed under the GNU General Public License, version 3 or later. Version 1.2.0 collects the changes made since 1.1.0, including those of the patch releases 1.1.1 to 1.1.3, which have no Zenodo record. It adds the 5-wave relaxation solver for isothermal and adiabatic MHD, the LHLLD solver for adiabatic MHD, the FORCE and GFORCE solvers for all equation systems, an optional shock-flagged switch to HLL, the a posteriori MOOD limiter, a strong-stability-preserving embedded fourth-order integrator with a variant that needs less memory, and new options of the monotonicity-preserving limiter and of the refinement criteria. MHD runs clean the magnetic divergence at a different speed, which removes an instability in fast flows and changes their results. The Alvelius forcing now injects the expected power when it is confined to a part of the domain. Several defaults changed. See \"Upgrading from 1.1.3\" and the upgrading notes of 1.1.1 to 1.1.3 in CHANGELOG.md. This record contains the source archive and the User Manual (PDF).",
+      "tags": [
+        "magnetohydrodynamics",
+        "hydrodynamics",
+        "relativistic magnetohydrodynamics",
+        "astrophysical fluid dynamics",
+        "computational astrophysics",
+        "adaptive mesh refinement",
+        "finite volume methods",
+        "high-order shock-capturing schemes",
+        "Riemann solvers",
+        "turbulence",
+        "Fortran",
+        "MPI",
+        "OpenMP"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Amun Code",
+      "url": "https://zenodo.org/records/25534501"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "e40d2cfb6506cd7178baa612",
+      "context_id": "7f86341a2d5c3ded5702cb99",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "cbe2c3b1b3790e790bc82f8566371c14439e046eea094c4209c469e23041d4ff",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Finite-population certificates, packet-aware repair policies, trace replay, controlled validity simulations, and deterministic analysis for communication-efficient sensor reporting under packet loss.",
+      "tags": [
+        "sensor networks",
+        "packet loss",
+        "sequential auditing",
+        "finite-population inference",
+        "communication efficiency"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Certifying Sensor Reconstruction under Packet Loss: Revised Experiments",
+      "url": "https://zenodo.org/records/25664690"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -693,6 +689,48 @@
     },
     {
       "base_direction_id": "registry_provenance",
+      "candidate_id": "0c55e3f5e3ddacc88d933a98",
+      "context_id": "20a85997bb77bb11358cae21",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "5a624c9fb3580a4b92a3e371a378b996dd27289abf35ab8d72caadf5e7e2344f",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
+      "tags": [
+        "Antimicrobial peptides",
+        "Minimum inhibitory concentration",
+        "Hemolytic activity",
+        "Protein language models",
+        "Stacking meta-regression",
+        "Homology-aware benchmarking",
+        "PepMetaStack",
+        "Machine learning"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
+      "url": "https://zenodo.org/records/25679107"
+    },
+    {
+      "base_direction_id": "registry_provenance",
       "candidate_id": "a685008a010b1a86b390ca9c",
       "context_id": "1e53db0c7bac82eae804bc13",
       "delivery_preview_only": true,
@@ -904,13 +942,13 @@
       "url": "https://zenodo.org/records/25672611"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "374b06e57c2cfd7fdd85b9e9",
-      "context_id": "ed3539e966565fcb0e6b3a43",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0c55e3f5e3ddacc88d933a98",
+      "context_id": "988a71bd18b6cf706ae292f7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -920,27 +958,33 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "ablation",
+        "baseline",
+        "benchmark",
+        "provenance",
+        "reproducibility"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
+      "score": 19.0833,
       "source": "zenodo",
-      "source_context_sha256": "bd55467db42e63ac64c7c0fb5674bca35831be156742222500c4f36ebfc62fb2",
-      "source_published": "2026-12-26",
+      "source_context_sha256": "b0c992fdc02c2332393f316973053ff7a8134b2bdcf989e55013ea3273f2be84",
+      "source_published": "2026-12-27",
       "source_updated": "",
-      "summary": "Quantitative evaluation of alert-broker completeness, contaminant failure modes, and a hardened automated triage pipeline for bright rising Vera C. Rubin Observatory LSST transients targeting rapid spectroscopic follow-up. Public metadata intentionally omits unpublished target coordinates. The full manuscript PDF is access-restricted for archival preservation pending peer review.",
+      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
       "tags": [
-        "Vera C. Rubin Observatory",
-        "LSST",
-        "astronomical transients",
-        "alert brokers",
-        "spectroscopic follow-up"
+        "Antimicrobial peptides",
+        "Minimum inhibitory concentration",
+        "Hemolytic activity",
+        "Protein language models",
+        "Stacking meta-regression",
+        "Homology-aware benchmarking",
+        "PepMetaStack",
+        "Machine learning"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Broker Completeness, Contaminant Failure Modes, and Hardened Triage for Bright Rising Rubin/LSST Transients Targeting Rapid Spectroscopic Classification",
-      "url": "https://zenodo.org/records/25667755"
+      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
+      "url": "https://zenodo.org/records/25679107"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1196,6 +1240,84 @@
       "url": "https://zenodo.org/records/25678538"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0c55e3f5e3ddacc88d933a98",
+      "context_id": "61de429829dd81eb8dba0f92",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.625,
+      "source": "zenodo",
+      "source_context_sha256": "c5906c2eb4b177cc3ec1330d20a79b006933db54f2dea5c04c111bf5d1c3ba19",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
+      "tags": [
+        "Antimicrobial peptides",
+        "Minimum inhibitory concentration",
+        "Hemolytic activity",
+        "Protein language models",
+        "Stacking meta-regression",
+        "Homology-aware benchmarking",
+        "PepMetaStack",
+        "Machine learning"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
+      "url": "https://zenodo.org/records/25679107"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "f69cab6b9a8c7809c7758cd5",
+      "context_id": "70b9273488bb72d64e44f3ab",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "zenodo",
+      "source_context_sha256": "85df782e9c97ada6192eedae2ea22c9344e3bb1e294ee5712948660dafa0ee7b",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "🚀 Mafese 1.1.0 This release improves repeatability for metaheuristic feature selection and adds two methods published in 2026. It supports Python 3.8 and newer and requires Mealpy 3.1.0 or a later 3.x release. 🧪 New feature selection methods Gumbel upper-tail filter ranks numerical features by their positive upper-tail association with a binary target. Use FilterSelector(method=&quot;GUMBEL&quot;) . Paper Geometry-Supported Residual Feature Selection (GSR-FS) uses sample-pair geometry and permutation calibration to select nonredundant features without labels. Use UnsupervisedSelector(method=&quot;GSR-FS&quot;) with a fixed feature count or automatic stopping. Paper 🎲 Reproducibility and parallel trials A single seed controls Mealpy, the internal validation split, and unset estimator random states, including nested pipeline steps. Explicit estimator seeds take precedence. seed_ records the generated seed when seed=None . MultiMhaSelector gives each trial independent optimizer and problem state, with matched trial seeds across optimizers. Trial-level process scheduling now supports work across optimizers. In-memory results and best_fitness.csv record the seeds and actual execution mode. Fitness evaluation clones estimators so worker threads can evaluate different masks independently. Both MHA selectors now handle one-column input and report the correct feature count. 🐛 Fixes and migration notes Keep feature masks and column indices in sync after fit_transform() . Forward cross-validation and scoring options in SequentialSelector and default RecursiveSelector to Random Forest. Rank signed correlations by magnitude, round feature fractions up, and fix neighbor scoring for the Relief family. Handle singular variance-inflation calculations and signed values in the dispersion ratio and Yeo–Johnson transform. Respect inplace=False for data splits. get_dataset() raises ValueError for unknown datasets. MultiMhaSelector.fit(..., save_results=False) keeps results in memory and skips CSV output. The internal split now follows the MHA selector seed. Feature subsets and scores from earlier versions may differ even when the optimizer seed is the same. 🛠️ Compatibility, packaging and documentation Test Python 3.8 through 3.14 and build the Sphinx documentation in GitHub Actions. Update package builds, image exports, runnable examples, notebooks and reference links. Ship all 54 datasets in the wheel and source distribution. ✅ Verification The Python 3.8–3.14 matrix passed all 60 tests and doctests. All eight GitHub Actions jobs passed. CI run Full changelog · Compare v1.0.0 and v1.1.0",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Feature Selection using Metaheuristics Made Easy: Open Source MAFESE Library in Python",
+      "url": "https://zenodo.org/records/25689212"
+    },
+    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "a685008a010b1a86b390ca9c",
       "context_id": "5fd8170b6e5e77c292c0afca",
@@ -1276,6 +1398,49 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "TrustTags (OADS-003): Storage-Kernel Cell-Level Provenance, Monotonic Taint Lattices, and Wire Envelopes for Defeating Indirect Prompt Injection",
       "url": "https://zenodo.org/records/25658115"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0c55e3f5e3ddacc88d933a98",
+      "context_id": "d976810083b785a0edd83ada",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "zenodo",
+      "source_context_sha256": "3c0ea4706050f112c9e72213c651f8202ee08bc1b8791002d3544fc5323c795d",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
+      "tags": [
+        "Antimicrobial peptides",
+        "Minimum inhibitory concentration",
+        "Hemolytic activity",
+        "Protein language models",
+        "Stacking meta-regression",
+        "Homology-aware benchmarking",
+        "PepMetaStack",
+        "Machine learning"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
+      "url": "https://zenodo.org/records/25679107"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1384,6 +1549,46 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "A Digital-Twin-Enabled Framework for Context-Aware Reference-Speed Generation in Predictive Cruise Control",
       "url": "https://zenodo.org/records/25658652"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0e9416690d31bb1e8f789115",
+      "context_id": "9ef597a1ad64ae93bf942700",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0833,
+      "source": "zenodo",
+      "source_context_sha256": "00c5a542f4cbcc7ab5362b3d48e354fc1521f92cdda08e2c5d667c4a15c4e421",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "This archive contains analysis scripts, source-data manifests with recorded checksums, and aggregate derived results supporting a reconstructed secondary analysis of human pulmonary arterial hypertension (PAH) transcriptomics. It documents cross-accession identity auditing, discovery meta-analysis and external directionally concordant replication, bulk robustness, donor-aware cellular coverage and an exploratory CPXM1-only disease-by-sex interaction. Public source datasets and their original publications are referenced; original measurement matrices, individual clinical metadata, donor-level expression/pseudobulk, and third-party model binaries are not redistributed. No experimental validation or clinically established diagnostic or therapeutic claim is made. The archive is a reconstruction, not an independently timestamped historical analysis freeze. Source GEO accessions: GSE15197, GSE113439, GSE53408, GSE117261, GSE254617, GSE210248 and GSE169471. CC BY 4.0 applies to creator-owned original code and derived aggregate results; third-party materials retain their respective rights.",
+      "tags": [
+        "CPXM1",
+        "bioinformatics",
+        "transcriptomics",
+        "public data reuse",
+        "pseudobulk",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Computational reproducibility archive for sample-overlap-audited transcriptomic replication and donor-aware CPXM1 analysis in pulmonary arterial hypertension",
+      "url": "https://zenodo.org/records/25689022"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1718,203 +1923,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "AWP (OADS-014): Agent World Protocol — Transactional Blackboard, Write-Time Semantic Conflict Detection, and Cognitive Reactive Triggers for Multi-Agent Coordination",
       "url": "https://zenodo.org/records/25658182"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "d52dfef1f9aa96fa327ddd66",
-      "context_id": "b155f987c594f18d225d96e6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "provenance"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.75,
-      "source": "zenodo",
-      "source_context_sha256": "eea5d7f806516d98e1cf92acf151617ce64efb5f219819ed858d2fbe0f1ef693",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Formal open standard and defensive prior-art specification for CtxQL (OADS-004), a declarative SQL context compilation language unifying relational rows, quantized vector similarity, BM25 full-text search, and graph traversal into a single-snapshot, RLS-enforced, token-budgeted, KV-cache-prefix-stable ContextPack. Specifies the COMPILE CONTEXT grammar, three-zone KV_PREFIX_STABLE ordering algorithm, redundancy-penalized token knapsack, MVCC DELTA SINCE @scn streaming, and deterministic provenance citations with TrustTags envelopes. Explicitly separates verified shipped baseline metrics (HeliosDB-Nano (v5.5.0 line; v5.2.1-v5.3.1 baselines) and HeliosProxy (v3.4.0 line; v3.1.0+ WASM/replay baseline)) from the newly disclosed v0.1.0 open standard. Disclosure: AI-assisted drafting and formatting tools were used during preparation of this specification and preprint; all technical designs, claims, and architectural decisions were authored, reviewed, and verified by the human author.",
-      "tags": [
-        "CtxQL",
-        "OADS-004",
-        "context compilation",
-        "KV-cache optimization",
-        "prompt caching",
-        "hybrid RAG",
-        "Reciprocal Rank Fusion",
-        "token knapsack",
-        "MVCC delta streaming",
-        "Open Agent-Data Standards",
-        "defensive prior art",
-        "HeliosDB",
-        "Dimen Sigon OÜ"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "CtxQL (OADS-004): A Declarative, KV-Cache-Stable, Token-Budgeted Context Compilation Language for Multi-Modality Agentic Databases",
-      "url": "https://zenodo.org/records/25658117"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "fe5187fb3b36dde48ceb05c8",
-      "context_id": "f777a473b74826d03b448716",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "f89fed914556085ece935e9150438b8ae5217a455724675198378e0b293f7d73",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
-      "tags": [
-        "text-to-SQL",
-        "schema evolution",
-        "data evolution",
-        "benchmark",
-        "large language models"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "ChronoBench",
-      "url": "https://zenodo.org/records/25677636"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "fe5187fb3b36dde48ceb05c8",
-      "context_id": "85db4f0f37673d09116bead2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "469097eb7bee373ab18f1cb78c859423e3025bdadc783214658a89bdd8cce254",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
-      "tags": [
-        "text-to-SQL",
-        "schema evolution",
-        "data evolution",
-        "benchmark",
-        "large language models"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "ChronoBench",
-      "url": "https://zenodo.org/records/25677636"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fe5187fb3b36dde48ceb05c8",
-      "context_id": "6855f59c5e8fe99fec645449",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "226cd8c6e76e4885b7e610b4469459f8701101d659628c00cdd53d2e3f9b3658",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
-      "tags": [
-        "text-to-SQL",
-        "schema evolution",
-        "data evolution",
-        "benchmark",
-        "large language models"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "ChronoBench",
-      "url": "https://zenodo.org/records/25677636"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "260acacb10b23f76d5a96201",
-      "context_id": "e7c98734308ba6c8451fb204",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "dbc25369cb700fa685ab6103ca306cb87f6aa11fb0ef1fefb879c6f7b2c2da8a",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "DynDesignNDA computes model parameters, vector fields, oscillator couplings and control inputs from prescribed dynamical behavior. It supports smooth ordinary differential equations and discrete maps. Design targets include trajectory samples, event times, equilibrium locations, fold and Hopf bifurcations, periodic waveforms, Floquet multipliers and phase differences in oscillator networks. The package also constructs polynomial vector fields from local derivatives or planar orbit and phase-response data. The archive includes Python source code, an installable wheel, an offline reference manual, executable examples and numerical verification records for Windows, macOS and Linux. The examples have compared computed designs with analytical solutions, published benchmarks and independent simulations. &nbsp; Email: yuli0708@sydney.edu.au",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "DynDesignNDA, a Python package for inverse design of nonlinear dynamical systems",
-      "url": "https://zenodo.org/records/25641866"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
