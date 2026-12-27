@@ -1,17 +1,17 @@
 {
-  "batch_id": "e63bea6584daadc01a90",
+  "batch_id": "54e33c918bb1931cfde9",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fc58c8a8a55411e33f39058e",
-      "context_id": "ae9ec25344957bcd178db8b6",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "610220263fb2096ca9d07837",
+      "context_id": "68c3d61a416e788806c620c8",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,394 +21,40 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "zenodo",
-      "source_context_sha256": "17f10593a5c886e27de748b805cd8e57bba10391219f9ef90606acfba72a633a",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/f2c45ffe-cb63-4a2d-941d-e384b45d5e00 . The manuscript proposes a common language for deciding how long a degrading system can still be certified as able to perform its task. The central quantity is a task-weighted ratio R = δ‖WT⁻¹‖₂/τ, which compares the worst-case reconstruction error under bounded noise with a tolerance τ. Operation is certified while R ≤ 1. The author is careful to note that exceeding this value means loss of certification, not physical failure. The main results are as follows: Spectral scaling. For aligned diagonal modes, the order at which a singular value vanishes and the order at which its task weight grows add together, and the largest combined exponent governs the loss of certification. Viability under limited resources. For logarithmic margins h = −log R obeying the constant-coefficient model dh/dt = Mu − g, linear programming gives the minimum sustainable resource rate B*, exact finite-horizon conditions under rate and total budgets, and dual certificates that bound the certified duration. Worked illustrations. A four-mode example has B* = 8 and a certified horizon of 3.25/(8 − B) as B approaches 8 from below. Further illustrations cover fourth-order feedback, independent qubit dephasing, and a time-varying counterexample in which endpoint feasibility does not ensure path safety. I found no algebraic error in the stated results under their stated assumptions. The author is also commendably open about scope, and states that no new physical law, flight validation or quantum advantage is claimed. Contribution to the field. The advance is conceptual and organisational. The ingredients (inverse conditioning, linear programming duality, viability theory, barrier-type feedback and Pauli channel attenuation) are established, as the manuscript acknowledges. Its potential value lies in linking task-relative conditioning to a resource-limited certification horizon with a computable dual certificate. That link is useful, but the present version does not yet demonstrate it. The spectral and control parts are not connected by a derived model, the applications do not exercise the main theorems, and novelty relative to prior work has not been established. I consider the idea worth developing, but substantial revision is needed before its contribution can be assessed. Major issues 1. The control model is inconsistent with the spectral criticality that motivates it Sections 1 and 2 concern singular values that vanish as a power law, σ = C(t* − t)^p. Section 3 then assumes a constant drift g. These are different dynamics. With fixed weight, noise and tolerance, the power law gives dh/dt = −p/(t* − t), so the drift is not constant and diverges at the singularity. A constant g corresponds instead to exponential decay of σ, which has no finite-time singularity. The discrepancy matters in the manuscript's own example. For σ = ((100 − t)/100)⁴ and δw/τ = 10⁻⁴, certification ends at 90 s. Freezing the drift at its initial value predicts approximately 230 s. Freezing it at t = 50 s still predicts approximately 130 s. Because h is concave in time here, this extrapolation always overestimates the horizon, which is the unsafe direction. The remark that the affine model holds \"locally\" is therefore insufficient, since Theorems 1 and 2 are global statements in time. 2. The alignment assumption is restrictive, and its failure is not quantified The additive exponent rule and the modewise margins hᵢ both rely on W and T being simultaneously diagonal. The manuscript says that rotation \"may invalidate the scalar formula\" but does not show how severe the effect is. It can be severe. Take W = diag(1, ε²) and singular values (1, ε²) with ε = 0.01. In the aligned case ‖WT⁻¹‖₂ = 1. Rotating the right singular basis by only 0.01 rad raises it to approximately 100. A certificate based on aligned modes wou",
-      "tags": [
-        "Requested PREreview"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "PREreview of \"Task-Relative Spectral Criticality and Resource-Constrained Operational Survival: Mathematical Foundations and Applications to Aerospace and Quantum Systems\"",
-      "url": "https://zenodo.org/records/25667220"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "fc58c8a8a55411e33f39058e",
-      "context_id": "182065c872ae145f1a03e519",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "zenodo",
-      "source_context_sha256": "aa76694ed6dd396e04cd7002d13e1d362c46e94ef2db936035c405880ca2c2d2",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/f2c45ffe-cb63-4a2d-941d-e384b45d5e00 . The manuscript proposes a common language for deciding how long a degrading system can still be certified as able to perform its task. The central quantity is a task-weighted ratio R = δ‖WT⁻¹‖₂/τ, which compares the worst-case reconstruction error under bounded noise with a tolerance τ. Operation is certified while R ≤ 1. The author is careful to note that exceeding this value means loss of certification, not physical failure. The main results are as follows: Spectral scaling. For aligned diagonal modes, the order at which a singular value vanishes and the order at which its task weight grows add together, and the largest combined exponent governs the loss of certification. Viability under limited resources. For logarithmic margins h = −log R obeying the constant-coefficient model dh/dt = Mu − g, linear programming gives the minimum sustainable resource rate B*, exact finite-horizon conditions under rate and total budgets, and dual certificates that bound the certified duration. Worked illustrations. A four-mode example has B* = 8 and a certified horizon of 3.25/(8 − B) as B approaches 8 from below. Further illustrations cover fourth-order feedback, independent qubit dephasing, and a time-varying counterexample in which endpoint feasibility does not ensure path safety. I found no algebraic error in the stated results under their stated assumptions. The author is also commendably open about scope, and states that no new physical law, flight validation or quantum advantage is claimed. Contribution to the field. The advance is conceptual and organisational. The ingredients (inverse conditioning, linear programming duality, viability theory, barrier-type feedback and Pauli channel attenuation) are established, as the manuscript acknowledges. Its potential value lies in linking task-relative conditioning to a resource-limited certification horizon with a computable dual certificate. That link is useful, but the present version does not yet demonstrate it. The spectral and control parts are not connected by a derived model, the applications do not exercise the main theorems, and novelty relative to prior work has not been established. I consider the idea worth developing, but substantial revision is needed before its contribution can be assessed. Major issues 1. The control model is inconsistent with the spectral criticality that motivates it Sections 1 and 2 concern singular values that vanish as a power law, σ = C(t* − t)^p. Section 3 then assumes a constant drift g. These are different dynamics. With fixed weight, noise and tolerance, the power law gives dh/dt = −p/(t* − t), so the drift is not constant and diverges at the singularity. A constant g corresponds instead to exponential decay of σ, which has no finite-time singularity. The discrepancy matters in the manuscript's own example. For σ = ((100 − t)/100)⁴ and δw/τ = 10⁻⁴, certification ends at 90 s. Freezing the drift at its initial value predicts approximately 230 s. Freezing it at t = 50 s still predicts approximately 130 s. Because h is concave in time here, this extrapolation always overestimates the horizon, which is the unsafe direction. The remark that the affine model holds \"locally\" is therefore insufficient, since Theorems 1 and 2 are global statements in time. 2. The alignment assumption is restrictive, and its failure is not quantified The additive exponent rule and the modewise margins hᵢ both rely on W and T being simultaneously diagonal. The manuscript says that rotation \"may invalidate the scalar formula\" but does not show how severe the effect is. It can be severe. Take W = diag(1, ε²) and singular values (1, ε²) with ε = 0.01. In the aligned case ‖WT⁻¹‖₂ = 1. Rotating the right singular basis by only 0.01 rad raises it to approximately 100. A certificate based on aligned modes wou",
-      "tags": [
-        "Requested PREreview"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "PREreview of \"Task-Relative Spectral Criticality and Resource-Constrained Operational Survival: Mathematical Foundations and Applications to Aerospace and Quantum Systems\"",
-      "url": "https://zenodo.org/records/25667220"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "124d5a95fb09e19f689292dc",
-      "context_id": "e49a06ef865cc4a8f9495ee5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.75,
-      "source": "zenodo",
-      "source_context_sha256": "85661ad5ad8b0365ae046b94d156235193a30ea3791b514d1af2340794388d0e",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "v0.10.0 (2026-12-27) [!IMPORTANT] The definition of allele percentages has changed. Reads that match two or more alleles equally well are no longer included in the percentages (see below). Do not compare percentages directly with those of previous versions. Detection of low-frequency mutations depends on the read counts of both the sample and the control. The new error checks can suppress true variants. False positives remain possible, especially at low read counts. See Detection limit . 💥 Breaking Exclude reads classified as undetermined during assignment to reference alleles from Percent of reads . These reads were previously assigned to one of the alleles. Later, during clustering with --no-filter , ties between sequence patterns can still result in assignment to one group. read_summary.xlsx shows Number of undetermined reads , Percent of undetermined reads , and Alleles of undetermined reads for each sample. To estimate a percentage with all the classified reads as the denominator, multiply Percent of reads by (100 - Percent of undetermined reads ) / 100. This is slightly larger than the actual percentage when minor alleles (fewer than 5 reads or 0.5%) are removed, because Percent of reads is adjusted to 100% after their removal. Batch mode finishes with an error when any sample fails, after the remaining samples are analyzed. The names of all the failed samples are reported. 🌟 New Features Improve detection of multiple alleles with --no-filter . For reads assigned to the control reference with no knock-in sites, check recurring sequences, short insertions and combinations of substitutions before standard clustering. See simulation results and limitations . Reduce peak memory use by streaming consensus and control data and computing silhouette scores in small blocks. Share mutation processing between preprocessing and consensus calling. Show the absolute path to the results directory after single and batch analyses. Add six columns to read_summary.xlsx to help judge whether a minor allele really exists. No allele is removed by these indicators. Percent of full-length reads : the percentage of the reads that reach within 50 bases of both ends of the allele. Percent of reads with other large mutations : the percentage of the reads with a deletion, insertion, or inversion of 50 bases or more that the allele does not have. Percent of sample reads with the same mutation and Percent of control reads with the same mutation : how frequent the mutation of the allele is in the sample and in the control. The denominators are the reads that have the mutation, the original sequence, or the sequence of another reported allele at the locus. Mutations shared with a more or equally abundant allele are not evaluated, if the allele has others. When alleles share a large insertion, the mutations inside it are evaluated only in the sample. The columns are empty when no reads of the control can be evaluated, which is different from 0%. For an allele with the same sequence as the control allele, the column of the sample shows the percentage of the reads that have the original sequence at the mutations of the more abundant alleles. Possible sequencing errors of : a more abundant mutant allele from which the allele differs by only one or two bases. It is shown for an allele with the same sequence as the control allele only when its reads can be explained by errors that restore the original base, or when no reads have the original sequence. The latter can be a mixture of reads with different errors at the mutations, which can be reported as control intact of a few percent (e.g. in samples homozygous for the substitutions of a codon). A true control allele can also be shown when all of its few reads have errors near the mutations. Possible PCR chimera of : two alleles, twice or more as abundant as the allele, whose first and second parts compose it (e.g. an allele with only one of the two loxP sites). 🐛 Bug Fixes Reduce false alleles caused by seque",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "akikuno/DAJIN2: 0.10.0",
-      "url": "https://zenodo.org/records/25672611"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f1aaf512feb2672f8bf2fe7d",
-      "context_id": "e4e74542166d7619408a400d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "memory",
-        "representation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.125,
-      "source": "zenodo",
-      "source_context_sha256": "47b143ded3e55639c863247861a53178875de2aacfad47410589206e32b9d6b7",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "We consider the nearest-neighbor ferromagnetic Ising model on ℤ^d (d ≥ 2) at inverse temperature β &gt; 0 and external magnetic field h ≠ 0, and study its directional inverse correlation length τ(β, h; s) = −lim (1/n) log ⟨σ₀; σ(⌊ns⌋)⟩ (as n → ∞) for s ∈ S^(d−1). We prove that (β, h, s) ↦ τ(β, h; s) is jointly real analytic on {(β, h) ∈ (0, ∞) × ℝ : h ≠ 0} × S^(d−1), at all temperatures below, at, and above the critical point. As a consequence, for every β &gt; 0 and every direction s ∈ S^(d−1), the function h ↦ τ(β, h; s) is strictly increasing on (0, ∞). This answers the nonzero-field part of the first open problem in the survey of Ott and Velenik. The proof is short and avoids complexifying the transfer or Ruelle operator: it combines a complex-coupling Lee–Yang zero-free region with the two-constants theorem to control the pair function for complex (β, h), a fixed-cone cluster-weight comparison building on Ott's Ornstein–Zernike renewal theorem and Ott–Velenik memory percolation to continue the reciprocal Fourier–Laplace transform 1/Ĝ(β, h; ξ) uniformly in real (β, h), and an elementary cross lemma in several complex variables to pass from real to complex parameters. Lean 4 source: https://github.com/david44hello/paper_lattice-ising-analytic-correlation-length/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
-      "tags": [
-        "Ising model",
-        "inverse correlation length",
-        "real analyticity",
-        "Ornstein-Zernike theory",
-        "Lee-Yang theorem",
-        "random-current representation"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Any Nonzero Magnetic Field Makes the Lattice Ising Inverse Correlation Length Jointly Real Analytic Across All Temperatures",
-      "url": "https://zenodo.org/records/25645429"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "07de5ab9deeeecb1c78c15e1",
-      "context_id": "fadeae9f60917b6fb6a2e81b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "representation"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.1667,
-      "source": "zenodo",
-      "source_context_sha256": "61ecf6e2f7bf6d2e1024d28ecfa519c8f113a8e6b0a5a40886901da9f676ffb6",
-      "source_published": "2026-12-21",
-      "source_updated": "",
-      "summary": "Online garment selection is challenging because customers cannot physically assess how clothing corresponds to their body dimensions. This study presents a research framework that combines multi-view three-dimensional (3D) human avatar generation with geometry-based regional garment-fit analysis. Personalized body representations are reconstructed from front, side, and back photographs using the existing Part Attention Regressor (PARE) and Skinned Multi-Person Linear (SMPL) body model. Shape estimates from the individual views are combined to produce a single avatar representation. The generated mesh is scaled using the participant-provided height, and size-specific garment meshes are geometrically aligned with the avatar using bounding-box measurements and anatomical reference points. Regional fit is examined from the aligned body and garment geometry. The study evaluates avatar circumference estimates against manual tape measurements and reports qualitative garment-alignment observations and a preliminary fit classification evaluation. Results from nine participants produce a pooled circumference mean absolute error of 2.51 cm across 27 comparisons. The findings provide preliminary evidence for combining multi-view body reconstruction and geometric garment-fit assessment within a virtual try-on framework.",
-      "tags": [
-        "3D virtual try-on",
-        "multi-view avatar generation",
-        "SMPL",
-        "PARE",
-        "anthropometric measurement",
-        "geometric garment fit analysis"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Multi-View 3D Avatar Generation and Geometry-Based Garment Fit Analysis for Virtual Try-On",
-      "url": "https://zenodo.org/records/25657835"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "1887344afea75f7368bb0b38",
-      "context_id": "e5ef2e48832227fef8d251b0",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "memory",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "zenodo",
-      "source_context_sha256": "9f27961f9cef742d70fa74eba9f191d6a0e38a18a2beecc0633324903bfe3ff6",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Amun Code is an open-source parallel code for simulations of astrophysical fluids and plasmas. It solves the equations of hydrodynamics and magnetohydrodynamics in two and three dimensions on uniform or adaptively refined Cartesian meshes. It covers Newtonian flows with an isothermal or adiabatic equation of state, and special relativistic hydrodynamics and magnetohydrodynamics. The code uses Godunov-type finite-volume shock-capturing methods. These include the HLL, HLLC, HLLD, LHLLD, FORCE, GFORCE, Roe, KEPES and 5-wave relaxation approximate Riemann solvers, and TVD, PPM, LimO3, WENO and monotonicity-preserving reconstructions up to ninth order. Time integration uses strong-stability-preserving and embedded Runge&ndash;Kutta methods; the embedded ones control the time step from an error estimate. An optional a posteriori limiter replaces the fluxes of cells left in an unphysical state. Magnetic-divergence errors are controlled by generalized Lagrange multiplier cleaning. Viscosity, magnetic resistivity, passive scalars and stochastic turbulence driving (the Alvelius method or an Ornstein&ndash;Uhlenbeck process) support studies of turbulence, shocks and magnetic reconnection. Amun Code is written primarily in modern Fortran (2008 and later) and runs in parallel with hybrid MPI/OpenMP. Runs are configured through parameter files. Snapshots are written either in a native XML/binary format with integrity hashes and optional compression, or in HDF5, and restart snapshots let a run continue across jobs. AmunPy, a separate Python package, reads both formats. Amun Code is developed by Grzegorz Kowal and distributed under the GNU General Public License, version 3 or later. Version 1.2.0 collects the changes made since 1.1.0, including those of the patch releases 1.1.1 to 1.1.3, which have no Zenodo record. It adds the 5-wave relaxation solver for isothermal and adiabatic MHD, the LHLLD solver for adiabatic MHD, the FORCE and GFORCE solvers for all equation systems, an optional shock-flagged switch to HLL, the a posteriori MOOD limiter, a strong-stability-preserving embedded fourth-order integrator with a variant that needs less memory, and new options of the monotonicity-preserving limiter and of the refinement criteria. MHD runs clean the magnetic divergence at a different speed, which removes an instability in fast flows and changes their results. The Alvelius forcing now injects the expected power when it is confined to a part of the domain. Several defaults changed. See \"Upgrading from 1.1.3\" and the upgrading notes of 1.1.1 to 1.1.3 in CHANGELOG.md. This record contains the source archive and the User Manual (PDF).",
-      "tags": [
-        "magnetohydrodynamics",
-        "hydrodynamics",
-        "relativistic magnetohydrodynamics",
-        "astrophysical fluid dynamics",
-        "computational astrophysics",
-        "adaptive mesh refinement",
-        "finite volume methods",
-        "high-order shock-capturing schemes",
-        "Riemann solvers",
-        "turbulence",
-        "Fortran",
-        "MPI",
-        "OpenMP"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Amun Code",
-      "url": "https://zenodo.org/records/25534501"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "3bca8f29cd451b527b7bd736",
-      "context_id": "8d0436418c2c8a51273a2e9b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
+        "provenance",
+        "reproducibility",
         "reverse"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
+      "score": 13.3333,
       "source": "zenodo",
-      "source_context_sha256": "2945f67d0e5ca6fdce1c39f26d75695152802d6334286f2a1a7de37035801ab7",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Does changing a natural-language prerequisite reverse an unmodified instruction-tuned model's decision to end its turn before it answers? This preregistration specifies 25,654 generations from google/gemma-4-31B-it across 127 message pairs, with thinking enabled and disabled. The four modules examine semantic embodiment, prerequisite reassignment, the Hebrew SHIN DOT, and Door and Key with a matched Arabic book probe. Instruction languages are English, Spanish, Russian, Japanese and Simplified Chinese. The primary English comparison holds each user input fixed. Both mismatches must select the assistant turn terminator as the sole generated token (ID 106). Both matches and both controls without a rule must yield visible answers. The study measures the termination margin, sampled termination rates and exact output bytes separately. Bidirectional activation transfers test 60 residual locations and 1,920 attention heads at the first generated position and after a generated thought closes. The latter comparisons include identical token histories under different rules. Counterbalanced English assignments place both possible prerequisites in each system message. A single selector token determines which word governs. The study tests transfer at independently selected sites in both listing orders. The archive contains exact messages and encodings, 9 forecasts, frozen schedules, collection and analysis code, offline verification tools and SHA-256 checksums. GitHub preregistration release · Source at the registered commit Archive SHA-256 77cce53300f17140fb00cbb6d5b7ff94d6c6c20ab4f906cf688d1813755cf414",
-      "tags": [
-        "binding condition",
-        "turn termination",
-        "Gemma 4",
-        "preregistration",
-        "activation patching",
-        "mechanistic interpretability",
-        "multilingual language models",
-        "Semantic Void"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Natural-Language Binding Conditions and Native Turn Termination in Gemma 4 31B",
-      "url": "https://zenodo.org/records/25646007"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "c169df5f39cf5e431177ec25",
-      "context_id": "7befec8ec372fd3749f304c8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "zenodo",
-      "source_context_sha256": "48cb441fda7665e2577eeb34d84ea6dab54ee02a6604386aae32f71aa03b5603",
+      "source_context_sha256": "984b341a4408b3d1a61bf0a01a12e22920fde0fb522416be200c5560cfd7df38",
       "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "Cross-Silo Bridge: SEA-AD links lower L2_3IT_1 neuronal CUL9 RNA to AD pathology; outside AD, UBE2F-neddylated CUL9-RBX1 promotes proteasomal clearance of cytosolic cytochrome c opposed by APAF1 (PMID 25028717; PMID 38605244), though L4IT_1 APAF1/CYCS mapping and Cul9/Parkin mouse redundancy leave causality unresolved (PMID 33037272). Abstract Upper-layer cortical excitatory neurons degenerate progressively in Alzheimer's disease (AD), yet bulk transcriptomics and GWAS miss stress-dependent post-transcriptional switches governing whether sublethal mitochondrial cytochrome c release triggers apoptosis. Outside AD, intracellular CUL9 assembles with RBX1 via UBE2F-dependent neddylation (PMID 38605244) to promote proteasomal clearance of cytosolic cytochrome c, opposed by APAF1 in mouse neurons (PMID 25028717), although combined Cul9 and Parkin loss left redundancy unresolved (PMID 33037272). Dosage constraints are bidirectional: Cul9 deletion causes aneuploidy and tumors (PMID 21487039; PMID 24793696), whereas excess cytoplasmic CUL9 sequesters p53 and associates with acute myeloid leukemia p53 inactivation and colorectal ferroptosis resistance (PMID 12526791; PMID 26408402; PMID 35505093). In human SEA-AD cortex, CUL9 RNA declines with pathology in L2_3IT_1 excitatory neurons (slope -0.1601, adjusted P = 0.01047; PMI adjusted P = 1.0), whereas choroid plexus expression rises (GSE110226 log2 fold change 0.4341, P = 0.01267). CUL9 lacks fine-mapped AD GWAS colocalization, with unresolved regional attribution across coding neighbors SRF, DNPH1, TTBK1, and PTK7 plus trajectory-free antisense loci CUL9-AS1 and SRF-AS1; RNA alone also cannot establish active ligase levels or causality. Given its intracellular 7554-bp coding sequence, unassessed structural druggability, strong loss-of-function constraint (LOEUF 0.349), and peripheral-biased expression (CNS-to-periphery log2 ratio -0.6983), transient LNP-delivered nucleoside-modified mRNA restoring unstressed cytosolic CUL9 is prioritized. A month-1 human iPSC upper-layer neuron pilot pairing antisense-sparing depletion with wild-type or RING2-mutant mRNA rescue and brief MG132 blockade will distinguish impaired proteasomal cytochrome c clearance from adaptive downregulation. Pre-Registered Gating Card Assay System: Mature human iPSC-derived upper-layer cortical excitatory neurons from &gt;=3 donors treated with soluble amyloid-beta vs vehicle, comparing two antisense-sparing CUL9 RNA depletion reagents outside the CUL9-AS1 overlap, LNP-delivered nucleoside-modified wild-type or RING2 thioester-acceptor-alanine-mutant CUL9 mRNA rescue (retaining neddylation, assembly, and RBX1/p53 binding), and brief post-release MG132 proteasome blockade across a fractionation time course. Primary Go Gates Month-1 LNP mRNA titration: &gt;=80% of viable, subtype-marked neurons individually reach donor-matched unstressed cytosolic CUL9 levels while delivery control preserves baseline viability. Active ligase engagement: confirm total CUL9 and UBE2F-dependent neddylated-to-total CUL9 ratio in RBX1-associated complexes, plus verified soluble amyloid-beta-induced endogenous CUL9 decline before apoptosis. Release-equivalence gate: mitochondrial-pellet cytochrome c depletion (normalized to retained mitochondrial marker with verified fraction purity) stays within +/-15% of matched control through the early clearance window, including MG132 comparisons. Locus-specificity gate: all six flagged neighboring transcripts (SRF, CUL9-AS1, DNPH1, SRF-AS1, TTBK1, PTK7) remain within +/-20% of matched control before overt cell loss. Minimum worthwhile efficacy (paired donor-level benefit): &gt;=20% reduction in post-release cytosolic cytochrome c exposure and &gt;=10-percentage-point reduction in 48-hour apoptosis, with worsening after depletion reversed by wild-type rescue. Mechanistic specificity: brief post-release MG132 blockade abolishes wild-type clearance acceleration at equivalent mitochondrial release, and RING2",
+      "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values. An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz . This is a preprint. The computational checks do not constitute independent peer review. This edition corresponds to repository commit 66ad86c10cda0f55d6d0021c05bf9480d9edf8b7 .",
       "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "CUL9",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
+        "Generalized Notation Notation",
+        "active inference",
+        "reproducibility",
+        "visualization",
+        "provenance",
+        "mutual information",
+        "missing data",
+        "expected free energy"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reduced excitatory-neuron CUL9 expression in Alzheimer's disease implicates impaired proteasomal clearance of cytosolic cytochrome c [Hypothesis #040 · CUL9]",
-      "url": "https://zenodo.org/records/25672588"
+      "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
+      "url": "https://zenodo.org/records/25662399"
     },
     {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "c169df5f39cf5e431177ec25",
-      "context_id": "6506c46c8f9cda9902120c87",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "zenodo",
-      "source_context_sha256": "aee60713361ee6f704bff928df7170e22cbe114c8954956e6b3bd8eec6f50186",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Cross-Silo Bridge: SEA-AD links lower L2_3IT_1 neuronal CUL9 RNA to AD pathology; outside AD, UBE2F-neddylated CUL9-RBX1 promotes proteasomal clearance of cytosolic cytochrome c opposed by APAF1 (PMID 25028717; PMID 38605244), though L4IT_1 APAF1/CYCS mapping and Cul9/Parkin mouse redundancy leave causality unresolved (PMID 33037272). Abstract Upper-layer cortical excitatory neurons degenerate progressively in Alzheimer's disease (AD), yet bulk transcriptomics and GWAS miss stress-dependent post-transcriptional switches governing whether sublethal mitochondrial cytochrome c release triggers apoptosis. Outside AD, intracellular CUL9 assembles with RBX1 via UBE2F-dependent neddylation (PMID 38605244) to promote proteasomal clearance of cytosolic cytochrome c, opposed by APAF1 in mouse neurons (PMID 25028717), although combined Cul9 and Parkin loss left redundancy unresolved (PMID 33037272). Dosage constraints are bidirectional: Cul9 deletion causes aneuploidy and tumors (PMID 21487039; PMID 24793696), whereas excess cytoplasmic CUL9 sequesters p53 and associates with acute myeloid leukemia p53 inactivation and colorectal ferroptosis resistance (PMID 12526791; PMID 26408402; PMID 35505093). In human SEA-AD cortex, CUL9 RNA declines with pathology in L2_3IT_1 excitatory neurons (slope -0.1601, adjusted P = 0.01047; PMI adjusted P = 1.0), whereas choroid plexus expression rises (GSE110226 log2 fold change 0.4341, P = 0.01267). CUL9 lacks fine-mapped AD GWAS colocalization, with unresolved regional attribution across coding neighbors SRF, DNPH1, TTBK1, and PTK7 plus trajectory-free antisense loci CUL9-AS1 and SRF-AS1; RNA alone also cannot establish active ligase levels or causality. Given its intracellular 7554-bp coding sequence, unassessed structural druggability, strong loss-of-function constraint (LOEUF 0.349), and peripheral-biased expression (CNS-to-periphery log2 ratio -0.6983), transient LNP-delivered nucleoside-modified mRNA restoring unstressed cytosolic CUL9 is prioritized. A month-1 human iPSC upper-layer neuron pilot pairing antisense-sparing depletion with wild-type or RING2-mutant mRNA rescue and brief MG132 blockade will distinguish impaired proteasomal cytochrome c clearance from adaptive downregulation. Pre-Registered Gating Card Assay System: Mature human iPSC-derived upper-layer cortical excitatory neurons from &gt;=3 donors treated with soluble amyloid-beta vs vehicle, comparing two antisense-sparing CUL9 RNA depletion reagents outside the CUL9-AS1 overlap, LNP-delivered nucleoside-modified wild-type or RING2 thioester-acceptor-alanine-mutant CUL9 mRNA rescue (retaining neddylation, assembly, and RBX1/p53 binding), and brief post-release MG132 proteasome blockade across a fractionation time course. Primary Go Gates Month-1 LNP mRNA titration: &gt;=80% of viable, subtype-marked neurons individually reach donor-matched unstressed cytosolic CUL9 levels while delivery control preserves baseline viability. Active ligase engagement: confirm total CUL9 and UBE2F-dependent neddylated-to-total CUL9 ratio in RBX1-associated complexes, plus verified soluble amyloid-beta-induced endogenous CUL9 decline before apoptosis. Release-equivalence gate: mitochondrial-pellet cytochrome c depletion (normalized to retained mitochondrial marker with verified fraction purity) stays within +/-15% of matched control through the early clearance window, including MG132 comparisons. Locus-specificity gate: all six flagged neighboring transcripts (SRF, CUL9-AS1, DNPH1, SRF-AS1, TTBK1, PTK7) remain within +/-20% of matched control before overt cell loss. Minimum worthwhile efficacy (paired donor-level benefit): &gt;=20% reduction in post-release cytosolic cytochrome c exposure and &gt;=10-percentage-point reduction in 48-hour apoptosis, with worsening after depletion reversed by wild-type rescue. Mechanistic specificity: brief post-release MG132 blockade abolishes wild-type clearance acceleration at equivalent mitochondrial release, and RING2",
-      "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "CUL9",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Reduced excitatory-neuron CUL9 expression in Alzheimer's disease implicates impaired proteasomal clearance of cytosolic cytochrome c [Hypothesis #040 · CUL9]",
-      "url": "https://zenodo.org/records/25672588"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "3bca8f29cd451b527b7bd736",
-      "context_id": "55f51d9c23225c1c66423d39",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "zenodo",
-      "source_context_sha256": "3bdf267dac4d335111f76b6b71b4d8ac0bf859bf7a4f8033f40d6cd16c453af6",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Does changing a natural-language prerequisite reverse an unmodified instruction-tuned model's decision to end its turn before it answers? This preregistration specifies 25,654 generations from google/gemma-4-31B-it across 127 message pairs, with thinking enabled and disabled. The four modules examine semantic embodiment, prerequisite reassignment, the Hebrew SHIN DOT, and Door and Key with a matched Arabic book probe. Instruction languages are English, Spanish, Russian, Japanese and Simplified Chinese. The primary English comparison holds each user input fixed. Both mismatches must select the assistant turn terminator as the sole generated token (ID 106). Both matches and both controls without a rule must yield visible answers. The study measures the termination margin, sampled termination rates and exact output bytes separately. Bidirectional activation transfers test 60 residual locations and 1,920 attention heads at the first generated position and after a generated thought closes. The latter comparisons include identical token histories under different rules. Counterbalanced English assignments place both possible prerequisites in each system message. A single selector token determines which word governs. The study tests transfer at independently selected sites in both listing orders. The archive contains exact messages and encodings, 9 forecasts, frozen schedules, collection and analysis code, offline verification tools and SHA-256 checksums. GitHub preregistration release · Source at the registered commit Archive SHA-256 77cce53300f17140fb00cbb6d5b7ff94d6c6c20ab4f906cf688d1813755cf414",
-      "tags": [
-        "binding condition",
-        "turn termination",
-        "Gemma 4",
-        "preregistration",
-        "activation patching",
-        "mechanistic interpretability",
-        "multilingual language models",
-        "Semantic Void"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Natural-Language Binding Conditions and Native Turn Termination in Gemma 4 31B",
-      "url": "https://zenodo.org/records/25646007"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
+      "base_direction_id": "registry_provenance",
       "candidate_id": "547ce647ab68f73b47a71772",
-      "context_id": "861f1150caf95d9d6f0e8bc8",
+      "context_id": "30e9b7ed381ba1bda5417830",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -418,14 +64,15 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "multi-agent",
-        "recovery"
+        "provenance",
+        "recovery",
+        "reproducibility"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
+      "score": 10.375,
       "source": "zenodo",
-      "source_context_sha256": "05a72e1e517b2b88783fc8c9248fad4b19c6879173dab9db3ad78220b5bccd73",
+      "source_context_sha256": "a61a52fa0cf3014c39669cc149471b7853ca2d1d81d42e3e059401554dde87ff",
       "source_published": "2026-12-26",
       "source_updated": "",
       "summary": "A message between independently specified models can arrive several computational steps after its evidence was produced. An operator may also need to interrupt a run for review or recover from an ambiguous external request. We describe a single-host coordinator that composes participant calls over an explicit logical clock, records their inputs and evidence, and checks the result after restart. The tested system routed four deliveries between separately authored finite-discrete Generalized Notation Notation (GNN) models. The inferred probability of a ringing beacon progressed from 0.8 to 8/9 and remained 8/9 on the feedback step. In a second experiment, a model, a loopback language-model protocol fixture, a scripted reviewer and an authenticated worker completed four calls with a single provider request. At 8,192 retained emissions, an indexed lookup selected the same pending input in a median 0.128 ms, compared with 45.223 ms for a full-ledger read. These measurements characterize typed routing, local recovery and one database access pattern. They provide reproducible boundaries for extending model families, participant adapters and deployment settings. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-orchestrate . This is a preprint. The computational checks do not constitute independent peer review. This edition corresponds to repository commit 8e6335b22cf92aef53b18ed512406973bdeadcdd .",
@@ -444,13 +91,324 @@
       "url": "https://zenodo.org/records/25662397"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "fd53c328a504abf3db1bf999",
-      "context_id": "e042e185eb5713f682ad4d39",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "30e4fa8062be5e278fc9afc6",
+      "context_id": "b682b30d8ad76a87018af19c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "6683ada1ffb2e62cfdaff2bfb846e1ed9c49941db3048dba3b5fa69cd16f6bfa",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "This dataset provides pixel-level and facility-level estimates of photovoltaic (PV) panel fractional cover in Japan, together with reference data and a Python script for statistical verification. PV panel fractional cover was estimated at a spatial resolution of 20 m by combining high-resolution aerial imagery, convolutional neural network (CNN)-based panel segmentation, and the Photovoltaic Spectral Index (PVSI) derived from Sentinel-2 observations. The resulting fractional-cover estimates were used to quantify the estimated area occupied by PV panels within mapped PV facility footprints. The dataset comprises three main components. Pixel-level model evaluation &mdash; Reference PV fractions and out-of-fold predictions from four regression models evaluated through ten-fold grouped cross-validation, covering 160,487 pixels across 2,886 sites in Japan. Facility-level external evaluation &mdash; Comparisons of original facility polygon areas, CNN-derived reference panel areas from aerial imagery, and Sentinel-2-based panel area estimates for 100 PV facilities. Nationwide estimation &mdash; Facility-level estimates of PV panel areas and fractional cover for Japanese PV facilities in the TZ-SAM inventory, based on Sentinel-2 observations acquired in 2024. The dataset includes all 8,163 facilities and their valid observation coverage. Of these, 8,149 facilities met the minimum valid coverage criterion of 95% and were included in the nationwide analysis. The archived data support independent verification of the principal statistical results and reconstruction of plots illustrating the following aspects of the study. Relationships between reference PV fractions and model predictions. Comparative performance of regression models and PVSI temporal aggregation approaches. Improvements in panel area estimation relative to original facility polygon areas. Differences in estimation accuracy across aerial photograph acquisition periods. Nationwide panel area estimates and latitudinal variations in PV fractional cover. The dataset may also support further research on solar energy inventories, land-use assessment, and the spatial characterization of photovoltaic installations. How to use Download all files into the same directory and run verify.py using Python 3 with NumPy, pandas, and PyArrow installed. python verify.py The script recalculates the principal statistical results and verifies their consistency with the reported values. Detailed variable definitions, calculation procedures, and information on the scope of reproducibility are provided in README.md . Data sources The PV facility inventory was derived from the TransitionZero Solar Asset Mapper (Q1 2024) , distributed under the CC BY-NC 4.0 license . High-resolution aerial photographs were obtained from the Geospatial Information Authority of Japan (GSI). Copernicus Sentinel-2 Level-2A surface reflectance data were accessed through the Microsoft Planetary Computer.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Photovoltaic panel fractional cover and panel area estimates for solar facilities in Japan using Sentinel-2 and aerial imagery",
+      "url": "https://zenodo.org/records/25645862"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "dc8e6fb757a093ad23a5d31a",
+      "context_id": "8e73bb7864fd1762ce863ee2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "8a394cc0df37e7546dd04dfde63d87ee3a8556e8c3e38f34ee5ad8dd14a5deba",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
+      "tags": [
+        "KP26",
+        "compression",
+        "preservation",
+        "verification",
+        "reproducibility",
+        "Merkle tree",
+        "SHA-256"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
+      "url": "https://zenodo.org/records/25660261"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "804b8f499bf0e1f41a460a94",
+      "context_id": "8d255ae5bb56263fa74b0d65",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "3708b49b4c51fc1d4fb95eb4849cdbebd924c56557c3c298549f0dd5538a4467",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "This repository provides reproducibility materials for the UA-MOACS research study, including MATLAB R2019a and Python source scripts, frozen experimental reports, dataset manifests, calibration records, statistical analysis scripts, reference numerical results, figures, and documentation. The statistical replay was verified against 16 archived experimental-report packages, reproducing 45 numerical CSV files and 12 analytical figures. The package supports reproducibility of the reported offline statistical analyses. Raw third-party images and the original trained model checkpoints are not included in this release. Requirements and procedures for full experimental reproduction are documented in the repository.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reproducibility Materials for Uncertainty-Aware Multi-Objective Adaptive Compressive Sensing for Joint Image Reconstruction and Risk-Aware Watermark",
+      "url": "https://zenodo.org/records/25667060"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "e2dab861a64c7ca3c0df2aa3",
+      "context_id": "81e4bc3637a29c5ddf472d2e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "4a7ad7e582f7326d0212ce61a104afaf8eb62596c683a832cbb7a5bb86ef58d8",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Preservation-contract storage: exact, perceptual and regenerative modes, measured quality gates, SHA-256/Merkle-sealed .kp26 containers, an independent verifier, a chunk store with parity repair, and the KP26 Shrink OS app. A research prototype: every result measured so far is exploratory. The plan for the confirmatory benchmark is registered on OSF: DOI 10.17605/OSF.IO/SBDA3. All archived versions: DOI 10.5281/zenodo.25616747.",
+      "tags": [
+        "KP26",
+        "compression",
+        "preservation",
+        "verification",
+        "reproducibility",
+        "Merkle tree",
+        "SHA-256"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "KP26 Shrink: Verifiable Adaptive Storage and Reconstruction Engine",
+      "url": "https://zenodo.org/records/25667554"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "f0c8b23f24c89b4bf63e1d1f",
+      "context_id": "8b5d71f1cfcb09cd737b06b9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "b3547a3cefad4a1fdf4507e1166b9342969b22e5244c5251db7f6daed1af6532",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "This dataset documents four 48-hour field campaigns conducted at Stephens Lake, Franklin, Tennessee, USA, in October 2024, February 2025, April 2025, and July 2025. The dataset includes physicochemical water quality measurements, major and trace element concentrations, carbon chemistry, stable isotope compositions of dissolved inorganic carbon and water, hourly lake metabolism model inputs and outputs, and coupled carbon-model results. The combined dataset aligns field measurements and model results by season and timestamp while distinguishing discrete observations from interpolated model inputs and modeled outputs. Supporting files include the original source tables, a combined Excel workbook, a data dictionary, provenance information, and documentation to facilitate reproducibility and reuse. The adapted LakeMetabolizer OLS workflow is available at https://github.com/mahirtajwar/LakeMetabolizer-OLS-TimeSeries.&nbsp; The coupled carbon model is available at https://github.com/johncayers/DielLakeCarbon.",
+      "tags": [
+        "lake metabolism",
+        "diel variability",
+        "carbon cycling",
+        "carbonate equilibrium",
+        "stable isotopes",
+        "water chemistry",
+        "LakeMetabolizer"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Diel and seasonal water chemistry, stable isotope, lake metabolism and carbon-model data for Stephens Lake, Tennessee (2024–2025)",
+      "url": "https://zenodo.org/records/25665918"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "a685008a010b1a86b390ca9c",
+      "context_id": "7ebc0747785c685baa94af79",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "7430098858018a29d0b3ed45300b809265ced796b2cdc2cb865cc9bec1f91b33",
+      "source_published": "",
+      "source_updated": "2026-12-26T07:53:06Z",
+      "summary": "Strategy-free research workflow: Train/OOS/PIT/Holdout, provenance, data quality and reproducibility. Synthetic examples only. | Trao đổi AI, Quant, Bot trade: https://t.me/donkquantlab · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "CrossProductionSense/quowtu",
+      "url": "https://github.com/CrossProductionSense/quowtu"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "1bda1831c624f1407e4a453f",
+      "context_id": "7aecccd75f872d407ce6469f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "e3f878389ae37a5972d43fba340865a36ad043f5ea16be2e88e86bc98985876c",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "NovaFabric is self-hosted, open-source replay and evidence infrastructure for AI agents and agentic systems. It captures agent executions as portable, secret-scanned Run Capsules and provides replay, behavioral and structural diff, lineage, cryptographic provenance, assurance, and audit around those executions. The same capture layer can wrap general commands and runs entirely in the user's own infrastructure, from local environments through Kubernetes to SLURM/HPC, with no accounts and no telemetry. It is built around five primitives &mdash; Asset Registry, Run Capsule, Replay, Lineage, and Evidence Bundle &mdash; with two replay modes (mocked and the experimental intervention mode) and three capsule checks (forensic, exact, semantic). Run Capsules can be sealed with the user&rsquo;s own key; sealing is opt-in. Evidence Bundle file digests and signatures can be checked offline with sha256sum and an ed25519 verifier; the full check uses nova verify or the bundle's own recipe. Interoperates with established specifications rather than inventing formats: OpenTelemetry GenAI semantic conventions, in-toto/DSSE, RFC 3161 timestamping, W3C PROV, OpenLineage, and CycloneDX.",
+      "tags": [
+        "reproducibility",
+        "provenance",
+        "AI agents",
+        "large language models",
+        "evidence",
+        "audit",
+        "lineage",
+        "replay",
+        "research software",
+        "high-performance computing",
+        "OpenTelemetry",
+        "in-toto",
+        "AI governance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "NovaFabric: replayable, verifiable execution evidence for AI agents",
+      "url": "https://zenodo.org/records/25669241"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "abfa49896f5abc64702ac0c1",
+      "context_id": "32565ee843aa4ad3c24c40fd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "c7c96e65b706252583f94b41f19258d5a02508c7830a3af7223d9f44bd334048",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "The KP26 Method is the shared blueprint used across the public KP26 Research Lab repositories to make AI and computational work checkable by anyone: freeze and register the plan first, derive all randomness from one master seed, fingerprint every file with SHA-256, let code write every reported number, prove the pipeline on known answers first, and report everything including failures. This release holds the method text, a seed standard, a 20-item checklist, a guide for applying the method to any kind of project, and kp26kit, a dependency-free Python reference toolkit. Licence: code AGPL-3.0-only, or a commercial licence from KP26 Research Lab (see COMMERCIAL.md). Method documents: CC BY-NC-ND 4.0, or a commercial licence from KP26 Research Lab. KP26 Research Lab is the author's personal research name (independent; not a registered company). Conducted independently; not an official Brunel University London project. Use of AI assistance: an AI assistant (Claude, by Anthropic) helped write and test the code and draft documents under the author's direction; the method and every key decision are the author's, who takes full responsibility for the work.",
+      "tags": [
+        "reproducibility",
+        "preregistration",
+        "open science",
+        "research software",
+        "provenance",
+        "random seeds",
+        "SHA-256",
+        "Merkle root"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The KP26 Method: a blueprint for checkable AI and computational research, with the kp26kit toolkit",
+      "url": "https://zenodo.org/records/25659992"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "fc58c8a8a55411e33f39058e",
+      "context_id": "149c5f15b46747fab5a66992",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -461,20 +419,62 @@
       ],
       "keyword_hits": [
         "inverse",
-        "recovery"
+        "reconstruction"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.625,
+      "score": 8.875,
       "source": "zenodo",
-      "source_context_sha256": "0f61ce5b9086afdfaf13aeaea7dc470d88fe4ac70a05df82c1963e87d80f1fcf",
-      "source_published": "2026-12-27",
+      "source_context_sha256": "6b2c0c290bd8bd9d31beaf850281156833cc508457496e92bfa8590a8ba9f472",
+      "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "For heat-bath dynamics on a three-dimensional Ising torus at fixed inverse temperature above criticality, we study visits to magnetization levels in a field of order L^(−1). With a prescribed observation window and recovery interval, the stopped sequence of attempts admits an independent-trial approximation in total variation. We identify the sharp criterion for a marked Poisson approximation of the full sequence of attempt times and describe the empirical distribution of small droplets in failed attempts. For ordinary first visits, the logarithms of adjacent spectral time scales differ by o(L^(−1/2)). After entrance, passage over a diverging number of spin levels of order at most √L converges, in local units, to Brownian first passage.",
-      "tags": [],
+      "summary": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/f2c45ffe-cb63-4a2d-941d-e384b45d5e00 . The manuscript proposes a common language for deciding how long a degrading system can still be certified as able to perform its task. The central quantity is a task-weighted ratio R = δ‖WT⁻¹‖₂/τ, which compares the worst-case reconstruction error under bounded noise with a tolerance τ. Operation is certified while R ≤ 1. The author is careful to note that exceeding this value means loss of certification, not physical failure. The main results are as follows: Spectral scaling. For aligned diagonal modes, the order at which a singular value vanishes and the order at which its task weight grows add together, and the largest combined exponent governs the loss of certification. Viability under limited resources. For logarithmic margins h = −log R obeying the constant-coefficient model dh/dt = Mu − g, linear programming gives the minimum sustainable resource rate B*, exact finite-horizon conditions under rate and total budgets, and dual certificates that bound the certified duration. Worked illustrations. A four-mode example has B* = 8 and a certified horizon of 3.25/(8 − B) as B approaches 8 from below. Further illustrations cover fourth-order feedback, independent qubit dephasing, and a time-varying counterexample in which endpoint feasibility does not ensure path safety. I found no algebraic error in the stated results under their stated assumptions. The author is also commendably open about scope, and states that no new physical law, flight validation or quantum advantage is claimed. Contribution to the field. The advance is conceptual and organisational. The ingredients (inverse conditioning, linear programming duality, viability theory, barrier-type feedback and Pauli channel attenuation) are established, as the manuscript acknowledges. Its potential value lies in linking task-relative conditioning to a resource-limited certification horizon with a computable dual certificate. That link is useful, but the present version does not yet demonstrate it. The spectral and control parts are not connected by a derived model, the applications do not exercise the main theorems, and novelty relative to prior work has not been established. I consider the idea worth developing, but substantial revision is needed before its contribution can be assessed. Major issues 1. The control model is inconsistent with the spectral criticality that motivates it Sections 1 and 2 concern singular values that vanish as a power law, σ = C(t* − t)^p. Section 3 then assumes a constant drift g. These are different dynamics. With fixed weight, noise and tolerance, the power law gives dh/dt = −p/(t* − t), so the drift is not constant and diverges at the singularity. A constant g corresponds instead to exponential decay of σ, which has no finite-time singularity. The discrepancy matters in the manuscript's own example. For σ = ((100 − t)/100)⁴ and δw/τ = 10⁻⁴, certification ends at 90 s. Freezing the drift at its initial value predicts approximately 230 s. Freezing it at t = 50 s still predicts approximately 130 s. Because h is concave in time here, this extrapolation always overestimates the horizon, which is the unsafe direction. The remark that the affine model holds \"locally\" is therefore insufficient, since Theorems 1 and 2 are global statements in time. 2. The alignment assumption is restrictive, and its failure is not quantified The additive exponent rule and the modewise margins hᵢ both rely on W and T being simultaneously diagonal. The manuscript says that rotation \"may invalidate the scalar formula\" but does not show how severe the effect is. It can be severe. Take W = diag(1, ε²) and singular values (1, ε²) with ε = 0.01. In the aligned case ‖WT⁻¹‖₂ = 1. Rotating the right singular basis by only 0.01 rad raises it to approximately 100. A certificate based on aligned modes wou",
+      "tags": [
+        "Requested PREreview"
+      ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Nucleation attempts and local passage times on the three-dimensional Ising torus",
-      "url": "https://zenodo.org/records/25672890"
+      "title": "PREreview of \"Task-Relative Spectral Criticality and Resource-Constrained Operational Survival: Mathematical Foundations and Applications to Aerospace and Quantum Systems\"",
+      "url": "https://zenodo.org/records/25667220"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "791ac23ec3ec64c3551558d5",
+      "context_id": "8c3d1f03c11d1d0700367525",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "audit trail",
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "2c0ee430e3413780788a24a1af413f9cd3466350d37ba4657c7d241ce16b92cd",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Autonomous agents built on large language models (LLMs) read untrusted content (web pages, emails, documents, tool outputs) and then act through privileged tools such as email, file systems, payments and code execution. This collapses the separation between data and instructions and creates a systemic confused-deputy problem: an attacker who controls any text the agent reads may steer it to exercise the user's authority. Current defences (input filtering, instruction hierarchies, model-level hardening) are probabilistic and degrade under adaptive attack. We propose PACT (Provenance-Attenuated Capability Tokens), an architecture-level defence that enforces security outside the model. PACT combines five mechanisms: (1) signed provenance labels on every context segment; (2) a conservative taint-propagation rule refined by typed quarantined extraction; (3) capability tokens whose effective scope is attenuated as a function of accumulated taint, together with a formally defined session taint budget, replacing the binary allow/deny decisions of prior work with a graded response; (4) a user-signed intent commitment that bounds the action space for the session; and (5) declassification gates backed by a hash-chained audit trail. We formalise a noninterference-style property, give a proof sketch under explicit assumptions, compare PACT with the closest architectural defence (CaMeL), and describe a reproducible evaluation protocol, including an over-tainting metric, based on agent-security benchmarks. PACT shifts agent security from \"make the model resist manipulation\" to \"make manipulation unable to reach dangerous sinks.\" Limitations are stated candidly.",
+      "tags": [
+        "LLM agents",
+        "prompt injection",
+        "information-flow control",
+        "capability security",
+        "confused deputy",
+        "provenance"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Provenance-Attenuated Capability Tokens for Securing Autonomous LLM Agents Against Indirect Prompt Injection",
+      "url": "https://zenodo.org/records/25657074"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -559,48 +559,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Diel and seasonal water chemistry, stable isotope, lake metabolism and carbon-model data for Stephens Lake, Tennessee (2024–2025)",
       "url": "https://zenodo.org/records/25665918"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "7fc6287d220b2b6f2a30016f",
-      "context_id": "a9dab538194336e9dfb655ef",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::COUNTEREVIDENCE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.0417,
-      "source": "zenodo",
-      "source_context_sha256": "03cd191b81e1e337619ef6a9c7df5d0849274c9e7a8fda8276729e98558e6eda",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values. An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz . This is a preprint. The computational checks do not constitute independent peer review.",
-      "tags": [
-        "Generalized Notation Notation",
-        "active inference",
-        "reproducibility",
-        "visualization",
-        "provenance",
-        "mutual information",
-        "missing data",
-        "expected free energy"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
-      "url": "https://zenodo.org/records/25644693"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -946,6 +904,45 @@
       "url": "https://zenodo.org/records/25672611"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "374b06e57c2cfd7fdd85b9e9",
+      "context_id": "ed3539e966565fcb0e6b3a43",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "bd55467db42e63ac64c7c0fb5674bca35831be156742222500c4f36ebfc62fb2",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Quantitative evaluation of alert-broker completeness, contaminant failure modes, and a hardened automated triage pipeline for bright rising Vera C. Rubin Observatory LSST transients targeting rapid spectroscopic follow-up. Public metadata intentionally omits unpublished target coordinates. The full manuscript PDF is access-restricted for archival preservation pending peer review.",
+      "tags": [
+        "Vera C. Rubin Observatory",
+        "LSST",
+        "astronomical transients",
+        "alert brokers",
+        "spectroscopic follow-up"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Broker Completeness, Contaminant Failure Modes, and Hardened Triage for Bright Rising Rubin/LSST Transients Targeting Rapid Spectroscopic Classification",
+      "url": "https://zenodo.org/records/25667755"
+    },
+    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "791ac23ec3ec64c3551558d5",
       "context_id": "85318e55f5edbd1e4bd9d883",
@@ -1032,49 +1029,6 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "7fc6287d220b2b6f2a30016f",
-      "context_id": "2e05b0e283e7937c0856cf29",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "provenance",
-        "reproducibility"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.3333,
-      "source": "zenodo",
-      "source_context_sha256": "dd771bafb88cae9ebc73befd13279085538409659f74a3e222a64cf4c7c0d318",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "A declared message route identifies a possible relationship. A recorded delivery describes a particular event. We implement offline views that link routes, recorded deliveries and explicitly disclosed belief samples to corresponding tables. In a two-model beacon experiment the coordinator records four deliveries over three ticks, three completed calls and thirteen journal events. In a separate run, a verified export from two selected ports retains ringing-state probabilities of 0.8, 8/9 and 8/9 and the two categorical observations used by the selected publishers. Separate panels retain the identity and state coordinates of each source. Two native PyMDP controlled-filter receipts report final probabilities of approximately 0.718 and 0.924 for the second state after different actions under the same observation sequence. Exact input and output digests make it possible to reproduce the reports and check the plotted values. An analytic extension compares two observation channels with identical delivery rates. Losing one quarter of the readings independently reverses the preferred control under uniform report preferences. Erasing the same fraction only from one identifiable reading preserves its information. We then bound all rules that decide whether to erase a reading using just its value and independent randomness. For this model, the first possible tie occurs at approximately 9.03 percent loss. At 25 percent loss the surviving information ranges from 0.143020 to 0.213621 nats. The software, the evidence files and the sources of this paper are in the repository ActiveInferenceInstitute/gnn-viz . This is a preprint. The computational checks do not constitute independent peer review.",
-      "tags": [
-        "Generalized Notation Notation",
-        "active inference",
-        "reproducibility",
-        "visualization",
-        "provenance",
-        "mutual information",
-        "missing data",
-        "expected free energy"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Offline visual inspection of GNN routes, deliveries and belief trajectories",
-      "url": "https://zenodo.org/records/25644693"
-    },
-    {
-      "base_direction_id": "registry_provenance",
       "candidate_id": "3dcdcfe48a8f6c75293a148b",
       "context_id": "ceeef997000c60983bb63290",
       "delivery_preview_only": true,
@@ -1120,6 +1074,126 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "TrustTags (OADS-003): Storage-Kernel Cell-Level Provenance, Monotonic Taint Lattices, and Wire Envelopes for Defeating Indirect Prompt Injection",
       "url": "https://zenodo.org/records/25658115"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "9a8dab36ae5292d0c4cf5540",
+      "context_id": "ee34057124dd598abb89315a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "4fec2eabdaa8cb18b2952bafe24d0c2617d7b2f7ed6e79b3559223c9d2abee63",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose Refresh, a synchronous elimination algorithm that compares each candidate with a weighted average of its rivals. We derive optimal weights from per-model query lower bounds for finite benchmarks. Refresh updates the weights periodically using observed paired score differences, without historical data. We prove that Refresh controls the probability of selecting a suboptimal model on every fixed score table and simultaneously attains all per-model lower bounds in our asymptotic regime. At the same error tolerance, our method outperforms all baselines in both average query cost across benchmarks and mean query cost on the worst benchmark. Corresponding author: Qiufen Xia ( qiufenxia@dlut.edu.cn ).",
+      "tags": [
+        "Best-arm identification",
+        "Large language model evaluation",
+        "Finite population inference",
+        "Sequential testing",
+        "E-processes"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://zenodo.org/records/25678538"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "9a8dab36ae5292d0c4cf5540",
+      "context_id": "2103a467874b94c502882bdb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "214e25d852c16099b9c7844395e9780c09a74eca96f64cca6c71ab0e202f8677",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose Refresh, a synchronous elimination algorithm that compares each candidate with a weighted average of its rivals. We derive optimal weights from per-model query lower bounds for finite benchmarks. Refresh updates the weights periodically using observed paired score differences, without historical data. We prove that Refresh controls the probability of selecting a suboptimal model on every fixed score table and simultaneously attains all per-model lower bounds in our asymptotic regime. At the same error tolerance, our method outperforms all baselines in both average query cost across benchmarks and mean query cost on the worst benchmark. Corresponding author: Qiufen Xia ( qiufenxia@dlut.edu.cn ).",
+      "tags": [
+        "Best-arm identification",
+        "Large language model evaluation",
+        "Finite population inference",
+        "Sequential testing",
+        "E-processes"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://zenodo.org/records/25678538"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "9a8dab36ae5292d0c4cf5540",
+      "context_id": "074b31905f6d3a35fbd8730a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "c972d96c6f024b838946bef2bf2fafdf3e084869c4b28637cd621e44e5530254",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose Refresh, a synchronous elimination algorithm that compares each candidate with a weighted average of its rivals. We derive optimal weights from per-model query lower bounds for finite benchmarks. Refresh updates the weights periodically using observed paired score differences, without historical data. We prove that Refresh controls the probability of selecting a suboptimal model on every fixed score table and simultaneously attains all per-model lower bounds in our asymptotic regime. At the same error tolerance, our method outperforms all baselines in both average query cost across benchmarks and mean query cost on the worst benchmark. Corresponding author: Qiufen Xia ( qiufenxia@dlut.edu.cn ).",
+      "tags": [
+        "Best-arm identification",
+        "Large language model evaluation",
+        "Finite population inference",
+        "Sequential testing",
+        "E-processes"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "url": "https://zenodo.org/records/25678538"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1566,105 +1640,6 @@
       "url": "https://zenodo.org/records/25667554"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "485096b6e6761f7d3f457192",
-      "context_id": "4d69e7101def3f009cf6d1f5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "zenodo",
-      "source_context_sha256": "69870a9da3aa640f9b291e9060df592f2e295e711842c606575cbb7172a59166",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Replication package for 'Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan'. It contains Python code that downloads public Taiwanese data (MOPS monthly revenue tables, Ministry of Economic Affairs export orders, Ministry of Finance customs trade, National Development Council indicators, Central Bank balance of payments, DGBAS quarterly real GDP), builds the firm-month revenue panel and reproduces every table and figure; the official open data used; two files compiled from press reports (first-release export orders and MOEA one-month-ahead projections, with sources); result tables; and the research log in which each test's specification and decision rule were recorded before it was run; analyses chosen after seeing results are marked 'post hoc'. MOPS HTML pages are not redistributed; code/fetch_mops.py downloads them. See README.md for the run order. Version 2 adds: the comparison of monthly with quarterly-timed revenue (code/apjae_frequency.py), the firm-level reporting-entity test (code/apjae_entity.py), the scale comparison of listed-firm revenue with export orders (code/apjae_coverage.py), the quarterly real GDP nowcast (code/apjae_gdp.py, data_y/gdp_real_q.csv), their result tables, and the corresponding research-log entries (sections 23 to 26). Version 3 corrects the run order in README.md (code/revision_check.py now runs before code/final_tables.py; code/jof_aggregation_select.py and the other scripts are described) and regenerates result tables that had been written before the last change to the shared data loader (tables 8 to 12 and three supporting files; quoted numbers change only in the last digit, listed in README.md). code/fetch_mops.py now reports pages that fail to download instead of skipping them. It adds data_raw_manifest.csv, which lists the 900 MOPS pages used in the paper with checksums, and code/check_raw_manifest.py, which compares a new download with them. MOPS updates past pages, so a later download can differ slightly; README.md ('Data vintage') reports the effect of a fresh download made on 24 November 2026. Version 4 accompanies the revised manuscript, retitled 'Mandatory Monthly Revenue Disclosure as a Source of Macroeconomic Information: Evidence from Taiwan' and organized around three hypotheses. It adds one test specified in advance (research log, entry 27): code/jifma_freq_vs_delay.py assumes that quarterly revenue is released ten days after the quarter ends, so that only the reporting frequency differs from the monthly disclosures, and writes out/jifma_freq_vs_delay.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 5 adds one test specified in advance (research log, entry 28): whether the revenue disclosures improve forecasts of US goods imports by partner country, which the US Census Bureau publishes about five weeks after the month ends. code/jifma_h4_census.py collects the imports from the public Census country trade pages (data_y/census_us_imports.csv), and code/jifma_h4.py runs the test and writes out/jifma_h4.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 6 accompanies the retitled manuscript, now organized into eight sections; supporting_information.md uses the new section numbers. It adds tests specified in advance in two research-log entries. Entry 29 contains three robustness checks: code/jifma_robustness_checks.py adds Taiwan's manufacturing purchasing managers' index (data_y/ndc_pmi.csv, National Development Council open data) to the benchmark, leaves out the pandemic months, and adds last month's revenue to the benchmark, and writes out/jifma_robustness_checks.csv. Entry 30 divides export orders into those filled abroad and those filled in Taiwan with the Ministry of Economic Affairs overseas production ratio (data_y/overseas_ratio.csv); code/jifma_orders_abroad.py writes out/j",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Replication package: Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan",
-      "url": "https://zenodo.org/records/25645959"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "485096b6e6761f7d3f457192",
-      "context_id": "36be7895e468865c3e64a7c5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "zenodo",
-      "source_context_sha256": "a35ded323cae937db4ae66780b9ee9e2dcb74df5853be696625064b76acf1fc8",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Replication package for 'Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan'. It contains Python code that downloads public Taiwanese data (MOPS monthly revenue tables, Ministry of Economic Affairs export orders, Ministry of Finance customs trade, National Development Council indicators, Central Bank balance of payments, DGBAS quarterly real GDP), builds the firm-month revenue panel and reproduces every table and figure; the official open data used; two files compiled from press reports (first-release export orders and MOEA one-month-ahead projections, with sources); result tables; and the research log in which each test's specification and decision rule were recorded before it was run; analyses chosen after seeing results are marked 'post hoc'. MOPS HTML pages are not redistributed; code/fetch_mops.py downloads them. See README.md for the run order. Version 2 adds: the comparison of monthly with quarterly-timed revenue (code/apjae_frequency.py), the firm-level reporting-entity test (code/apjae_entity.py), the scale comparison of listed-firm revenue with export orders (code/apjae_coverage.py), the quarterly real GDP nowcast (code/apjae_gdp.py, data_y/gdp_real_q.csv), their result tables, and the corresponding research-log entries (sections 23 to 26). Version 3 corrects the run order in README.md (code/revision_check.py now runs before code/final_tables.py; code/jof_aggregation_select.py and the other scripts are described) and regenerates result tables that had been written before the last change to the shared data loader (tables 8 to 12 and three supporting files; quoted numbers change only in the last digit, listed in README.md). code/fetch_mops.py now reports pages that fail to download instead of skipping them. It adds data_raw_manifest.csv, which lists the 900 MOPS pages used in the paper with checksums, and code/check_raw_manifest.py, which compares a new download with them. MOPS updates past pages, so a later download can differ slightly; README.md ('Data vintage') reports the effect of a fresh download made on 24 November 2026. Version 4 accompanies the revised manuscript, retitled 'Mandatory Monthly Revenue Disclosure as a Source of Macroeconomic Information: Evidence from Taiwan' and organized around three hypotheses. It adds one test specified in advance (research log, entry 27): code/jifma_freq_vs_delay.py assumes that quarterly revenue is released ten days after the quarter ends, so that only the reporting frequency differs from the monthly disclosures, and writes out/jifma_freq_vs_delay.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 5 adds one test specified in advance (research log, entry 28): whether the revenue disclosures improve forecasts of US goods imports by partner country, which the US Census Bureau publishes about five weeks after the month ends. code/jifma_h4_census.py collects the imports from the public Census country trade pages (data_y/census_us_imports.csv), and code/jifma_h4.py runs the test and writes out/jifma_h4.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 6 accompanies the retitled manuscript, now organized into eight sections; supporting_information.md uses the new section numbers. It adds tests specified in advance in two research-log entries. Entry 29 contains three robustness checks: code/jifma_robustness_checks.py adds Taiwan's manufacturing purchasing managers' index (data_y/ndc_pmi.csv, National Development Council open data) to the benchmark, leaves out the pandemic months, and adds last month's revenue to the benchmark, and writes out/jifma_robustness_checks.csv. Entry 30 divides export orders into those filled abroad and those filled in Taiwan with the Ministry of Economic Affairs overseas production ratio (data_y/overseas_ratio.csv); code/jifma_orders_abroad.py writes out/j",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Replication package: Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan",
-      "url": "https://zenodo.org/records/25645959"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "485096b6e6761f7d3f457192",
-      "context_id": "2cab90c6ca6ee312c90ef06f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "zenodo",
-      "source_context_sha256": "086a039d69494dfb533155c08771dcadf958dd45af1bb3082213f32bbd96e84c",
-      "source_published": "2026-12-26",
-      "source_updated": "",
-      "summary": "Replication package for 'Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan'. It contains Python code that downloads public Taiwanese data (MOPS monthly revenue tables, Ministry of Economic Affairs export orders, Ministry of Finance customs trade, National Development Council indicators, Central Bank balance of payments, DGBAS quarterly real GDP), builds the firm-month revenue panel and reproduces every table and figure; the official open data used; two files compiled from press reports (first-release export orders and MOEA one-month-ahead projections, with sources); result tables; and the research log in which each test's specification and decision rule were recorded before it was run; analyses chosen after seeing results are marked 'post hoc'. MOPS HTML pages are not redistributed; code/fetch_mops.py downloads them. See README.md for the run order. Version 2 adds: the comparison of monthly with quarterly-timed revenue (code/apjae_frequency.py), the firm-level reporting-entity test (code/apjae_entity.py), the scale comparison of listed-firm revenue with export orders (code/apjae_coverage.py), the quarterly real GDP nowcast (code/apjae_gdp.py, data_y/gdp_real_q.csv), their result tables, and the corresponding research-log entries (sections 23 to 26). Version 3 corrects the run order in README.md (code/revision_check.py now runs before code/final_tables.py; code/jof_aggregation_select.py and the other scripts are described) and regenerates result tables that had been written before the last change to the shared data loader (tables 8 to 12 and three supporting files; quoted numbers change only in the last digit, listed in README.md). code/fetch_mops.py now reports pages that fail to download instead of skipping them. It adds data_raw_manifest.csv, which lists the 900 MOPS pages used in the paper with checksums, and code/check_raw_manifest.py, which compares a new download with them. MOPS updates past pages, so a later download can differ slightly; README.md ('Data vintage') reports the effect of a fresh download made on 24 November 2026. Version 4 accompanies the revised manuscript, retitled 'Mandatory Monthly Revenue Disclosure as a Source of Macroeconomic Information: Evidence from Taiwan' and organized around three hypotheses. It adds one test specified in advance (research log, entry 27): code/jifma_freq_vs_delay.py assumes that quarterly revenue is released ten days after the quarter ends, so that only the reporting frequency differs from the monthly disclosures, and writes out/jifma_freq_vs_delay.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 5 adds one test specified in advance (research log, entry 28): whether the revenue disclosures improve forecasts of US goods imports by partner country, which the US Census Bureau publishes about five weeks after the month ends. code/jifma_h4_census.py collects the imports from the public Census country trade pages (data_y/census_us_imports.csv), and code/jifma_h4.py runs the test and writes out/jifma_h4.csv. README.md, research_log.md and supporting_information.md are updated accordingly. No other script or result changed. Version 6 accompanies the retitled manuscript, now organized into eight sections; supporting_information.md uses the new section numbers. It adds tests specified in advance in two research-log entries. Entry 29 contains three robustness checks: code/jifma_robustness_checks.py adds Taiwan's manufacturing purchasing managers' index (data_y/ndc_pmi.csv, National Development Council open data) to the benchmark, leaves out the pandemic months, and adds last month's revenue to the benchmark, and writes out/jifma_robustness_checks.csv. Entry 30 divides export orders into those filled abroad and those filled in Taiwan with the Ministry of Economic Affairs overseas production ratio (data_y/overseas_ratio.csv); code/jifma_orders_abroad.py writes out/j",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Replication package: Nowcasting Export Orders with Listed Firms' Monthly Revenue Disclosures: Evidence from Taiwan",
-      "url": "https://zenodo.org/records/25645959"
-    },
-    {
       "base_direction_id": "registry_provenance",
       "candidate_id": "3c4db075d05330b0e1756448",
       "context_id": "cd84bd92bd1de110cca60273",
@@ -1792,6 +1767,123 @@
       "url": "https://zenodo.org/records/25658117"
     },
     {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fe5187fb3b36dde48ceb05c8",
+      "context_id": "f777a473b74826d03b448716",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "f89fed914556085ece935e9150438b8ae5217a455724675198378e0b293f7d73",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
+      "tags": [
+        "text-to-SQL",
+        "schema evolution",
+        "data evolution",
+        "benchmark",
+        "large language models"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ChronoBench",
+      "url": "https://zenodo.org/records/25677636"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "fe5187fb3b36dde48ceb05c8",
+      "context_id": "85db4f0f37673d09116bead2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "469097eb7bee373ab18f1cb78c859423e3025bdadc783214658a89bdd8cce254",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
+      "tags": [
+        "text-to-SQL",
+        "schema evolution",
+        "data evolution",
+        "benchmark",
+        "large language models"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ChronoBench",
+      "url": "https://zenodo.org/records/25677636"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "fe5187fb3b36dde48ceb05c8",
+      "context_id": "6855f59c5e8fe99fec645449",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "226cd8c6e76e4885b7e610b4469459f8701101d659628c00cdd53d2e3f9b3658",
+      "source_published": "2026-12-27",
+      "source_updated": "",
+      "summary": "ChronoBench is a text-to-SQL benchmark for evolving databases. It takes 26 databases of BIRD and Spider through six cumulative versions, with explicit schema changes (renamed, split and rescaled tables and columns) and silent changes that alter only the stored values (recoded and reformatted values). The questions stay the same, and at every version the gold SQL of every question returns the answer of the original version, up to recoded output values. Each database also has a store of verified question-SQL exemplars, so that the benchmark can measure how well a deployed text-to-SQL system keeps its exemplars, value index and column profiles valid. ChronoBench.zip holds the benchmark: ChronoBench-BIRD (11 databases, 346 exemplars, 329 questions) and ChronoBench-Spider (15 databases, 458 exemplars, 335 questions), two further data splits with their databases, the deterministic builder and checksums. ChronoSQL_code_and_results.zip holds the code of ChronoSQL, the baselines and all experiments, together with the raw and aggregated results of the paper \"ChronoSQL: Towards Text-to-SQL State Maintenance under Database Evolution\". Version 2.0 corrects the gold SQL of 25 questions of the main split at the versions t4 and t5, adds the databases of the two further splits, and updates the code and the results. README.md lists the changes.",
+      "tags": [
+        "text-to-SQL",
+        "schema evolution",
+        "data evolution",
+        "benchmark",
+        "large language models"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "ChronoBench",
+      "url": "https://zenodo.org/records/25677636"
+    },
+    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "260acacb10b23f76d5a96201",
       "context_id": "e7c98734308ba6c8451fb204",
@@ -1816,72 +1908,6 @@
       "score": 8.6667,
       "source": "zenodo",
       "source_context_sha256": "dbc25369cb700fa685ab6103ca306cb87f6aa11fb0ef1fefb879c6f7b2c2da8a",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "DynDesignNDA computes model parameters, vector fields, oscillator couplings and control inputs from prescribed dynamical behavior. It supports smooth ordinary differential equations and discrete maps. Design targets include trajectory samples, event times, equilibrium locations, fold and Hopf bifurcations, periodic waveforms, Floquet multipliers and phase differences in oscillator networks. The package also constructs polynomial vector fields from local derivatives or planar orbit and phase-response data. The archive includes Python source code, an installable wheel, an offline reference manual, executable examples and numerical verification records for Windows, macOS and Linux. The examples have compared computed designs with analytical solutions, published benchmarks and independent simulations. &nbsp; Email: yuli0708@sydney.edu.au",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "DynDesignNDA, a Python package for inverse design of nonlinear dynamical systems",
-      "url": "https://zenodo.org/records/25641866"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "124d5a95fb09e19f689292dc",
-      "context_id": "e1888b3b1066666bbcd63be1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "9ebe8632ebb1cfa9f8cffc4d7683fe74eabb2e45dac61453e6f1604cc484e3e5",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "v0.10.0 (2026-12-27) [!IMPORTANT] The definition of allele percentages has changed. Reads that match two or more alleles equally well are no longer included in the percentages (see below). Do not compare percentages directly with those of previous versions. Detection of low-frequency mutations depends on the read counts of both the sample and the control. The new error checks can suppress true variants. False positives remain possible, especially at low read counts. See Detection limit . 💥 Breaking Exclude reads classified as undetermined during assignment to reference alleles from Percent of reads . These reads were previously assigned to one of the alleles. Later, during clustering with --no-filter , ties between sequence patterns can still result in assignment to one group. read_summary.xlsx shows Number of undetermined reads , Percent of undetermined reads , and Alleles of undetermined reads for each sample. To estimate a percentage with all the classified reads as the denominator, multiply Percent of reads by (100 - Percent of undetermined reads ) / 100. This is slightly larger than the actual percentage when minor alleles (fewer than 5 reads or 0.5%) are removed, because Percent of reads is adjusted to 100% after their removal. Batch mode finishes with an error when any sample fails, after the remaining samples are analyzed. The names of all the failed samples are reported. 🌟 New Features Improve detection of multiple alleles with --no-filter . For reads assigned to the control reference with no knock-in sites, check recurring sequences, short insertions and combinations of substitutions before standard clustering. See simulation results and limitations . Reduce peak memory use by streaming consensus and control data and computing silhouette scores in small blocks. Share mutation processing between preprocessing and consensus calling. Show the absolute path to the results directory after single and batch analyses. Add six columns to read_summary.xlsx to help judge whether a minor allele really exists. No allele is removed by these indicators. Percent of full-length reads : the percentage of the reads that reach within 50 bases of both ends of the allele. Percent of reads with other large mutations : the percentage of the reads with a deletion, insertion, or inversion of 50 bases or more that the allele does not have. Percent of sample reads with the same mutation and Percent of control reads with the same mutation : how frequent the mutation of the allele is in the sample and in the control. The denominators are the reads that have the mutation, the original sequence, or the sequence of another reported allele at the locus. Mutations shared with a more or equally abundant allele are not evaluated, if the allele has others. When alleles share a large insertion, the mutations inside it are evaluated only in the sample. The columns are empty when no reads of the control can be evaluated, which is different from 0%. For an allele with the same sequence as the control allele, the column of the sample shows the percentage of the reads that have the original sequence at the mutations of the more abundant alleles. Possible sequencing errors of : a more abundant mutant allele from which the allele differs by only one or two bases. It is shown for an allele with the same sequence as the control allele only when its reads can be explained by errors that restore the original base, or when no reads have the original sequence. The latter can be a mixture of reads with different errors at the mutations, which can be reported as control intact of a few percent (e.g. in samples homozygous for the substitutions of a codon). A true control allele can also be shown when all of its few reads have errors near the mutations. Possible PCR chimera of : two alleles, twice or more as abundant as the allele, whose first and second parts compose it (e.g. an allele with only one of the two loxP sites). 🐛 Bug Fixes Reduce false alleles caused by seque",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "akikuno/DAJIN2: 0.10.0",
-      "url": "https://zenodo.org/records/25672611"
-    },
-    {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "260acacb10b23f76d5a96201",
-      "context_id": "73daf959f272c95487332d58",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "bacdcf616aea453e74db416a5f774ef98e1ce5288355618676d5a1d47fa6de5f",
       "source_published": "2026-12-25",
       "source_updated": "",
       "summary": "DynDesignNDA computes model parameters, vector fields, oscillator couplings and control inputs from prescribed dynamical behavior. It supports smooth ordinary differential equations and discrete maps. Design targets include trajectory samples, event times, equilibrium locations, fold and Hopf bifurcations, periodic waveforms, Floquet multipliers and phase differences in oscillator networks. The package also constructs polynomial vector fields from local derivatives or planar orbit and phase-response data. The archive includes Python source code, an installable wheel, an offline reference manual, executable examples and numerical verification records for Windows, macOS and Linux. The examples have compared computed designs with analytical solutions, published benchmarks and independent simulations. &nbsp; Email: yuli0708@sydney.edu.au",
