@@ -1,17 +1,17 @@
 {
-  "batch_id": "2cb544240c5a49ae4c80",
+  "batch_id": "44f6f7c67a1e1206f7c0",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "683c41f7ff5806e4bb1fb4cd",
-      "context_id": "45a20da1dcee608c2675df27",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "49a10c1f5473fbbe3b5a6bdd",
+      "context_id": "e92d434a74f00eb0241b60db",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,33 +21,49 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "continual learning",
-        "world model"
+        "provenance",
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.2083,
-      "source": "arxiv",
-      "source_context_sha256": "cf712d1f547e2f641c7c06c967c1fd3a9f72891a8780f6489d7241c52d7ed6d5",
-      "source_published": "2026-12-29T08:51:45Z",
-      "source_updated": "2026-12-29T08:51:45Z",
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "75fa9599a2ebbf36e213f058cc96987c8177460c869532dfa221062d132389ee",
+      "source_published": "",
+      "source_updated": "2026-12-30T09:59:12Z",
+      "summary": "Job-runner template for research tools: run Python, C++, Rust, Java, R, Julia or container-image tools locally or on SLURM, with logs, artifacts, sweeps, pipelines and RO-Crate provenance. SQLite or PostgreSQL, no Docker needed.",
       "tags": [
-        "cs.RO",
-        "cs.AI"
+        "apptainer",
+        "containers",
+        "fastapi",
+        "hpc",
+        "job-runner",
+        "nextjs",
+        "postgresql",
+        "provenance",
+        "python",
+        "reproducibility",
+        "research-software",
+        "ro-crate",
+        "scientific-computing",
+        "slurm",
+        "sqlite",
+        "template",
+        "typescript",
+        "workflow"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "url": "https://arxiv.org/abs/2612.46224v1"
+      "title": "bibymaths/runbase",
+      "url": "https://github.com/bibymaths/runbase"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "8fe2724d8c000de3893e7c82",
-      "context_id": "e9cd08849a3b1be3f4330d95",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "052744d83cc30ae720a5fccb",
+      "context_id": "247f83fcf835cec0561442df",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -57,108 +73,30 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "representation",
-        "world model"
+        "provenance",
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "285ae596d8395378360a1624d5e73b002d125d002544b2ce3dad86d0a9b4946e",
-      "source_published": "2026-12-29T08:08:05Z",
-      "source_updated": "2026-12-29T08:08:05Z",
-      "summary": "Minecraft game agents must understand how their actions change the scene and respond with low latency. Discrete autoregressive world models offer a way to predict these changes, but long token sequences limit generation efficiency, and separate image and action segments complicate parallel decoding across frames. To address these challenges, we propose a novel framework that represents visual observations and controls with shared discrete tokens. Built on a pretrained visual tokenizer, our model uses action-conditioned feature modulation to scale and shift hidden image-feature channels, incorporating action information before quantization. Both the frame and its associated controls can then be recovered from the same tokens. To compress this representation, we first train a convolutional branch that aggregates local features into a smaller, regular spatial grid. We then freeze this branch and train a Q-Former branch to predict a residual correction that enriches the compressed representation with global context. The resulting regular grid supports spatiotemporal diagonal decoding. Our tokenizer supports $2\\times$ and $4\\times$ token compression. Experiments on Minecraft gameplay show that our $2\\times$ world model achieves state-of-the-art visual prediction quality and comparable action prediction accuracy among the evaluated methods. With spatiotemporal diagonal decoding, our model achieves 14.5 FPS with $2\\times$ compression and 18.6 FPS with $4\\times$ compression, approaching the 20 FPS target for real-time streaming.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
-      "url": "https://arxiv.org/abs/2612.46165v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e3ebceca7bbd94585cbfc69b",
-      "context_id": "62c1caba9589dc9194ba0e52",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "a94a822fdf0bde49d1f531ecf818030e037666f17d1ab399013dfc912c2c00f6",
-      "source_published": "2026-12-29T01:03:57Z",
-      "source_updated": "2026-12-29T01:03:57Z",
-      "summary": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
-      "tags": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
-      "url": "https://arxiv.org/abs/2612.45727v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "81f3e88a41a63fc05c0c5ece",
-      "context_id": "6dcdc2e187958d30a3b08482",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "representation learning"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
+      "score": 9.0417,
       "source": "zenodo",
-      "source_context_sha256": "20072151242139acb7fbb75385a06e78ee098ca5b105417fd3fd6de14a69bb34",
-      "source_published": "2026-12-28",
+      "source_context_sha256": "cc2271e3dcdebe0144ba871668101e8d8180104397fabf9d199566b3c9ac1ba2",
+      "source_published": "2026-12-26",
       "source_updated": "",
-      "summary": "The rise of autonomous vehicles highlights the need for effective accident prevention systems to overcome human limitations in vehicle control. This research proposes a novel technique, the CSC-YOLO network, which incorporates the Convolutional Block Attention Module (CBAM) into the backbone and modifies the object detection head in the YOLOv8s network to enhance the feature extraction for small objects. Additionally, we introduce the C2fC module, which collabo-rates with the C2f module and CBAM within the network's neck to improve multi-scale feature fusion and representation learning. The CSC-YOLO algorithm specifically targets the detection of tiny and complex objects, overcoming the limitations of conventional object detection methods in small traffic sign detection. Trained and evaluated using the Tsinghua-Tencent 100K (TT100K) dataset, which contains a diverse collection of traffic sign images captured under various real-world conditions, CSC-YOLO demonstrates superior results with an increase in the F1 score of 6%, a mean Average Precision (mAP) increase of 6% at IoU 0.5, and a mAP50-95 increase of 4.8%compared to the baseline YOLOv8s. Furthermore, the proposed method has been validated on additional benchmark datasets, including GTSDB and CCTSDB 2021, proving its robustness and generalization capability across different traffic sign detection situations. This research contributes a high-accuracy and efficient solution for the detection and classification of complex objects, particularly tiny traffic signs, with significant implications for advanced driver assistance systems (ADAS) and autonomous driving technologies.",
-      "tags": [
-        "Small Object Detection",
-        "Traffic Sign Classification",
-        "CSC-YOLO",
-        "CBAM",
-        "C2fC Module"
-      ],
+      "summary": "# Patch on Demand: Specification-Guided Closed-Loop Repair of Neural Controllers **Zenodo software release 2.1.0 &middot; TOSEM submission ** &nbsp; [Submission checks](docs/submission.md) &middot; [Reproduction limits](docs/completeness.md) &nbsp; [Paper map](PAPER_ARTIFACT_MAPPING.md) &middot; [Protocols](docs/protocols.md) &middot; [Configuration ledger](configs/primary.csv) &middot; [Changes](CHANGELOG.md) ## 1. Project Overview PoD constructs a bounded correction or a task-specific operator, chooses when to apply it using development scenarios and checks the chosen gate in closed loop. The primary evaluation freezes the controller, split, registered fit roster and deployment policy for each of eight CPS tasks. The three levels below answer different reproducibility questions. ## 2. Artifact Contents | Directory | Role | |---|---| | `configs/`, `evidence/` | Numerical contracts, training recipes, scenario sources and nominations | | `benchmarks/` | Per-task models, patch assets, supervision, gates, split manifests and APV runtime | | `pod/`, `native/public/`, `baselines/` | Plants, action selection, native adapters, fit receipts and derivative interfaces | | `data/` | Primary, retrospective, generalization, ablation, sensitivity, efficiency and supplementary evidence | | `scripts/` | Computation, table layouts, rendering and statistical tests | | `results/`, `figures/regenerated/` | Example exports. Reconstruction writes to `runs/` | | `tables/manuscript/`, `figures/manuscript/`, `figures/editable/` | Paper comparison copies and editable diagrams | | `manifests/`, `verification/`, `LICENSES/` | Integrity index, cross-checks and provenance | ## 3. Hardware and Software Requirements Use a short extraction path on Windows x64. The longest nested checkpoint names may exceed legacy path limits in deeply nested folders. CPU execution is sufficient for replay. Level 1 uses Python 3.11.7, NumPy, pandas, Matplotlib and SciPy. Times New Roman produces the manuscript typography. Serif fallbacks can change text metrics. Numerical simulation uses Python 3.11. Public simulation uses a separate Python 3.7.1 runtime with TensorFlow 1.13.1, NumPy 1.16.6 and scikit-learn 0.24.2. APV needs MATLAB/Simulink R2025b with the nonlinear MPC, optimization and driving/vehicle dependencies. The optional numerical derivative module uses JAX/JAXlib 0.4.35 with x64 enabled. No JAX installation is needed for frozen replay. ## 4. Installation Run commands from the extracted artifact root. Use a fresh environment for each incompatible stack. The standard analysis installation is ```sh python -m pip install -r requirements-analysis.txt ``` For numerical simulation and fitting, install `requirements.txt` in Python 3.11. Install the analysis dependencies as well to combine both levels. For public execution only, activate Python 3.7 and run ```sh python -m pip install setuptools==59.8.0 wheel==0.38.4 python -m pip install --no-build-isolation -r requirements-public.txt ``` The public list describes a legacy installation. A clean online resolution of every wheel has not been tested. Use trusted files for TensorFlow and pickle loading. A Windows forecast DLL is included. Building a replacement is optional. For Linux, the corresponding C++ build command from the artifact root is `g++ -O3 -std=c++17 -shared -fPIC native/public/forecast.cpp -o native/public/libforecast.so`. Cross-platform runtime parity requires a separate check. ## 5. Quick Start **Level 1.** In Python 3.11 run ```sh python reproduce.py --mode verify python reproduce.py --mode quick ``` Verify checks the file manifest and all RADIUM fit digests. Quick then recomputes endpoints, Tables 1&ndash;6 and eight experimental PDF panels. Open `runs/reproduction/overall.csv` and `runs/reproduction/figures/`. The analysis reads local observations. Reference values check the outputs after computation. The final checks compare the generated LaTeX with the submitted tables and verify the DP and Self-Driving ana",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "CSC-YOLO: Enhanced YOLOv8 Algorithm for Small Traffic Sign Detection and Recognition",
-      "url": "https://zenodo.org/records/25784834"
+      "title": "Replication artifact for Patch on Demand: Specification-Guided Closed-Loop Repair of Neural Controllers",
+      "url": "https://zenodo.org/records/25658012"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "95ac2b8c31902838fa8f531b",
-      "context_id": "5b78bba2bfe832f60f6f1440",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "9d50ccc507bdceb5fba29c6d",
+      "context_id": "d8a7ec6737fa4bcd0273d02d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -168,32 +106,36 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "representation",
-        "representation learning"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "8fd882ec5721d3dc554eaca10c8534539f6b5c67e8788dd0def4cb1503e0e41d",
-      "source_published": "2026-12-29T17:44:33Z",
-      "source_updated": "2026-12-29T17:44:33Z",
-      "summary": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in which auxiliary networks attempt to recover protected attributes from the encoder representation, and a fairness-aware supervised contrastive loss that discourages the encoder from clustering patients by demographic group. Crucially, we assign an independent adversarial weight to each protected attribute, allowing gender and ethnicity bias, which differ in difficulty and prevalence, to be mitigated at different strengths. On a controlled synthetic benchmark of 2,500 patients with injected demographic bias, the method reduces the equalized-odds gap for gender from 0.43 to 0.07 and for ethnicity (Hispanic vs. non-Hispanic) from 0.32 to 0.03, while the weighted F1 of length-of-stay prediction declines from 0.60 to 0.44. The independent-weight formulation recovers single-attribute, joint, and no-adversary configurations as special cases, and an explicit accuracy-fairness selection criterion identifies the preferred operating point.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "f5eb6f0e50f06bf2212164cc24aaf4591621a97feee722de6c64928879446a1e",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Code, tests, benchmark records, regenerated degraded maps, stored pair samples and scripts that reproduce every figure and table of the article \"Exact Uniform Pair Sampling on HEALPix Grids: Algorithms and Applications to CMB Statistics\" (submitted to Computer Physics Communications). Unzip the three archives into one folder; see README.md and REPRODUCIBILITY.md, and verify with sha256sum -c MANIFEST.sha256. Code: MIT licence. Data and records: CC BY 4.0. The Planck input map is not redistributed; it is available from the Planck Legacy Archive.",
       "tags": [
-        "cs.LG"
+        "HEALPix",
+        "pair sampling",
+        "simple random sampling",
+        "design-based inference",
+        "angular correlation",
+        "cosmic microwave background"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
-      "url": "https://arxiv.org/abs/2612.47026v1"
+      "title": "hpxpairs: exact uniform pair sampling on HEALPix grids (code and data for the CPC article)",
+      "url": "https://zenodo.org/records/25801845"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "bf4f0f82199f52bc4127efbd",
-      "context_id": "fa0312e93a9cdd6fd8dc61ed",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "d3584f2124d4d95ac121e287",
+      "context_id": "b044541b83f0f5c299641870",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -203,31 +145,37 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "bc115ab5bae29d33a3e72827280172b2d323a544294584e503afda00c1eaa8de",
-      "source_published": "2026-12-29T12:51:35Z",
-      "source_updated": "2026-12-29T12:51:35Z",
-      "summary": "Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint. We present OmniNWM-fast, a real-time interactive 4D driving world model that unifies action-controlled causal generation, online 4D scene reconstruction, and lightweight 3D sensor prediction. Building on OmniNWM's joint multimodal latent space and canonical Plucker ray maps, we distill a 50-step bidirectional generator into a few-step causal model with a rolling key-value cache. Staged distillation limits long-horizon drift across modalities. To sharpen RGB images while preserving metric depth and semantic alignment, we introduce geometry-protected Frechet distance calibration with frozen ConvNeXt features and asymmetric gradient projection. Each decoded frame updates a four-layer 4D Gaussian scene without per-scene optimization. Decoupling scene time from viewing pose enables continuous off-trajectory navigation and frozen-time inspection. A single-pass refiner uses past observations to fill disocclusions in real time. A joint sensor head uses a shared encoder and ego-motion-aligned history to predict 3D semantic occupancy and LiDAR returns. On nuScenes, map-free OmniNWM-fast streams RGB at 19.2 FPS with four steps and 31.5 FPS with two steps on eight H100 GPUs. It reduces long-horizon rollout FVD by 70.3% relative to HD-map-conditioned OmniDreams. Compared with OmniDreams paired with monocular depth and semantic predictors, it achieves 1.78 times the front-frustum occupancy IoU and twice the front LiDAR range recall. On a single GPU, OmniNWM-fast renders refined views at 29 Hz and predicts joint sensor outputs at 90.6 Hz. It also transfers zero-shot to unseen nuPlan camera rigs.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "2c73c2a441eea06ed985287ebc10b1751160f123c549f0f3f302754a5fc3df93",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "Preprint v3.0 (ICML 2027 format, with A0 Vector Poster &amp; Complete Reproducibility Bundle) Sixty years of sequential experimental design ask how to separate today&#39;s hypotheses with the fewest queries—yet separating only today&#39;s rivals leaves unprobed blind spots, two-stage exploration-then-discrimination misses bridge experiments, and defending against future hypotheses carries a sharp 4x diameter-versus-radius cost. Within a prespecified representation subspace H_r, we establish the exact Joint Information Frontier between discriminating known rivals and closing future blind spots, enabling today&#39;s experiments to directly falsify tomorrow&#39;s hypotheses. What is new in v3.0: (1) Complete, unabridged proof of Theorem IV in Appendix B (explicit W_max clipped integral, 8T_1* algebra, Berge Maximum Theorem upper hemicontinuity, explicit Young margin allocation, and two-piece stretched-exponential tail sum); (2) Replaced rotated-block high-dimensional experiments with genuinely coupled non-block-diagonal orthonormal pools (r=4,8,12; M=18,30,42; QR-orthonormalized dense Gaussian rows, Exponentiated-Gradient joint solver + Frank-Wolfe E-opt solver, 100% unhandicapped full-pool baselines); (3) Included the A0 vector conference poster PDF alongside the updated code and locked JSON data archive.",
       "tags": [
-        "cs.CV"
+        "Optimal Experimental Design",
+        "Autonomous Scientific Discovery",
+        "Sequential Hypothesis Testing",
+        "Anytime-Valid Inference",
+        "Minimax Complexity",
+        "Open-World Experimental Design",
+        "Active Learning"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.46525v1"
+      "title": "Designing Experiments for Hypotheses Not Yet Proposed: The Exact Joint Information Frontier of Open-World Experimental Design",
+      "url": "https://zenodo.org/records/25803011"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "6d504e5dec15973858d620b6",
-      "context_id": "d9a4a4a9d91059043aea8f23",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0b76e5b1127c55525a13e080",
+      "context_id": "aa587ddc8fa4305e2678f884",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -237,32 +185,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "a66dd7a625b90785c8f58749ab6e80220cb72ca18b4877437a80afc6f3df3ea9",
-      "source_published": "2026-12-29T18:44:12Z",
-      "source_updated": "2026-12-29T18:44:12Z",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
-      "tags": [
-        "cs.AI",
-        "cs.CV"
-      ],
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "f806c0be671d856a7ca72e6706582ce2003fca26eaf5cae7738566e5a99715b4",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Self-contained data and code to reproduce the analyses of the paper 'Instrument-Response Removal by Transfer-Function Deconvolution for a Low-Cost Seismograph: Co-Located Validation and Improved Local-Magnitude Estimation'. Includes: the raw low-cost seismograph records for the two co-located worked-example events (2022-05-17 and 2023-07-12); the instrument-response-removal (deconvolution) module implementing the analytical transfer function H(s)=H1.H2.H3 with a water-level inverse; a helper (fetch_evgi.py) that reconstructs the co-located EVGI broadband reference from open FDSN (EIDA) waveforms and station response metadata via ObsPy; a turnkey script that regenerates the velocity/acceleration/displacement time-series and amplitude-spectrum comparison figures; LTspice netlists that verify the pre-amplifier H2 against the analytic model; and a Jupyter notebook with the complete frequency- and time-domain analysis of H(s). It also includes the sixty-event local-magnitude study (code/magnitude/): the batch deconvolution/Wood-Anderson pipeline (batch_ml.py), per-event results for epicentral and hypocentral distance (results_ml_final.csv, results_hypo.csv), and the figure/table scripts, which reproduce the central result that instrument-response removal with a standard Wood-Anderson/IASPEI local magnitude is, after a single physical station correction, unbiased and more accurate than an empirical amplitude calibration (residual sigma=0.079 vs 0.107 magnitude units; best with hypocentral distance, sigma=0.062). The EVGI network products (HUSN / Aristotle University of Thessaloniki) are third-party data and are not redistributed. The sixty raw low-cost records themselves are included under data/lowcost_60events/ (gzipped CSV), together with a catalogue (catalog_60_events.csv) and README mapping each event to its source-folder number, EVGI reference local magnitude, epicentral distance and focal parameters. Events are paired by physical UTC time (low-cost timestamps are Europe/Athens local, UTC+3) and verified by cross-correlation. Requirements: Python &gt;= 3.9 with numpy, pandas, scipy, matplotlib, obspy.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://arxiv.org/abs/2612.47147v1"
+      "title": "Reproducibility bundle (data + code) for 'Instrument-Response Removal by Transfer-Function Deconvolution for a Low-Cost Seismograph: Co-Located Validation and Improved Local-Magnitude Estimation'",
+      "url": "https://zenodo.org/records/25783628"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "009361a640fb79e13b1d317c",
-      "context_id": "d53e3ead12659ee19e870958",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "d771d173c6795896d390e48c",
+      "context_id": "a93333b71f95b5bfb597356a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -272,32 +217,41 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "02a21ebc48f430d9faee73b02bb9ae8536dc88b6cdb71b92721ef2184c722042",
-      "source_published": "2026-12-29T17:59:47Z",
-      "source_updated": "2026-12-29T17:59:47Z",
-      "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "639baa94e855bae28908edd3033f37f9e2cfc0ee4702228fcd51ab3c3e69c05e",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Exact retrospective reanalysis of a 31-defect multi-AI Lean 4 formalization catalog, nine published memory and ablation receipts, and a standalone zero-Mathlib Lean 4.35.0 six-checker verification replay demonstrates that nominal contingency-table significance (unstratified 5&times;4 Fisher&ndash;Freeman&ndash;Halton p = 0.0127 across 17,696 tables) weakens to p = 0.0684 under exact binary-wave stratification (2,425 joint tables; Early 2/9 vs. Post-Early 20/22, Fisher p = 4.22&times;10 &minus;4 ), yields minimum Holm-20 cell p = 0.1684, and proves via live negative controls that bare exit-0 acceptance in external Lean typecheckers ( con-leche and con-ron ) silently accepts both empty (0 declarations) and 60%-truncated (1,016/1,459 declarations, missing 4/5 target theorems) NDJSON exports. Main Empirical &amp; Formal Findings (Concept DOI 10.5281/zenodo.24637972 , v7.0.0): Explicit evidence separation: Nine verbatim published primary receipts copied from companion deposit lean-slice-oss v2.1.0 ( 10.5281/zenodo.24637931 ) are archived and re-analyzed offline alongside an executable zero-Mathlib Lean 4.35.0 multi-checker replay and an executable polynomial counterexample for Defect #30 (verifying both factors of E ( y , u ) = ( y 2 &minus; u )( y 2 &minus; 2 u )). By contrast, the 31 transcribed defect groups, 5 post-v3 findings, historical PostRH run metadata, and upstream P4 algebraic-geometry derivation remain secondary historical records whose raw upstream repositories and transcripts are external to this archive. Reproducible negative result &amp; standalone Lean 4.35.0 replay: Retracts an earlier erroneous claim of a 200 MiB exit-3 fuel ceiling on PostRHAbelianClosure.export (445.01 MiB); an author-run untrimmed Lean 4.35.0 export of the archived module (346.04 MB / 330.01 MiB, 58,015 declarations; external to the bundled targeted-slice harness, evidence_in_deposit = false ) passed both con-leche --verified and con-ron --verified with exit 0. Five zero-Mathlib Lean 4.35.0 lemmas (2 strictly zero-axiom, 3 standard-only [propext, Quot.sound] , 0 incomplete proofs) pass six checkers ( lean , leanchecker , leanchecker-paranoid , con-leche --verified , con-ron --verified , nanoda_bin 0.4.19 checking 1,635 constants), with machine-checked predicate equivalence and pinned exported theorem type digests. Conditional sensitivity &amp; granularity analysis: Across the full 2 3 documented single-label coding lattice on n = 31, Cross-AI share spans 20/31 (64.52%) to 25/31 (80.65%, 16.13 pp; three canonical single-move rules 67.74%&ndash;80.65%), extending to 26/31 (83.87%; true multi-label Literature &times; Blind/Ext p = 0.0164) under multi-label overlap, 27/31 (87.10%) single-label hypothetical vs. 28/31 (90.32%) multi-label hypothetical, and dropping to 22/41 (53.66%) when splitting bundled Linux rows (#5, #31) or 44/66 (66.67%) under atomic lower bounds. Primary-receipt memory accounting &amp; cross-OS ablation: Single-run ( N = 1) Linux A/B peak VmHWM drops from 532.16 to 444.08 MiB (1.1983&times;, &minus;16.55%, +19.39% wall time) under the patched, tmpfs -backed ( /tmp ) arm, separated from Experiment X1 ( tmpfs RssShmem 380.44 MiB vs. reclaimable ext4 RssFile 381.16 MiB; signed diffs +728 / +464 KiB) and Windows A/B peak working set (734.12 to 436.25 MiB, &minus;40.58%). Cross-OS Rat.instEncodable ablation receipts confirm deterministic parity (92,386/92,388 passed, 2 panics, exit 101). Offline Reproducibility: The archive includes full datasets, primary receipts, Lean 4.35.0 source, pinned Python dependencies ( requirements-lock.txt ), reproduction scripts, companion Technical Audit Supplement, and an offline verification script ( NO_NETWORK=1 python -B -O verify_big3_offline.py ) that reproduces all statistical tables, Figure 1 (with renderer-aware pixel/sidecar parity), and the six-checker Lean replay from scratch. AI-Role Disclosure: Directed, specified, and reviewed by Robert Kadlec with AI-assisted drafting, statistical/ve",
       "tags": [
-        "cs.LG",
-        "cs.AI"
+        "Lean 4",
+        "formal verification",
+        "external typecheckers",
+        "retrospective methodology audit",
+        "Fisher-Freeman-Halton exact test",
+        "wave confounding",
+        "memory accounting",
+        "reproducibility",
+        "nanoda",
+        "con-leche",
+        "con-ron"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "url": "https://arxiv.org/abs/2612.47064v1"
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v7.0.0)",
+      "url": "https://zenodo.org/records/25774410"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "edb7e5a39de78335b6c99abe",
-      "context_id": "ce991a9a75d17dc3c1345679",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "f62d3d645acdfe7ff29a9bd0",
+      "context_id": "8b85a1221d4053b4609c1015",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -307,32 +261,37 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "b2fad0370b0ba6af9c202834393140c737b95f2d2e2bc05661d8fa63d30302ce",
-      "source_published": "2026-12-29T15:05:18Z",
-      "source_updated": "2026-12-29T15:05:18Z",
-      "summary": "Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned world model to identify decision-critical bottleneck states, prioritizes replay and imagination around them, and propagates value through sparse bottleneck chains using replay-derived returns. A hierarchical bottleneck critic bridges credit across hundreds of timesteps with provably controlled error. On Crafter, WHAM achieves 68.9% (+9.6 points over a state-of-the-art baseline), with gains concentrated on the deepest links of the achievement chain: diamond collection rises from 0.3% to 12.2% with the central estimate exceeding the reported human expert rate (12.0%). Long-horizon credit flows where actions shape distant outcomes.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "4daf2b9ee9444f6e4021f3032be3de3f12d95f412f699fadd55e71013ee9b440",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This dataset supports the study &ldquo;What Version Checks Miss in Controlled Restorations of Python Packages&rdquo; by Gyumin Nam and Geunseok Yang. It contains recorded file inventories, selected client operations, experimental protocols, package and input manifests, analysis scripts and verification code. The evidence map in README.md links the manuscript and Supplement S1&ndash;S11 to the underlying records. The analyses cover restoration order, file ownership, shared import paths, client behavior, matched histories, cache conditions and residual files. The package distinguishes controlled interventions from observed project histories. These experiments do not estimate how frequently restoration fails in practice. Extract the archive on Linux and run python3 -BS verify.py from its top-level directory using CPython 3.11 or 3.12. The offline check validates file digests and recomputes results from archived observations. Fresh runs require separate inputs and compatible environments. FRESH_RUNS.md explains how to prepare three experiment drivers from a pinned JMESPath test input. Upstream wheels and complete third-party test suites are excluded. CC BY 4.0 applies to original data and documentation. The MIT License applies to original software. Third-party material remains subject to its own terms. See RIGHTS.md and THIRD_PARTY.md.",
       "tags": [
-        "cs.LG",
-        "cs.AI"
+        "Python",
+        "Software maintenance",
+        "Package management",
+        "Software configuration management",
+        "Rollback",
+        "Reproducibility",
+        "Dependency management"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
-      "url": "https://arxiv.org/abs/2612.46760v1"
+      "title": "Replication package for \"What Version Checks Miss in Controlled Restorations of Python Packages\"",
+      "url": "https://zenodo.org/records/25776320"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "bc302a4482acf089897a33b2",
-      "context_id": "b7365b1a69b0d5f53b688a4c",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0dc39c31fbf885d9ad3166e4",
+      "context_id": "86a7e85bf18dd9fd76366f95",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -342,33 +301,38 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ce81ec18a125b7b1349ac8c0621cf4de88c29d02210e580c9ea50db65ed79572",
-      "source_published": "2026-12-29T16:51:08Z",
-      "source_updated": "2026-12-29T16:51:08Z",
-      "summary": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains. Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "5aae7512fbf2edd494d2e4af8fc8ba0c4201187182e39e9216ae7fd00e1a0d8d",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Three strictly independent, simulation-only 150 GHz photonic and array reference benchmarks quantify sub-harmonic thin-film lithium niobate (TFLN) phase modulation, common-source spectrally convolved 1:3:9 commensurate Fabry&ndash;P&eacute;rot etalon cascades, and platform-agnostic 16-element MVDR/LCMV/STAP beamforming, accompanied by 10 kernel-checked Lean 4.35.0 declarations and a fail-closed offline verification suite. Benchmark 1 &mdash; Sub-Harmonic CW Phase Modulation &amp; Direct-Detection Parity: Exact derivative root-finding gives &beta; *,3 = 4.201189 rad (18.87% single-sideband, 37.74% dual-&plusmn;3 optical power; 14.80&ndash;20.48 dBm in 50 &Omega; for illustrative low-frequency V &pi; = 1.3&ndash;2.5 V , or 22.07 dBm at V &pi; = 3.0 V ). Under a uniform B 3dB = 40 GHz modulator roll-off, full compensation requires &beta; 0 = 6.7252 rad (18.89&ndash;24.57 dBm, or 26.15 dBm at 3.0 V), a common absolute drive cap &beta; 0 = 5.94 rad retains 33.66% ( n=3 ), 45.57% ( n=2 ), and 10.43% ( n=5 ), and uncompensated &beta; 0 = &beta; *,n yields 11.51%, 9.38%, and 15.47%. Conjugate-symmetric filtering H &minus;k = e 2i&phi; conj(H k ) is sufficient to annihilate all odd direct-detection RF beats ( |2C 3 | &lt; 10 &minus;14 unrounded, cross-checked via time-domain |u(t)| 2 DFT to 5.55&times;10 &minus;17 ), while even harmonics can remain nonzero (isolated &plusmn;3 yields 2|C 6 | = 0.377397 at 300 GHz) and quadratic dispersion exp(i&middot;0.25k 2 ) breaks symmetry ( 2|C 3 | = 0.389153 ). Global scanning over &beta; &isin; [0, 12] rad confirms asymmetric (&minus;1,+2) peaks at 0.448609 ( +2.3503 dB over (0,+3) ), while full-comb +&pi;/2 carrier-shift PM-to-IM reaches 0.684516 ( +3.6703 dB above (&minus;1,+2) ). Benchmark 2 &mdash; Isolated 1:3:9 Nested-FSR Fabry&ndash;P&eacute;rot Cascade: Modeling physical round-trip propagation lengths L m = m L 0 ( L 0 = 0.908462 mm , n g = 2.2 ) and round-trip field survival (= single-pass power survival) s m = 10 &minus;&alpha;L m /20 via common-source spectral convolution yields T(0) = 0.6757 , FWHM = 5.001&deg; , F eff = 215.94 , and spline-refined secondary local peak &minus;24.28 dB at &tau; c = 500 ps , &alpha; = 0.05 dB/cm (vs. 0.8723 and 257.86 for equal-FWHM Gaussian), verified against exact single-cavity closed form ( &lt; 10 &minus;12 ) and real-space Poisson-kernel integration ( &lt; 10 &minus;11 ). Smooth unrounded crossings occur at 232.79 ps ( T(0)=0.5 ), 383.92 ps ( F eff =200 ), and 27.65 ps ( T(0)=0.1 ); cavity ablation shows the middle m=1 cavity improves secondary-peak suppression by 8.00 dB ( &minus;16.28 to &minus;24.28 dB ). Benchmark 3 &mdash; Platform-Agnostic 16-Element 150 GHz ULA MVDR/LCMV/STAP: Complex-weight MVDR and zero-forcing LCMV agree to four decimal places at 22.0223 dB SINR ( +18.6519 dB over DAS 3.3704 dB , 0.0189 dB below the 22.0412 dB ceiling; equal-amplitude phase-only weights drop to 8.076 dB ), agree with exact Reed&ndash;Mallett&ndash;Brennan (1974) Beta quantiles under target-free finite snapshots ( K = 32, 256 ), and compare 51-tone 125&ndash;175 GHz wideband performance (plus exact continuous uniform-PSD sinc reference): unadapted fixed narrowband MVDR ( &minus;0.452 dB ; continuous &minus;0.329 dB ), wideband-reoptimized spatial-only L=1 MVDR ( 21.165 dB ; continuous 21.181 dB ), and L=8 -tap wideband space-time FIR/TDL MVDR ( 21.575 dB ; continuous 21.578 dB , +0.409 dB over L=1 and +22.027 dB over fixed narrowband). Formal Verification &amp; Reproducibility: lean/OddBeatAnnihilation.lean compiles live offline on Lean 4.35.0 ( -DwarningAsError=true , statement-signature pinning, zero sorry , axioms strictly in {propext, Quot.sound} ) proving 10 declarations over Gaussian integers IQ and symbolic integers. NO_NETWORK=1 python -B -O verify_big3_offline.py verifies SHA-256 manifests, strict JSON/YAML parsing, cross-platform numerical replay, renderer-tolerant figure parity, algebraically independent physics oracles, claims/table/PDF/prose b",
       "tags": [
-        "cs.LG",
-        "cs.AI",
-        "cs.RO"
+        "thin-film lithium niobate",
+        "150 GHz photonics",
+        "sub-harmonic phase modulation",
+        "Fabry-Perot etalon cascade",
+        "spectral convolution",
+        "MVDR beamforming",
+        "wideband space-time adaptive processing",
+        "Lean 4.35.0"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Neural Network Programming Across Architectures and Modalities",
-      "url": "https://arxiv.org/abs/2612.46933v1"
+      "title": "Three Standalone 150 GHz Photonic and Array Reference Benchmarks: Sub-Harmonic TFLN Phase Modulation, Commensurate 1:3:9 Nested-FSR Etalons, and Platform-Agnostic 16-Element MVDR/STAP Beamforming",
+      "url": "https://zenodo.org/records/25802991"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e17a4827b350fc37761b7f18",
-      "context_id": "320fdf4c613c58582bfd8375",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "570bfe576468a79224c4ab47",
+      "context_id": "47f9aeab18a3202432e63bf0",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -378,32 +342,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "world model"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "f13bd8004603528829725b40f682c4dae93754d00f0bc7be00b7fdfe0e7c3d2e",
-      "source_published": "2026-12-29T05:45:45Z",
-      "source_updated": "2026-12-29T05:45:45Z",
-      "summary": "A world model can accurately predict how often a robot succeeds while recommending actions that substantially reduce its achievable performance. In a selected CartPole experiment, a learned model predicts average success within 0.05 percentage points of the reference estimate, yet its final recommendation sacrifices 11.23 percentage points relative to the best decision using the recorded history. Can such failures be established from historical trajectories alone? We study this question when an evaluator observes the robot's actions and outcomes but has limited access to the controller that selected those actions. With one trajectory per continuously distributed starting condition and unrestricted dynamics and feedback, we prove that no uniformly valid statistical test can reliably establish positive loss from the model's final recommendation using ordinary logs alone. We also characterize precisely how much discrepancy between real and simulated trajectories can remain hidden. We then quantify the value of additional controller access. For a specified class of positive, homogeneous finite-tree systems with a known world model, the optimal shortfall of a lower confidence bound scales as $n^{-1/2}+k^{-1}$ when the error exceeds what ordinary logs alone can establish. Here $n$ is the number of trajectories and $k$ the number of controller inspections. Surprisingly, one predetermined binary comparison per inspected trajectory achieves this order, even against methods with adaptive access to complete controller probabilities. Experiments demonstrate both the potential and limitations of the approach. Our results provide a framework for deciding what controller information should be documented or recorded to support reliable evaluation of learned world models.",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "6f11720701fc5f0ce0e22065f085aaf6065d1d0b63005e69d6e2e1c6dd1909b3",
+      "source_published": "2026-08-26",
+      "source_updated": "",
+      "summary": "The test protocol aims to establish a reliable and reproducible methodology for the measurement of absorption, adsorption, and &nbsp; selected aspects of biocompatibility in materials commonly used in microfluidic devices, building on the state-of-the-art assessment performed in A2.2.1. The protocol is designed to ensure comparability across laboratories and materials while remaining adaptable to different microfluidic substrates and experimental conditions. This document is focusing on the methodology for the measurement of biocompatibility. &nbsp; devices. The evaluation of biocompatibility will use relevant readouts such as cell viability, adhesion, and proliferation to measure potential cytotoxic effects of a device. The protocol will allow users to specify the cell type but will also provide guidance on appropriate model cell lines suitable for microfluidic applications. Standardised cell culture conditions will be specified when possible and clear guidance will be given on how to specify and report any open parameters. &nbsp; After a defined incubation period, cell viability and proliferation will be assessed using established assays, and cell adhesion behaviour will be characterised through imaging or quantitative analysis. Cells will be exposed to the device under test in one of three ways: 1) direct culture, in which the cells are cultured directly on one of the surfaces of the device under test 2) indirect culture, in which the cells are cultured in a device downstream of the device under test &nbsp; or 3) extraction culture, in which media is run through the device in a protocol meant to mimic normal device operation, after which the media is added to a cell culture in a standard wells plate. These three test conditions are designed to broadly cover the needs of the device developers in the MPS domain. &nbsp; The direct culture test is designed for cell culture devices and can be parameterized to reproduce the exact cell culture that a given DUT was designed for. The indirect culture test is designed for peripheral devices like inline sensors and therefore only test the effect of soluble factors released by the DUT. Finally the extraction test is intended cell culture devices in which common assays for parameters like viability and proliferation are hard to specify (i.e. 3D culture devices) and can be parametrized to exactly reproduce the intended operational conditions, but moves the final assay to a more traditional 2D cell culture The test conditions, including temperature, flow rate, exposure time, and solution composition, will be controlled and documented to ensure reproducibility. Calibration procedures and reference materials will be incorporated wherever possible to enable traceability of the measurements. The protocol will also define data analysis methods, including uncertainty estimation and reporting formats, to facilitate comparison between different laboratories. The developed protocol will be experimentally tested on at least one device made from a substrate of a selected material from A2.4.1 to demonstrate feasibility and robustness. The results obtained will be used to refine the procedure, identify potential sources of variability, and optimise measurement parameters. The selected material will be fabricated or prepared in the form of one of the standardized microfluidic chips from the project. Prior to testing, all substrates will undergo a controlled cleaning and conditioning procedure to remove contaminants and ensure reproducible surface chemistry. Surface characterisation, including baseline wettability and roughness where applicable, will be documented to establish initial conditions. Finally, the protocol will be validated through intercomparison activities conducted in A4.3.4 and A4.4.2. Participating partners will apply the protocol to the same or comparable materials and report their results using the defined framework. The intercomparison will assess reproducibility, identify discrepanc",
+      "tags": [],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Auditing world models with limited controller access",
-      "url": "https://arxiv.org/abs/2612.45978v1"
+      "title": "MFMET II A2.2.2: Test protocol to measure absorption, adsorption, or some relevant aspects of biocompatibility in materials commonly used in microfluidic devices",
+      "url": "https://zenodo.org/records/25799637"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "6e50e4639c176be222fb9471",
-      "context_id": "2b4bbdcad4417bb6ad827157",
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "062158b6aed8a2a25fcd38d4",
+      "context_id": "3455c0266ec3312747568477",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::FORWARD",
-      "direction_title": "Cognition / memory / reverse models / representation [FORWARD]",
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -413,23 +374,95 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "representation",
-        "retrieval"
+        "reproducibility"
       ],
       "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 2.9583,
-      "source": "arxiv",
-      "source_context_sha256": "4cbaf3b04e1723565bfc3b3b18c68b1bd45ca472206906d6b05358347c97e45d",
-      "source_published": "2026-12-28T21:00:07Z",
-      "source_updated": "2026-12-28T21:00:07Z",
-      "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to check whether the obtained objective value and constraints hold true. The obtained optimal solution will be rejected if any discrepancies are found, and the feedback is fed into the code generation agent of ORPilot to regenerate the modeling code for correction. The RAG for IR component retrieves pre-written IR generation examples to guide the IR generation agent for writing more accurate IRs. It ranks reference problems using a reciprocal rank fusion score combining key-word matches, embedding similarity, and shared modeling patterns. The top three problem examples and their IRs are added to the prompt fed into the IR generation agent to improve IR generation accuracy. The effectiveness of the solution validation and RAG for IR components were tested on three benchmarks - IndustryOR, NL4OPT and NLP4LP. The experimental results have shown that the solution validation and RAG for IR components improved the solution accuracy and IR generation accuracy in sacrifice of increased runtime and token cost.",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "6ed6712f324def3e268aedb0a427e3293bbf0e17463b947bcfb253150490a424",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This dataset contains monthly US visitor arrivals from 198 countries and territories between January 2015 and August 2026, alongside macroeconomic indicators, entry restrictions and tournament exposure measures. The replication package includes Python estimation codes, econometric results, robustness analyses, tables, figures and methodological documentation to facilitate transparency and reproducibility.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "2026 FIFA World Cup",
+      "url": "https://zenodo.org/records/25799469"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "dfc700a10c3121a7c386ce17",
+      "context_id": "33eaa00c01146b1035c7b198",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "c17a67c21555d758469a5b928b0d12b58b1129ae7b926ee18e65ba7525c9560c",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This dataset contains respiratory traces acquired during free-breathing MRI in 12 healthy volunteers and 15 patients participating in the GUIDING-U study. Respiratory motion was monitored throughout MRI acquisition using a one-dimensional respiratory navigator (1D-RNAV) positioned at the liver&ndash;lung interface. The dataset comprises 42 baseline respiratory traces acquired during free breathing: 12 from healthy volunteers (one per volunteer) and 30 from patients (two per patient). The GUIDING-U study investigated the impact of audiovisual breathing guidance on navigator-triggered MRI and four-dimensional MRI (4D-MRI) for radiotherapy applications in the thorax and upper abdomen. The dataset is made publicly available to support reproducibility, the characterization of natural respiratory motion, and the development and evaluation of respiratory motion management strategies for MRI and radiotherapy.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Navigator-derived respiratory traces during free-breathing MRI in healthy volunteers and patients: the GUIDING-U study",
+      "url": "https://zenodo.org/records/25786808"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "c7e563d5f0a685b6c82e27b6",
+      "context_id": "166eca88d41fda11e88166d9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::FORWARD",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reproducibility"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "756a9266b17da23e5656e3acab1c7e23510c99cb1d9bfcf7fab88aa1ff3fc6ff",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This repository contains the data and analysis code accompanying the manuscript &ldquo;Incremental Value of Tissue-Annotation Scores for Organ-Record Prioritization in Rat Toxicology Studies.&rdquo; The study evaluates whether molecular scores derived from chemical&ndash;target associations and human tissue annotations improve the prioritization of organ-specific toxicity records beyond models based on historical toxicity patterns, study characteristics, and target annotation counts. The analysis covers 852 rat toxicology studies, 437 chemical identifiers, and 11,928 records across 14 organs. The repository includes aggregate numerical results, statistical analysis scripts, model comparisons, sensitivity analyses, molecular score reconstruction procedures, figure source data, plotting scripts, and supporting information. Data sources include ToxRefDB v3.0, ToxCast invitroDB v4.3, the Human Protein Atlas v25.1, GTEx Analysis V10, and STRING v12. The archived data support verification of the reported numerical results and reproduction of all main and supplementary figures. Full model refitting requires separately maintained processed inputs, which are available from the corresponding author subject to applicable source-data permissions. Instructions for reproducing the analyses, software requirements, and file integrity checksums are provided in the archive. This repository supports transparent and reproducible evaluation of the incremental contribution of molecular information to organ-specific toxicity evidence prioritization.",
       "tags": [
-        "cs.AI"
+        "Network toxicology",
+        "Chemical–target assignment",
+        "Organ toxicity prediction",
+        "Regulatory pathology",
+        "ToxCast",
+        "ToxRefDB",
+        "Degree-preserving randomization",
+        "Benchmarking",
+        "Chemical-cluster bootstrap",
+        "Reproducibility"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-      "url": "https://arxiv.org/abs/2612.45556v1"
+      "title": "Incremental Value of Tissue-Annotation Scores for Organ-Record Prioritization in Rat Toxicology Studies: Data and Code",
+      "url": "https://zenodo.org/records/25802065"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -466,6 +499,102 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
       "url": "https://arxiv.org/abs/2612.46525v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "c7e563d5f0a685b6c82e27b6",
+      "context_id": "1576e4798fd22eb76b5099a6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "0f6d5a430b2fb3d9c16c8bd20cbc794e3df5f7b6bab13305225cc96ea7bc99a2",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This repository contains the data and analysis code accompanying the manuscript &ldquo;Incremental Value of Tissue-Annotation Scores for Organ-Record Prioritization in Rat Toxicology Studies.&rdquo; The study evaluates whether molecular scores derived from chemical&ndash;target associations and human tissue annotations improve the prioritization of organ-specific toxicity records beyond models based on historical toxicity patterns, study characteristics, and target annotation counts. The analysis covers 852 rat toxicology studies, 437 chemical identifiers, and 11,928 records across 14 organs. The repository includes aggregate numerical results, statistical analysis scripts, model comparisons, sensitivity analyses, molecular score reconstruction procedures, figure source data, plotting scripts, and supporting information. Data sources include ToxRefDB v3.0, ToxCast invitroDB v4.3, the Human Protein Atlas v25.1, GTEx Analysis V10, and STRING v12. The archived data support verification of the reported numerical results and reproduction of all main and supplementary figures. Full model refitting requires separately maintained processed inputs, which are available from the corresponding author subject to applicable source-data permissions. Instructions for reproducing the analyses, software requirements, and file integrity checksums are provided in the archive. This repository supports transparent and reproducible evaluation of the incremental contribution of molecular information to organ-specific toxicity evidence prioritization.",
+      "tags": [
+        "Network toxicology",
+        "Chemical–target assignment",
+        "Organ toxicity prediction",
+        "Regulatory pathology",
+        "ToxCast",
+        "ToxRefDB",
+        "Degree-preserving randomization",
+        "Benchmarking",
+        "Chemical-cluster bootstrap",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Incremental Value of Tissue-Annotation Scores for Organ-Record Prioritization in Rat Toxicology Studies: Data and Code",
+      "url": "https://zenodo.org/records/25802065"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "49a10c1f5473fbbe3b5a6bdd",
+      "context_id": "da46ec36111b7879fa453ea2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::REVERSE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "1fe30bac7dbef2f06d27e2d33160feda2d3841859c5935a268bb6fa2f1de61b5",
+      "source_published": "",
+      "source_updated": "2026-12-30T09:59:12Z",
+      "summary": "Job-runner template for research tools: run Python, C++, Rust, Java, R, Julia or container-image tools locally or on SLURM, with logs, artifacts, sweeps, pipelines and RO-Crate provenance. SQLite or PostgreSQL, no Docker needed.",
+      "tags": [
+        "apptainer",
+        "containers",
+        "fastapi",
+        "hpc",
+        "job-runner",
+        "nextjs",
+        "postgresql",
+        "provenance",
+        "python",
+        "reproducibility",
+        "research-software",
+        "ro-crate",
+        "scientific-computing",
+        "slurm",
+        "sqlite",
+        "template",
+        "typescript",
+        "workflow"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "bibymaths/runbase",
+      "url": "https://github.com/bibymaths/runbase"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -577,72 +706,6 @@
       "url": "https://arxiv.org/abs/2612.47095v1"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "0f76516e1872125301343d3d",
-      "context_id": "bda260441bd0b0812cd2dacc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::REVERSE",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "e7879685196cd9f6f38c21a674cb423ea0603ef4cf5bfb1880c9d881b63d0951",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "KnudsenPorousReaction-shared-study-v0.2.0 links finite-time rarefied pore transport to catalytic effectiveness and continuous intrinsic-rate inversion. The participant archive contains inputs from 24 disjoint pore geometry mothers, 48 micro cases, 1152 forward and 864 continuous inverse simulated cases; only training labels (24, 576 and 432 respectively) and fixed or train-only closure baselines are included. Validation and test labels, raw trajectories, reference fields and inverse truth are held by the organizer. Finite-lag apparent diffusion and scalar homogenization are numerical model conditions, not measured materials. Cite Junbo Tong, the record DOI and stable dataset ID KnudsenPorousReaction-shared-study-v0.2.0. Public benchmark registry: https://matteratlas-open-benchmarks.chattytoffee4.chatgpt.site . Data CC BY 4.0; code MIT.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "MatterAtlas Catalytic Transport Benchmark (Participant Edition)",
-      "url": "https://zenodo.org/records/25776457"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "0f76516e1872125301343d3d",
-      "context_id": "8c2a8e42324f5920b89c8323",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "f23cb1cce5c4693780b5e06e5f03152e29a4bd8a99c130abf8886d296f5f6329",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "KnudsenPorousReaction-shared-study-v0.2.0 links finite-time rarefied pore transport to catalytic effectiveness and continuous intrinsic-rate inversion. The participant archive contains inputs from 24 disjoint pore geometry mothers, 48 micro cases, 1152 forward and 864 continuous inverse simulated cases; only training labels (24, 576 and 432 respectively) and fixed or train-only closure baselines are included. Validation and test labels, raw trajectories, reference fields and inverse truth are held by the organizer. Finite-lag apparent diffusion and scalar homogenization are numerical model conditions, not measured materials. Cite Junbo Tong, the record DOI and stable dataset ID KnudsenPorousReaction-shared-study-v0.2.0. Public benchmark registry: https://matteratlas-open-benchmarks.chattytoffee4.chatgpt.site . Data CC BY 4.0; code MIT.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "MatterAtlas Catalytic Transport Benchmark (Participant Edition)",
-      "url": "https://zenodo.org/records/25776457"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "9202245c1c2cae881b2461c3",
       "context_id": "7d2f2730d40a6c9514557235",
@@ -714,42 +777,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
       "url": "https://arxiv.org/abs/2612.46810v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "683c41f7ff5806e4bb1fb4cd",
-      "context_id": "e8b1fee80c11a0d26ca07133",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::REVERSE",
-      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "continual learning",
-        "world model"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.2083,
-      "source": "arxiv",
-      "source_context_sha256": "c61217309d564dc7aa442f2ae7f570b20b56389f6fe9a99e0536524b4b09b279",
-      "source_published": "2026-12-29T08:51:45Z",
-      "source_updated": "2026-12-29T08:51:45Z",
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "url": "https://arxiv.org/abs/2612.46224v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -861,53 +888,13 @@
       "url": "https://arxiv.org/abs/2612.46525v1"
     },
     {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "abe4b382c05ce9afa820b6f6",
-      "context_id": "9361bb506c2839e734f5a793",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode",
-        "multi-agent"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.25,
-      "source": "arxiv",
-      "source_context_sha256": "254b22bba8e60fdc708f91c124dd37b6f62db0cee26ba90512122cd325236e31",
-      "source_published": "2026-12-28T21:02:21Z",
-      "source_updated": "2026-12-28T21:02:21Z",
-      "summary": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes every statistical decision and an independent reviewer checks the analysis. By conducting evaluations on 628 labeled datasets, we show that the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate, and that the router and the gate each address a distinct failure mode (overall accuracy 52.5% to 90.5%). Compared with oci-agent, CAUSA covers more designs and makes more accurate proceed/refuse decisions (97.2% vs. 76.6%) at comparable estimation error, and it recovers all nine canonical published estimates within their confidence intervals. Hyperparameter perturbations change at most 6% of decisions, and decisions are identical across three LLM backbones.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG",
-        "econ.EM",
-        "stat.ME"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-      "url": "https://arxiv.org/abs/2612.45560v1"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e17a4827b350fc37761b7f18",
-      "context_id": "4b4bad74990f48c35c1bd294",
+      "candidate_id": "e3ebceca7bbd94585cbfc69b",
+      "context_id": "93624fe145e373c1284bad2a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "direction_id": "cognition_memory_reverse::REVERSE",
+      "direction_title": "Cognition / memory / reverse models / representation [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -917,25 +904,24 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "limitation",
+        "representation",
         "world model"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
+      "score": 6.0417,
       "source": "arxiv",
-      "source_context_sha256": "6a7d1243363550c20547f5dd4264b22a900cad3eff4f74d83f07f29e0304623a",
-      "source_published": "2026-12-29T05:45:45Z",
-      "source_updated": "2026-12-29T05:45:45Z",
-      "summary": "A world model can accurately predict how often a robot succeeds while recommending actions that substantially reduce its achievable performance. In a selected CartPole experiment, a learned model predicts average success within 0.05 percentage points of the reference estimate, yet its final recommendation sacrifices 11.23 percentage points relative to the best decision using the recorded history. Can such failures be established from historical trajectories alone? We study this question when an evaluator observes the robot's actions and outcomes but has limited access to the controller that selected those actions. With one trajectory per continuously distributed starting condition and unrestricted dynamics and feedback, we prove that no uniformly valid statistical test can reliably establish positive loss from the model's final recommendation using ordinary logs alone. We also characterize precisely how much discrepancy between real and simulated trajectories can remain hidden. We then quantify the value of additional controller access. For a specified class of positive, homogeneous finite-tree systems with a known world model, the optimal shortfall of a lower confidence bound scales as $n^{-1/2}+k^{-1}$ when the error exceeds what ordinary logs alone can establish. Here $n$ is the number of trajectories and $k$ the number of controller inspections. Surprisingly, one predetermined binary comparison per inspected trajectory achieves this order, even against methods with adaptive access to complete controller probabilities. Experiments demonstrate both the potential and limitations of the approach. Our results provide a framework for deciding what controller information should be documented or recorded to support reliable evaluation of learned world models.",
+      "source_context_sha256": "38ea8f1192a7c91e16fe503c0791c4ddbbcfa165cada96eb72e4682504b77829",
+      "source_published": "2026-12-29T01:03:57Z",
+      "source_updated": "2026-12-29T01:03:57Z",
+      "summary": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
       "tags": [
-        "stat.ML",
+        "cs.CV",
         "cs.LG"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Auditing world models with limited controller access",
-      "url": "https://arxiv.org/abs/2612.45978v1"
+      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+      "url": "https://arxiv.org/abs/2612.45727v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -987,8 +973,8 @@
     },
     {
       "base_direction_id": "registry_provenance",
-      "candidate_id": "0b0e18285a97311769687885",
-      "context_id": "b9df95e773ddfccef51669ac",
+      "candidate_id": "49a10c1f5473fbbe3b5a6bdd",
+      "context_id": "cf547ca63ee8d23398da7719",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "registry_provenance::COUNTEREVIDENCE",
@@ -1002,25 +988,218 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
+        "provenance",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0417,
+      "source": "github_repository_search",
+      "source_context_sha256": "5b89f6420f218d176a8dca5aa73e41e25ed28e2609a7137880e77e7d08015679",
+      "source_published": "",
+      "source_updated": "2026-12-30T09:59:12Z",
+      "summary": "Job-runner template for research tools: run Python, C++, Rust, Java, R, Julia or container-image tools locally or on SLURM, with logs, artifacts, sweeps, pipelines and RO-Crate provenance. SQLite or PostgreSQL, no Docker needed.",
+      "tags": [
+        "apptainer",
+        "containers",
+        "fastapi",
+        "hpc",
+        "job-runner",
+        "nextjs",
+        "postgresql",
+        "provenance",
+        "python",
+        "reproducibility",
+        "research-software",
+        "ro-crate",
+        "scientific-computing",
+        "slurm",
+        "sqlite",
+        "template",
+        "typescript",
+        "workflow"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "bibymaths/runbase",
+      "url": "https://github.com/bibymaths/runbase"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "d7dbe157b3fedddd7fdac01e",
+      "context_id": "a2a8a637a328e6b90edbffd9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result",
         "provenance"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "b5684a23ca6a2a9b5a8b74e591c3b5cf294b6b86d4bb78a5bc193a97ed30447f",
-      "source_published": "2026-12-29T11:05:28Z",
-      "source_updated": "2026-12-29T11:05:28Z",
-      "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitizer removes both, the agent may adopt a passive substitute (integrity compromise) or abort the task (availability failure). We formalize this threat as removal hijacking and develop D2D, an automated, gradient-free pipeline. D2D identifies task-critical values, matches trigger templates to each sanitizer's localization mechanism, and selects triggers offline without querying the target agent. It also calibrates passive substitutes to avoid influencing decisions while the true value remains visible. We compare agent behavior on identical attacked inputs with and without sanitization across five agents, seven defenses, and four AgentDojo suites. In at least half of the 140 settings, enabling the defense increases either the incorrect-action rate or the task noncompletion rate by at least 72 percentage points. The attack persists under zero-edit public HTML parsers, non-adjacent comment threads, single trailing reviews, and blind universal triggers. To explain which failure occurs, we propose a dual-axis hypothesis that emphasizes substitute survival and write risk over deletion granularity. Stricter detection can make removal hijacking more effective. Tightening one detector's threshold reduces conventional injection success to 0% on travel tasks but raises removal hijacking success to 100% on directory tasks. Defenses should track data provenance to preserve task-critical facts during sanitization.",
+      "score": 9.0417,
+      "source": "zenodo",
+      "source_context_sha256": "c3ec270f985d1e773aaeb4557deaa5e0052981e794753dc7787f061c2a23bb23",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This research provenance note documents the conceptual development, division of labor, and iterative human&ndash;AI research process underlying the Relational Universe studies. It records the origins of the research hypotheses, the respective contributions of the human researcher and the AI system, and the role of negative results in hypothesis revision and subsequent research directions. Version 2.0 &mdash; 31 December 2026 This version provides a complete English translation of Version 1.0, including all 14 sections, the table, and the original English abstract. No new research claims, experimental results, or theoretical modifications have been introduced. The original Japanese version remains unchanged. Author: Ume Xelphia Original research collaboration: GPT-5.6 Sol (OpenAI) English translation assistance for Version 2.0: GPT-6.2 Sol (OpenAI)",
       "tags": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
+        "research provenance",
+        "human-AI collaboration",
+        "relational universe",
+        "relational dynamics",
+        "concept formation",
+        "hypothesis testing",
+        "AI-assisted research",
+        "toy model",
+        "negative results",
+        "causal routing",
+        "history dependence",
+        "history recoverability",
+        "network topology",
+        "research methodology",
+        "GPT-5.6 Sol"
       ],
       "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.46389v1"
+      "title": "Research Provenance Note for the Relational Universe Studies: Human–AI Collaboration, Concept Formation, and Iterative Hypothesis Testing",
+      "url": "https://zenodo.org/records/25799088"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c007f6a763abca74974a899b",
+      "context_id": "b429d1463b9183c67c4ad81c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "977b809f3a9c097458b034ae507d9177724a6b9178e5504957576eef8ce91964",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Certifies 354,097 total continued-fraction partial quotients (349,134 distinct after accounting for 4,963 shared prefix terms across three nested pairs) and exact minimal finite-range Diophantine exponents &mu; fin (for all reduced and unreduced integer pairs 2 &le; q &lt; q K , c = 1, with explicit q = 1 nearest-integer gaps) across 20 constant&ndash;depth runs (17 distinct real target expressions; 16 explicitly merged rational-scaling groups, hence at most 16 mathematical Q &times; -scaling classes) spanning Papers 12&ndash;17 of the Explicit Effective Irrationality Measures Suite (Zenodo Concept DOI 10.5281/zenodo.24722990, superseding v8.0.0 record 10.5281/zenodo.25594401). Strict scope boundary: Finite-range continued-fraction replay certifies only finite prefixes, unit-width outward dyadic brackets (U &minus; L = 1), depth-K cylinder containment, and finite-range lower bounds for 1 &le; q &lt; q K , conditional on FLINT/Arb outward enclosures and target-expression evaluation (cross-validated across all 17 distinct real expressions to q &gt; 10 540 via mpmath using independent AGM and trigamma formulas where available, and independently verified from exported dyadic endpoints by a pure-stdlib exact-integer certificate checker). It never proves irrationality of any constant and does not re-derive the analytic tail bounds of the six contact-redacted historical manuscripts bundled under legacy_pdfs/ . Qualitative irrationality of &zeta;(5) was formally proved and published in the refereed Archive of Formal Proofs by Hyman (October 2026), formalizing Fauzan's unrefereed 2026 Zenodo preprint (doi:10.5281/zenodo.22826419), whereas legacy Paper 15's effective tail bounds for &zeta;(5) remain conditional on Litsey's unrefereed 2026 Hexagon preprint. Under a uniform peer-review rule, the irrationality of the L(2, &chi; &minus;3 ) family (addressed by Calegari&ndash;Dimitrov&ndash;Tang's unrefereed 2024 arXiv preprint), of &zeta;(3) &plusmn; &zeta;(4), &zeta;(3) &plusmn; &pi; 4 , &zeta;(3)/&pi; 4 , and &zeta;(3)/&zeta;(4) (all six implied by Lai's unrefereed 2026 arXiv preprint), and of Catalan's constant G remains open in peer-reviewed literature; the Table 2 effective tail thresholds (&mu;, c, E 0 ) come directly from legacy Papers 12&ndash;17 conditional on those unrefereed preprints (including Litsey's four Hexagon preprints carrying Hexagon's &ldquo;Primarily AI-generated text&rdquo; and &ldquo;Human understanding: no parts&rdquo; notices) or on Bruiltet (2002) for Paper 14 (with transcendence of W 3 via Chudnovsky 1980). Exact minimal &mu; fin certification: Per-convergent denominator dominance plus exhaustive small-denominator exact-integer checking certifies &mu; fin = 3 for L(2, &chi; &minus;3 ) (tightening v8's conservative 4 via small-denominator behavior at q = 2 for |L(2, &chi; &minus;3 ) &minus; 1|), &mu; fin = 5 for &zeta;(5) (both tiers), &mu; fin = 7 for &zeta;(3)/&pi; 4 , and &mu; fin = 4 for the remaining 16 runs, with strict &mu; fin &minus; 1 failure witnesses (all q w &le; 7) on every run, while preserving the v8 trigamma 1,000&times; typo fix (&psi;'(1/3): A = 1,889 at index 257; &psi;'(2/3): A = 2,310 at index 860, E = 540). Verified errata and recorded external constants: Separates live 256-bit Arb errata checks (Paper 12 Table 4's convergent minimum 7/3 bound 10 29.69 with separate non-convergent q = 2 comparison 18.897628 at 5/2, unreduced-pair counterexamples across Papers 12&ndash;17, Catalan's constant reduced-convergent maximum 2.93949885583627 at 109/119, Paper 12 Rhin&ndash;Viola effectiveness-in-principle clarification, and Paper 16 Table 6 K vs. K+1 erratum) from recorded external literature constants (BMOR 2018 Theorems 1.9 and 1.2 q = 6 constants and Paper 12 Appendix A's literal integer N = 2,775,097,709,712,845,561,551). Lean 4.35.0 kernel specification checking: Zero-dependency module lean/SuiteV9Invariants.lean proves eight auxiliary algebraic and monotonicity lemmas (unimodular determinant ",
+      "tags": [
+        "continued fractions",
+        "Diophantine approximation",
+        "effective irrationality measure",
+        "FLINT Arb",
+        "interval arithmetic",
+        "Lean 4",
+        "Riemann zeta values",
+        "Catalan constant",
+        "reproducible mathematics"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Certified Finite-Range Continued-Fraction Atlas and Errata for the Explicit Effective Irrationality Measures Suite (Papers 12-17), v9.0.0",
+      "url": "https://zenodo.org/records/25799681"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "c007f6a763abca74974a899b",
+      "context_id": "3d3fd2ae7e702b392c000065",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "6d94cd1b7ef5ab8f08fdebd27889c8b7cc3e3b9216c8321c85bdcbd898ea58d3",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Certifies 354,097 total continued-fraction partial quotients (349,134 distinct after accounting for 4,963 shared prefix terms across three nested pairs) and exact minimal finite-range Diophantine exponents &mu; fin (for all reduced and unreduced integer pairs 2 &le; q &lt; q K , c = 1, with explicit q = 1 nearest-integer gaps) across 20 constant&ndash;depth runs (17 distinct real target expressions; 16 explicitly merged rational-scaling groups, hence at most 16 mathematical Q &times; -scaling classes) spanning Papers 12&ndash;17 of the Explicit Effective Irrationality Measures Suite (Zenodo Concept DOI 10.5281/zenodo.24722990, superseding v8.0.0 record 10.5281/zenodo.25594401). Strict scope boundary: Finite-range continued-fraction replay certifies only finite prefixes, unit-width outward dyadic brackets (U &minus; L = 1), depth-K cylinder containment, and finite-range lower bounds for 1 &le; q &lt; q K , conditional on FLINT/Arb outward enclosures and target-expression evaluation (cross-validated across all 17 distinct real expressions to q &gt; 10 540 via mpmath using independent AGM and trigamma formulas where available, and independently verified from exported dyadic endpoints by a pure-stdlib exact-integer certificate checker). It never proves irrationality of any constant and does not re-derive the analytic tail bounds of the six contact-redacted historical manuscripts bundled under legacy_pdfs/ . Qualitative irrationality of &zeta;(5) was formally proved and published in the refereed Archive of Formal Proofs by Hyman (October 2026), formalizing Fauzan's unrefereed 2026 Zenodo preprint (doi:10.5281/zenodo.22826419), whereas legacy Paper 15's effective tail bounds for &zeta;(5) remain conditional on Litsey's unrefereed 2026 Hexagon preprint. Under a uniform peer-review rule, the irrationality of the L(2, &chi; &minus;3 ) family (addressed by Calegari&ndash;Dimitrov&ndash;Tang's unrefereed 2024 arXiv preprint), of &zeta;(3) &plusmn; &zeta;(4), &zeta;(3) &plusmn; &pi; 4 , &zeta;(3)/&pi; 4 , and &zeta;(3)/&zeta;(4) (all six implied by Lai's unrefereed 2026 arXiv preprint), and of Catalan's constant G remains open in peer-reviewed literature; the Table 2 effective tail thresholds (&mu;, c, E 0 ) come directly from legacy Papers 12&ndash;17 conditional on those unrefereed preprints (including Litsey's four Hexagon preprints carrying Hexagon's &ldquo;Primarily AI-generated text&rdquo; and &ldquo;Human understanding: no parts&rdquo; notices) or on Bruiltet (2002) for Paper 14 (with transcendence of W 3 via Chudnovsky 1980). Exact minimal &mu; fin certification: Per-convergent denominator dominance plus exhaustive small-denominator exact-integer checking certifies &mu; fin = 3 for L(2, &chi; &minus;3 ) (tightening v8's conservative 4 via small-denominator behavior at q = 2 for |L(2, &chi; &minus;3 ) &minus; 1|), &mu; fin = 5 for &zeta;(5) (both tiers), &mu; fin = 7 for &zeta;(3)/&pi; 4 , and &mu; fin = 4 for the remaining 16 runs, with strict &mu; fin &minus; 1 failure witnesses (all q w &le; 7) on every run, while preserving the v8 trigamma 1,000&times; typo fix (&psi;'(1/3): A = 1,889 at index 257; &psi;'(2/3): A = 2,310 at index 860, E = 540). Verified errata and recorded external constants: Separates live 256-bit Arb errata checks (Paper 12 Table 4's convergent minimum 7/3 bound 10 29.69 with separate non-convergent q = 2 comparison 18.897628 at 5/2, unreduced-pair counterexamples across Papers 12&ndash;17, Catalan's constant reduced-convergent maximum 2.93949885583627 at 109/119, Paper 12 Rhin&ndash;Viola effectiveness-in-principle clarification, and Paper 16 Table 6 K vs. K+1 erratum) from recorded external literature constants (BMOR 2018 Theorems 1.9 and 1.2 q = 6 constants and Paper 12 Appendix A's literal integer N = 2,775,097,709,712,845,561,551). Lean 4.35.0 kernel specification checking: Zero-dependency module lean/SuiteV9Invariants.lean proves eight auxiliary algebraic and monotonicity lemmas (unimodular determinant ",
+      "tags": [
+        "continued fractions",
+        "Diophantine approximation",
+        "effective irrationality measure",
+        "FLINT Arb",
+        "interval arithmetic",
+        "Lean 4",
+        "Riemann zeta values",
+        "Catalan constant",
+        "reproducible mathematics"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Certified Finite-Range Continued-Fraction Atlas and Errata for the Explicit Effective Irrationality Measures Suite (Papers 12-17), v9.0.0",
+      "url": "https://zenodo.org/records/25799681"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c007f6a763abca74974a899b",
+      "context_id": "1f508e20d8fd08643045b33f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "5e1ca72c6ac6b0459fa99d36b11f6b76f07427c643194e66aaf5a3fc596ff9ac",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Certifies 354,097 total continued-fraction partial quotients (349,134 distinct after accounting for 4,963 shared prefix terms across three nested pairs) and exact minimal finite-range Diophantine exponents &mu; fin (for all reduced and unreduced integer pairs 2 &le; q &lt; q K , c = 1, with explicit q = 1 nearest-integer gaps) across 20 constant&ndash;depth runs (17 distinct real target expressions; 16 explicitly merged rational-scaling groups, hence at most 16 mathematical Q &times; -scaling classes) spanning Papers 12&ndash;17 of the Explicit Effective Irrationality Measures Suite (Zenodo Concept DOI 10.5281/zenodo.24722990, superseding v8.0.0 record 10.5281/zenodo.25594401). Strict scope boundary: Finite-range continued-fraction replay certifies only finite prefixes, unit-width outward dyadic brackets (U &minus; L = 1), depth-K cylinder containment, and finite-range lower bounds for 1 &le; q &lt; q K , conditional on FLINT/Arb outward enclosures and target-expression evaluation (cross-validated across all 17 distinct real expressions to q &gt; 10 540 via mpmath using independent AGM and trigamma formulas where available, and independently verified from exported dyadic endpoints by a pure-stdlib exact-integer certificate checker). It never proves irrationality of any constant and does not re-derive the analytic tail bounds of the six contact-redacted historical manuscripts bundled under legacy_pdfs/ . Qualitative irrationality of &zeta;(5) was formally proved and published in the refereed Archive of Formal Proofs by Hyman (October 2026), formalizing Fauzan's unrefereed 2026 Zenodo preprint (doi:10.5281/zenodo.22826419), whereas legacy Paper 15's effective tail bounds for &zeta;(5) remain conditional on Litsey's unrefereed 2026 Hexagon preprint. Under a uniform peer-review rule, the irrationality of the L(2, &chi; &minus;3 ) family (addressed by Calegari&ndash;Dimitrov&ndash;Tang's unrefereed 2024 arXiv preprint), of &zeta;(3) &plusmn; &zeta;(4), &zeta;(3) &plusmn; &pi; 4 , &zeta;(3)/&pi; 4 , and &zeta;(3)/&zeta;(4) (all six implied by Lai's unrefereed 2026 arXiv preprint), and of Catalan's constant G remains open in peer-reviewed literature; the Table 2 effective tail thresholds (&mu;, c, E 0 ) come directly from legacy Papers 12&ndash;17 conditional on those unrefereed preprints (including Litsey's four Hexagon preprints carrying Hexagon's &ldquo;Primarily AI-generated text&rdquo; and &ldquo;Human understanding: no parts&rdquo; notices) or on Bruiltet (2002) for Paper 14 (with transcendence of W 3 via Chudnovsky 1980). Exact minimal &mu; fin certification: Per-convergent denominator dominance plus exhaustive small-denominator exact-integer checking certifies &mu; fin = 3 for L(2, &chi; &minus;3 ) (tightening v8's conservative 4 via small-denominator behavior at q = 2 for |L(2, &chi; &minus;3 ) &minus; 1|), &mu; fin = 5 for &zeta;(5) (both tiers), &mu; fin = 7 for &zeta;(3)/&pi; 4 , and &mu; fin = 4 for the remaining 16 runs, with strict &mu; fin &minus; 1 failure witnesses (all q w &le; 7) on every run, while preserving the v8 trigamma 1,000&times; typo fix (&psi;'(1/3): A = 1,889 at index 257; &psi;'(2/3): A = 2,310 at index 860, E = 540). Verified errata and recorded external constants: Separates live 256-bit Arb errata checks (Paper 12 Table 4's convergent minimum 7/3 bound 10 29.69 with separate non-convergent q = 2 comparison 18.897628 at 5/2, unreduced-pair counterexamples across Papers 12&ndash;17, Catalan's constant reduced-convergent maximum 2.93949885583627 at 109/119, Paper 12 Rhin&ndash;Viola effectiveness-in-principle clarification, and Paper 16 Table 6 K vs. K+1 erratum) from recorded external literature constants (BMOR 2018 Theorems 1.9 and 1.2 q = 6 constants and Paper 12 Appendix A's literal integer N = 2,775,097,709,712,845,561,551). Lean 4.35.0 kernel specification checking: Zero-dependency module lean/SuiteV9Invariants.lean proves eight auxiliary algebraic and monotonicity lemmas (unimodular determinant ",
+      "tags": [
+        "continued fractions",
+        "Diophantine approximation",
+        "effective irrationality measure",
+        "FLINT Arb",
+        "interval arithmetic",
+        "Lean 4",
+        "Riemann zeta values",
+        "Catalan constant",
+        "reproducible mathematics"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Certified Finite-Range Continued-Fraction Atlas and Errata for the Explicit Effective Irrationality Measures Suite (Papers 12-17), v9.0.0",
+      "url": "https://zenodo.org/records/25799681"
     },
     {
       "base_direction_id": "registry_provenance",
@@ -1057,116 +1236,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
       "url": "https://arxiv.org/abs/2612.46914v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "90778c5aecd92f2342f351ca",
-      "context_id": "a3edce95f15ffa7c31c401b7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "decentralized",
-        "limitation",
-        "multi-agent",
-        "swarm"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "8a7bc8f49394c5b4e6d8c0694e7f03023234a648e8550129f1b5be3a0fc72d44",
-      "source_published": "2026-12-28T20:05:15Z",
-      "source_updated": "2026-12-28T20:05:15Z",
-      "summary": "Deploying decentralized control strategies for outdoor multi-agent Uncrewed Aircraft Systems (UASs) is challenging due to timing variations, packet loss, and computing resource limitations. In this work we address robustness to these conditions through a novel co-regulated control strategy that varies the periodicity of control inputs and communication with other agents. Co-regulation is applied to a decentralized hierarchical controller consisting of a global component governing inter-group coordination to multiple targets while a local component governs intra-group coordination of the agents as they progress to the target of interest. The control gains are \"gain scheduled\" according to current conditions while a cyber controller schedules the control and communication tasks for execution based on swarm performance. The control gains are found via reinforcement learning and the entire algorithm is deployed on a swarm consisting of 7 custom agents. Our results show the impact of rethinking swarming algorithms with computation and communication resource limitations in mind and indicate we can provide exceptional swarm control utilizing fewer resources while also improving the quality of service for an onboard, anytime collision avoidance algorithm.",
-      "tags": [
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Co-Regulated Hierarchical Reinforcement Learning for Uncrewed Aircraft System Swarms",
-      "url": "https://arxiv.org/abs/2612.45502v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "683c41f7ff5806e4bb1fb4cd",
-      "context_id": "c05dde0bff41298b2fd8c3b8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "continual learning",
-        "limitation",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.625,
-      "source": "arxiv",
-      "source_context_sha256": "931c971740780efee1991d5fdc04d1356be62f28e41562c6c58aaeb8c9b63a39",
-      "source_published": "2026-12-29T08:51:45Z",
-      "source_updated": "2026-12-29T08:51:45Z",
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "url": "https://arxiv.org/abs/2612.46224v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "cc0ecd5b6aa1504f882a7fcc",
-      "context_id": "72697610dde06e58e3343ffc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode",
-        "memory"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.0417,
-      "source": "arxiv",
-      "source_context_sha256": "b8becf1e527d0382b13a38d7706b85d39252f7e6707edbb927c5b14c89f490e7",
-      "source_published": "2026-12-29T11:09:12Z",
-      "source_updated": "2026-12-29T11:09:12Z",
-      "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where feedback is inexpensive but rarely grounded in physical outcomes. In chip design, editable and executable design artifacts combined with external verification tools provide objective, reproducible engineering feedback. This survey distinguishes evolution, self-improvement, and recursion. We trace the development of RSI from self-reproducing automata to agents that rewrite their own code. We formalize weak and strong RSI according to whether the meta-level improvement process itself evolves. We propose six levels of chip design automation (L0-L5). At L5, agents can modify their strategies, workflows, tools, code, and memory and retain these changes across tasks. We compare eight application domains to identify four environmental factors that favor RSI in chip design. Mapping academic and industrial systems onto this hierarchy, we find that first-order loops for refining design artifacts are relatively mature and weak second-order loops are emerging. Strong second-order RSI remains an open goal that requires both stronger models and protected verification boundaries. Finally, we review benchmarks for recursive improvement, failure modes of self-modifying systems, and governance mechanisms. We discuss a potential compute flywheel in which better design agents produce more capable chips that, in turn, accelerate the development of better agents.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
-      "url": "https://arxiv.org/abs/2612.46393v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1243,42 +1312,6 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "8fe2724d8c000de3893e7c82",
-      "context_id": "ad44afb4ee90c90d5e5f40c7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "e0d9b90e815419c423feb708bb05496e5b85a2a0cafac1db4475cfe08cd4739d",
-      "source_published": "2026-12-29T08:08:05Z",
-      "source_updated": "2026-12-29T08:08:05Z",
-      "summary": "Minecraft game agents must understand how their actions change the scene and respond with low latency. Discrete autoregressive world models offer a way to predict these changes, but long token sequences limit generation efficiency, and separate image and action segments complicate parallel decoding across frames. To address these challenges, we propose a novel framework that represents visual observations and controls with shared discrete tokens. Built on a pretrained visual tokenizer, our model uses action-conditioned feature modulation to scale and shift hidden image-feature channels, incorporating action information before quantization. Both the frame and its associated controls can then be recovered from the same tokens. To compress this representation, we first train a convolutional branch that aggregates local features into a smaller, regular spatial grid. We then freeze this branch and train a Q-Former branch to predict a residual correction that enriches the compressed representation with global context. The resulting regular grid supports spatiotemporal diagonal decoding. Our tokenizer supports $2\\times$ and $4\\times$ token compression. Experiments on Minecraft gameplay show that our $2\\times$ world model achieves state-of-the-art visual prediction quality and comparable action prediction accuracy among the evaluated methods. With spatiotemporal diagonal decoding, our model achieves 14.5 FPS with $2\\times$ compression and 18.6 FPS with $4\\times$ compression, approaching the 20 FPS target for real-time streaming.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
-      "url": "https://arxiv.org/abs/2612.46165v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "81f3e88a41a63fc05c0c5ece",
       "context_id": "44d438f23db6d18a6a881a6c",
       "delivery_preview_only": true,
@@ -1316,6 +1349,87 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "CSC-YOLO: Enhanced YOLOv8 Algorithm for Small Traffic Sign Detection and Recognition",
       "url": "https://zenodo.org/records/25784834"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "16c151ef3db8025d02842fa2",
+      "context_id": "87751524a8c94e0317427047",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "c8905d572c2e7e51482689ca9e5d67bff48b077c28fc916ef67f5de5501cc1a1",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "An archive sends a researcher a single word copied by hand from an unidentified letter. The word is HOME. Only two letters in the archive's catalog contain that word, and both were written in 1912. The researcher is arranging her correspondence by year and can complete her work without examining the original. An artificial intelligence assistant has advised her that the copy is sufficient. A colleague, however, is compiling a record of the seals. One of the two letters bears a blue seal and the other a red one. The copied word is perfectly accurate. It establishes everything the researcher needs to know and leaves her colleague unable to answer his question. The copy lost the color of the seal. The advice lost the colleague. The Grounds of Equivalence: Advice and the Differences a Copy Leaves Out examines the conditions under which one representation can legitimately be treated as equivalent to another for a particular purpose. Artificial intelligence systems increasingly participate in determining whether a summary can replace a document, a digital reproduction can replace an original, a representation preserves sufficient information for a subsequent operation or a person can proceed without consulting an earlier source. The paper's governing proposition is that the adequacy of a copy depends upon the distinctions required by the work it is expected to support. An adviser who determines that a representation is sufficient may also have determined, without making that judgment explicit, which purposes deserve consideration, whose requirements remain relevant and which differences may safely disappear. The practical significance of an unnoticed judgment of equivalence is illustrated through the discovery in 2013 that certain Xerox office scanners were altering numerical information in scanned documents. David Kriesel, a computer scientist in Germany, identified discrepancies in a scanned building plan on which three rooms originally measuring 14.13, 21.11 and 17.42 square meters were each labeled as measuring 14.13 square meters. The scanning software reduced storage requirements by identifying small portions of a page that appeared sufficiently similar and substituting a single retained representation for multiple occurrences. Numerical distinctions disappeared through a process intended to preserve the appearance of the document. The resulting figures remained legible, properly positioned and visually plausible. Nothing in the finished scan ordinarily indicated where the substitution had occurred. The scanner example and the constructed archival example involve different kinds of failure. The scanner introduced incorrect information into a representation, while the handwritten copy accurately preserved the information it contained. Both illustrate how materially different originals can become indistinguishable in a subsequent representation. A person examining the result may have no independent indication that a distinction has disappeared. The problem becomes particularly consequential when the original is subsequently destroyed, unavailable or considered unnecessary because the reproduction appears complete. The paper develops a method for evaluating sufficiency by comparing the originals capable of producing the same representation. For a specified question, the relevant inquiry is whether those originals necessarily yield the same answer. If two compatible originals produce different answers, their disagreement supplies direct evidence that the representation cannot settle the question. If every compatible original produces the same answer, the conclusion additionally requires evidence that at least one original is compatible with the representation and that the range of possibilities examined is sufficiently complete. In the archival example, the two letters establish the year because both were written in 1912. Their different seals establish that the color cannot be recovered from the copied word and the catalog alone.",
+      "tags": [
+        "Artificial Intelligence",
+        "Epistemology",
+        "Philosophy of Information",
+        "Human Judgment",
+        "Knowledge Representation",
+        "Information Preservation",
+        "Digital Preservation",
+        "Archival Science",
+        "Information Loss",
+        "Language Models",
+        "Human-Computer Interaction",
+        "Decision Theory",
+        "Document Processing",
+        "Ethics of Artificial Intelligence"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "The Grounds of Equivalence: Advice and the Differences a Copy Leaves Out",
+      "url": "https://zenodo.org/records/25799739"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "0b76e5b1127c55525a13e080",
+      "context_id": "e9bf0958d80101920149bc69",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::COUNTEREVIDENCE",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "ab0abf3b2cf3f3ef383dff76586ba2410b2c4a2d71ede852cad0beba11c37a9a",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Self-contained data and code to reproduce the analyses of the paper 'Instrument-Response Removal by Transfer-Function Deconvolution for a Low-Cost Seismograph: Co-Located Validation and Improved Local-Magnitude Estimation'. Includes: the raw low-cost seismograph records for the two co-located worked-example events (2022-05-17 and 2023-07-12); the instrument-response-removal (deconvolution) module implementing the analytical transfer function H(s)=H1.H2.H3 with a water-level inverse; a helper (fetch_evgi.py) that reconstructs the co-located EVGI broadband reference from open FDSN (EIDA) waveforms and station response metadata via ObsPy; a turnkey script that regenerates the velocity/acceleration/displacement time-series and amplitude-spectrum comparison figures; LTspice netlists that verify the pre-amplifier H2 against the analytic model; and a Jupyter notebook with the complete frequency- and time-domain analysis of H(s). It also includes the sixty-event local-magnitude study (code/magnitude/): the batch deconvolution/Wood-Anderson pipeline (batch_ml.py), per-event results for epicentral and hypocentral distance (results_ml_final.csv, results_hypo.csv), and the figure/table scripts, which reproduce the central result that instrument-response removal with a standard Wood-Anderson/IASPEI local magnitude is, after a single physical station correction, unbiased and more accurate than an empirical amplitude calibration (residual sigma=0.079 vs 0.107 magnitude units; best with hypocentral distance, sigma=0.062). The EVGI network products (HUSN / Aristotle University of Thessaloniki) are third-party data and are not redistributed. The sixty raw low-cost records themselves are included under data/lowcost_60events/ (gzipped CSV), together with a catalogue (catalog_60_events.csv) and README mapping each event to its source-folder number, EVGI reference local magnitude, epicentral distance and focal parameters. Events are paired by physical UTC time (low-cost timestamps are Europe/Athens local, UTC+3) and verified by cross-correlation. Requirements: Python &gt;= 3.9 with numpy, pandas, scipy, matplotlib, obspy.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "Reproducibility bundle (data + code) for 'Instrument-Response Removal by Transfer-Function Deconvolution for a Low-Cost Seismograph: Co-Located Validation and Improved Local-Magnitude Estimation'",
+      "url": "https://zenodo.org/records/25783628"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1439,44 +1553,6 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "683c41f7ff5806e4bb1fb4cd",
-      "context_id": "119c108952fd4273a310d6e1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "continual learning",
-        "control",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.875,
-      "source": "arxiv",
-      "source_context_sha256": "5964b88b13febeb44c48e96c220823e32421dff4b44582281b265e9b35800834",
-      "source_published": "2026-12-29T08:51:45Z",
-      "source_updated": "2026-12-29T08:51:45Z",
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "url": "https://arxiv.org/abs/2612.46224v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "e3ebceca7bbd94585cbfc69b",
       "context_id": "e6167ec6fdd2f610c76bcabf",
       "delivery_preview_only": true,
@@ -1512,6 +1588,85 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
       "url": "https://arxiv.org/abs/2612.45727v1"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "570bfe576468a79224c4ab47",
+      "context_id": "0e2238d997df5a9996c97766",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.7083,
+      "source": "zenodo",
+      "source_context_sha256": "322c5c6a21ba7d96dc23c39ee230890d4d2bd2f5b6f815e697d782cf22e7ff87",
+      "source_published": "2026-08-26",
+      "source_updated": "",
+      "summary": "The test protocol aims to establish a reliable and reproducible methodology for the measurement of absorption, adsorption, and &nbsp; selected aspects of biocompatibility in materials commonly used in microfluidic devices, building on the state-of-the-art assessment performed in A2.2.1. The protocol is designed to ensure comparability across laboratories and materials while remaining adaptable to different microfluidic substrates and experimental conditions. This document is focusing on the methodology for the measurement of biocompatibility. &nbsp; devices. The evaluation of biocompatibility will use relevant readouts such as cell viability, adhesion, and proliferation to measure potential cytotoxic effects of a device. The protocol will allow users to specify the cell type but will also provide guidance on appropriate model cell lines suitable for microfluidic applications. Standardised cell culture conditions will be specified when possible and clear guidance will be given on how to specify and report any open parameters. &nbsp; After a defined incubation period, cell viability and proliferation will be assessed using established assays, and cell adhesion behaviour will be characterised through imaging or quantitative analysis. Cells will be exposed to the device under test in one of three ways: 1) direct culture, in which the cells are cultured directly on one of the surfaces of the device under test 2) indirect culture, in which the cells are cultured in a device downstream of the device under test &nbsp; or 3) extraction culture, in which media is run through the device in a protocol meant to mimic normal device operation, after which the media is added to a cell culture in a standard wells plate. These three test conditions are designed to broadly cover the needs of the device developers in the MPS domain. &nbsp; The direct culture test is designed for cell culture devices and can be parameterized to reproduce the exact cell culture that a given DUT was designed for. The indirect culture test is designed for peripheral devices like inline sensors and therefore only test the effect of soluble factors released by the DUT. Finally the extraction test is intended cell culture devices in which common assays for parameters like viability and proliferation are hard to specify (i.e. 3D culture devices) and can be parametrized to exactly reproduce the intended operational conditions, but moves the final assay to a more traditional 2D cell culture The test conditions, including temperature, flow rate, exposure time, and solution composition, will be controlled and documented to ensure reproducibility. Calibration procedures and reference materials will be incorporated wherever possible to enable traceability of the measurements. The protocol will also define data analysis methods, including uncertainty estimation and reporting formats, to facilitate comparison between different laboratories. The developed protocol will be experimentally tested on at least one device made from a substrate of a selected material from A2.4.1 to demonstrate feasibility and robustness. The results obtained will be used to refine the procedure, identify potential sources of variability, and optimise measurement parameters. The selected material will be fabricated or prepared in the form of one of the standardized microfluidic chips from the project. Prior to testing, all substrates will undergo a controlled cleaning and conditioning procedure to remove contaminants and ensure reproducible surface chemistry. Surface characterisation, including baseline wettability and roughness where applicable, will be documented to establish initial conditions. Finally, the protocol will be validated through intercomparison activities conducted in A4.3.4 and A4.4.2. Participating partners will apply the protocol to the same or comparable materials and report their results using the defined framework. The intercomparison will assess reproducibility, identify discrepanc",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "MFMET II A2.2.2: Test protocol to measure absorption, adsorption, or some relevant aspects of biocompatibility in materials commonly used in microfluidic devices",
+      "url": "https://zenodo.org/records/25799637"
+    },
+    {
+      "base_direction_id": "registry_provenance",
+      "candidate_id": "f1fd5ba6687b6163d60139f2",
+      "context_id": "5b2f4c785cfda4f89195601a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "registry_provenance::CONTROL",
+      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.4583,
+      "source": "zenodo",
+      "source_context_sha256": "7d0d2fa4e8fc4fd790a8b30c2c2b30e591a0dff2cd340cc8c5ec5919379f03b4",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Conventional agent stacks rely on heavyweight parametric models, unpruned DOM/document payloads, and generous cloud RAM/token budgets. WeaveEdge investigates the constrained edge regime via Kaal, a bounded, hardware-tiered agent runtime grounded on WebWeaveX v3.1.1 (mishra2026webweavex). Rather than forwarding raw extraction envelopes into language models or extrapolating beyond observed evidence, Kaal projects deterministic Intermediate Representation (IR) graph slices (slice_hash) under strict byte, node, edge, and citation budgets, routes queries across Tier 0 (deterministic IR + extractive QA/diff + digest-keyed memoization at 0 MB model RAM), Tier 1 (optional local SLM phrasing polish over pruned slices), and opt-in Tier 2 escalation (escalation_allowed: false and web_retrieval_allowed: false by default), and seals state under Kaalka v5 + kaalka-gcm-v1: (PBKDF2-HMAC-SHA256 + AES-256-GCM) with session-cached key storage. Across all five WebWeaveX v3.1.1 SDK branches (Python, JS/TS, Dart, Java, Kotlin) and an 8-scenario end-to-end validation suite (benchmarks/e2e_real_world.py), we verify bit-exact pipeline_hash and slice_hash replay equivalence, 19.94x canonical IR payload compression (33,619 B -&gt; 1,686 B; 24.99x vs. 42,133 B raw fixture), 8/8 overall E2E passes (including 10/10 policy, memoization, and abstention checks in Scenario E), ~708x-1,684x live steady-state cryptographic speedup (~844x-1,630x baseline ablations), and 47.98-48.49 MB Dart AOT peak RSS under a 256 MB constrained container profile. Note on Provenance &amp; Live Sandbox: Built on the open-source Apache-2.0 WebWeaveX v3.1.1 substrate ( https://github.com/ni-sh-a-char/WebWeaveX ). The WeaveEdge + Kaal runtime implementation remains in a private repository; commercial licensing, pilot, and walkthrough inquiries are welcome. Live sandbox demo (Render Free tier, ~1 min cold starts and ephemeral storage apply): https://weaveedge-kaal-sandbox.onrender.com/",
+      "tags": [
+        "edge AI",
+        "zero-GPU",
+        "IR graph pruning",
+        "deterministic agents",
+        "WebWeaveX",
+        "Kaal",
+        "AES-256-GCM",
+        "Dart AOT"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "WeaveEdge: Bounded Hardware-Tiered Edge Agents over Deterministic IR Graph Slices and Replayable Encrypted Memory",
+      "url": "https://zenodo.org/records/25798092"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1590,6 +1745,52 @@
       "url": "https://arxiv.org/abs/2612.46810v1"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f1fd5ba6687b6163d60139f2",
+      "context_id": "b8c9397ea0671ba0d38faf7f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "memory",
+        "representation",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.25,
+      "source": "zenodo",
+      "source_context_sha256": "086107ed44048c2efc4175c7653ab97feac1b452a1745f3a934ccd6429e06b43",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "Conventional agent stacks rely on heavyweight parametric models, unpruned DOM/document payloads, and generous cloud RAM/token budgets. WeaveEdge investigates the constrained edge regime via Kaal, a bounded, hardware-tiered agent runtime grounded on WebWeaveX v3.1.1 (mishra2026webweavex). Rather than forwarding raw extraction envelopes into language models or extrapolating beyond observed evidence, Kaal projects deterministic Intermediate Representation (IR) graph slices (slice_hash) under strict byte, node, edge, and citation budgets, routes queries across Tier 0 (deterministic IR + extractive QA/diff + digest-keyed memoization at 0 MB model RAM), Tier 1 (optional local SLM phrasing polish over pruned slices), and opt-in Tier 2 escalation (escalation_allowed: false and web_retrieval_allowed: false by default), and seals state under Kaalka v5 + kaalka-gcm-v1: (PBKDF2-HMAC-SHA256 + AES-256-GCM) with session-cached key storage. Across all five WebWeaveX v3.1.1 SDK branches (Python, JS/TS, Dart, Java, Kotlin) and an 8-scenario end-to-end validation suite (benchmarks/e2e_real_world.py), we verify bit-exact pipeline_hash and slice_hash replay equivalence, 19.94x canonical IR payload compression (33,619 B -&gt; 1,686 B; 24.99x vs. 42,133 B raw fixture), 8/8 overall E2E passes (including 10/10 policy, memoization, and abstention checks in Scenario E), ~708x-1,684x live steady-state cryptographic speedup (~844x-1,630x baseline ablations), and 47.98-48.49 MB Dart AOT peak RSS under a 256 MB constrained container profile. Note on Provenance &amp; Live Sandbox: Built on the open-source Apache-2.0 WebWeaveX v3.1.1 substrate ( https://github.com/ni-sh-a-char/WebWeaveX ). The WeaveEdge + Kaal runtime implementation remains in a private repository; commercial licensing, pilot, and walkthrough inquiries are welcome. Live sandbox demo (Render Free tier, ~1 min cold starts and ephemeral storage apply): https://weaveedge-kaal-sandbox.onrender.com/",
+      "tags": [
+        "edge AI",
+        "zero-GPU",
+        "IR graph pruning",
+        "deterministic agents",
+        "WebWeaveX",
+        "Kaal",
+        "AES-256-GCM",
+        "Dart AOT"
+      ],
+      "target_repository": "Hawkar-usls/Janus_Genesis",
+      "title": "WeaveEdge: Bounded Hardware-Tiered Edge Agents over Deterministic IR Graph Slices and Replayable Encrypted Memory",
+      "url": "https://zenodo.org/records/25798092"
+    },
+    {
       "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "e5ecaeb57c65dc20850ab050",
       "context_id": "acdb5d2683f9c20cf50eb642",
@@ -1639,48 +1840,6 @@
       "url": "https://zenodo.org/records/25784699"
     },
     {
-      "base_direction_id": "registry_provenance",
-      "candidate_id": "f62d3d645acdfe7ff29a9bd0",
-      "context_id": "d9afce8ca7688831f5c63599",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "registry_provenance::CONTROL",
-      "direction_title": "Scientific provenance / evidence ledgers / reproducibility [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "replication",
-        "reproducibility"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.375,
-      "source": "zenodo",
-      "source_context_sha256": "cf6b77cde88a8a3e61986a885460fbf1686b285ca85cdda81ba0485c8a0f9cfb",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "This dataset supports the study &ldquo;What Version Checks Miss in Controlled Restorations of Python Packages&rdquo; by Gyumin Nam and Geunseok Yang. It contains recorded file inventories, selected client operations, experimental protocols, package and input manifests, analysis scripts and verification code. The evidence map in README.md links the manuscript and Supplement S1&ndash;S11 to the underlying records. The analyses cover restoration order, file ownership, shared import paths, client behavior, matched histories, cache conditions and residual files. The package distinguishes controlled interventions from observed project histories. These experiments do not estimate how frequently restoration fails in practice. Extract the archive on Linux and run python3 -BS verify.py from its top-level directory using CPython 3.11 or 3.12. The offline check validates file digests and recomputes results from archived observations. Fresh runs require separate inputs and compatible environments. FRESH_RUNS.md explains how to prepare three experiment drivers from a pinned JMESPath test input. Upstream wheels and complete third-party test suites are excluded. CC BY 4.0 applies to original data and documentation. The MIT License applies to original software. Third-party material remains subject to its own terms. See RIGHTS.md and THIRD_PARTY.md.",
-      "tags": [
-        "Python",
-        "Software maintenance",
-        "Package management",
-        "Software configuration management",
-        "Rollback",
-        "Reproducibility",
-        "Dependency management"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "Replication package for \"What Version Checks Miss in Controlled Restorations of Python Packages\"",
-      "url": "https://zenodo.org/records/25776320"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "95ac2b8c31902838fa8f531b",
       "context_id": "e627d585d1c98fb3f5271636",
@@ -1716,42 +1875,6 @@
       "target_repository": "Hawkar-usls/Janus_Genesis",
       "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
       "url": "https://arxiv.org/abs/2612.47026v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "05b820f3775e77c05d32cac4",
-      "context_id": "c6d250c306b03978337ffd4a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.1667,
-      "source": "arxiv",
-      "source_context_sha256": "1cd5ee242c91243abb667785a14c8b37870d63342e5fdadd6a2baaf3d7075505",
-      "source_published": "2026-12-29T09:47:03Z",
-      "source_updated": "2026-12-29T09:47:03Z",
-      "summary": "When several large language model (LLM) agents solve different parts of a planning problem, locally acceptable decisions may conflict under shared constraints. We propose HYPER-MACNET, a task-aware hypergraph framework that coordinates these decisions through higher-order collaboration. Each executable hyperedge associates a subtask with a team of agents, a collaboration protocol, and a structured result. The hypergraph represents team membership separately from a directed acyclic graph (DAG) that specifies dependencies between subtask outputs. Within each hyperedge, a deterministic router selects a protocol according to the subtask; across hyperedges, predecessor-aware consistency checks and a shared blackboard propagate intermediate commitments and unresolved conflicts. Task-specific collaboration structures are constructed at inference time without training a topology generator. On 50 complex planning tasks, joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7% for a matched pairwise replacement (32.56 percentage points higher). On the full 110-task Complex Long-horizon Multi-task (CLM) benchmark, HYPER-MACNET obtains a mean rank of 1.34 versus 3.15 for the strongest evaluated baseline. Across three standard benchmarks, its macro-average score is 70.35 versus 66.32 for the strongest baseline. Agreement between language-model and human rankings reaches 81.9% in normalized discounted cumulative gain at rank three. These results provide empirical evidence for explicit group-level collaboration and dependency-aware coordination in reasoning tasks with coupled constraints.",
-      "tags": [
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/Janus_Genesis",
-      "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
-      "url": "https://arxiv.org/abs/2612.46302v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
