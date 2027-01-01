@@ -26,6 +26,15 @@ def main():
         start,end=parse(job.get("started_at")),parse(job.get("completed_at"))
         steps=[{"number":s.get("number"),"name":s.get("name"),"started_at":s.get("started_at"),"completed_at":s.get("completed_at"),"conclusion":s.get("conclusion")} for s in job.get("steps",[])]
         row={"job_id":job_id,"run_id":job.get("run_id"),"run_attempt":job.get("run_attempt"),"api_path":path,"html_url":job.get("html_url"),"started_at":job.get("started_at"),"completed_at":job.get("completed_at"),"steps":steps,"negative_duration_seconds":(end-start).total_seconds() if start and end else None,"classification":"UNRESOLVED_PROVIDER_TIMESTAMP_CONTRADICTION" if start and end and end<start else "RECHECK_NO_NEGATIVE_DURATION","automatic_effect_retry_authorized":False}
+        # Compare provider's second-resolution job fields with individual step fields.
+        step_deltas=[]
+        for s in steps:
+            ss,se=parse(s.get("started_at")),parse(s.get("completed_at"))
+            step_deltas.append({"step_number":s.get("number"),"duration_seconds":(se-ss).total_seconds() if ss and se else None,"starts_before_job":ss<start if ss and start else None,"ends_after_job":se>end if se and end else None})
+        row["step_time_checks"]=step_deltas
+        row["timestamp_precision"]="ISO8601_SECONDS" if all((not v or "." not in v) for v in (job.get("started_at"),job.get("completed_at"))) else "SUBSECOND_PRESENT"
+        row["rounding_hypothesis"]="POSSIBLE_NOT_PROVEN; one-second inversion cannot establish clock skew vs lifecycle timestamp semantics"
+        row["step_sequence_inconsistencies"]=[x for x in step_deltas if x["duration_seconds"] is not None and x["duration_seconds"]<0]
         row["source_sha256"]=digest(row)
         records.append(row)
     receipt={"schema":"janus.third_wish.chronos_timestamp_forensics.v1","status":"HOLD_PROVIDER_SEMANTICS_UNVERIFIED","provider":"GitHub Actions REST jobs endpoint","observations":records,"interpretation":"Job timestamps are provider-reported telemetry. Negative duration does not prove reversed physical causality. No chronology correction or data deletion permitted.","ocean_admission":"HOLD","survive":"NOT_RUN","maat":"NOT_RUN"}
@@ -33,5 +42,5 @@ def main():
     raw=json.dumps(receipt,sort_keys=True,ensure_ascii=False,indent=2).encode()
     open("artifacts/third_wish_chronos_timestamp_forensics.json","wb").write(raw)
     print("forensics_sha256",hashlib.sha256(raw).hexdigest())
-    for r in records: print("job",r["job_id"],"duration_seconds",r["negative_duration_seconds"],"classification",r["classification"])
+    for r in records: print("job",r["job_id"],"duration_seconds",r["negative_duration_seconds"],"classification",r["classification"],"steps",len(r["steps"]),"step_inversions",len(r["step_sequence_inconsistencies"]),"precision",r["timestamp_precision"])
 if __name__=="__main__":main()
