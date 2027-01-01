@@ -48,6 +48,7 @@ def exam():
     raw=json.dumps(receipt,sort_keys=True,ensure_ascii=False,indent=2).encode()
     os.makedirs("artifacts",exist_ok=True)
     open("artifacts/third_wish_chronos_exam_receipt.json","wb").write(raw)
+    print("exam errors:", json.dumps(errors, ensure_ascii=False))
     print("receipt sha256:",hashlib.sha256(raw).hexdigest(),"status:",receipt["status"],"observations:",len(observations))
     return 0 if not errors else 1
 if __name__=="__main__":sys.exit(exam())
