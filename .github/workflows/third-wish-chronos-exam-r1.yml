@@ -18,10 +18,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/third_wish_chronos_independent_exam_r1.py
+      - name: Forensic preservation of three historical anomalies
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/third_wish_chronos_timestamp_forensics_r1.py
       - name: Preserve immutable exam receipt
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: third-wish-chronos-exam-r1
-          path: artifacts/third_wish_chronos_exam_receipt.json
+          path: |
+            artifacts/third_wish_chronos_exam_receipt.json
+            artifacts/third_wish_chronos_timestamp_forensics.json
           if-no-files-found: error
