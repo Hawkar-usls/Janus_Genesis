@@ -10,6 +10,10 @@ import hashlib
 
 # repo-relative path -> (Git blob id, observed primitive, inventory label)
 REVIEWED = {
+    "tools/third_wish_chronos_independent_exam_r1.py": (
+        "4aa3a9bd8868798b1901600fd99db39350d370eb", "urllib.request.urlopen",
+        "READ_ONLY_GITHUB_ACTIONS_TEMPORAL_EXAM_NOT_ARMOR_ADMITTED",
+    ),
     "research/nimb_neural_population/river-r12a/48758456542/recovery-code/experiments/ocean_transformer/meta_next_train.py": (
         "b78ae9b1d47e27cba13d0583a45a5160f8724e3f", "subprocess.run",
         "ARCHIVED_RIVER_TRAINING_GIT_CLONE_AND_HISTORY_NOT_ARMOR_ADMITTED",
