@@ -11,7 +11,7 @@ import hashlib
 # repo-relative path -> (Git blob id, observed primitive, inventory label)
 REVIEWED = {
     "tools/third_wish_chronos_timestamp_forensics_r1.py": (
-        "5730d5d0d74d50e646074d693b27337187613df6", "urllib.request.urlopen",
+        "bf04ffe532623b10a112739454ab36903cf202f0", "urllib.request.urlopen",
         "READ_ONLY_GITHUB_ACTIONS_TIMESTAMP_FORENSICS_NOT_ARMOR_ADMITTED",
     ),
     "tools/third_wish_chronos_independent_exam_r1.py": (
