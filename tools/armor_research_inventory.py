@@ -15,7 +15,7 @@ REVIEWED = {
         "READ_ONLY_GITHUB_ACTIONS_TIMESTAMP_FORENSICS_NOT_ARMOR_ADMITTED",
     ),
     "tools/third_wish_chronos_independent_exam_r1.py": (
-        "6f8abd65ca09f63e9d3b2be6a50bc9dcdc92a643", "urllib.request.urlopen",
+        "6641345315125c44e590b7e8cd7a403ead1cfc94", "urllib.request.urlopen",
         "READ_ONLY_GITHUB_ACTIONS_TEMPORAL_EXAM_NOT_ARMOR_ADMITTED",
     ),
     "research/nimb_neural_population/river-r12a/48758456542/recovery-code/experiments/ocean_transformer/meta_next_train.py": (
