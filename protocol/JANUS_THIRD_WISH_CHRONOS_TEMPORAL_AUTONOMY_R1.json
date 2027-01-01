@@ -1,0 +1,58 @@
+{
+  "schema": "janus.third_wish.chronos_temporal_autonomy_r1",
+  "status": "PROPOSED_HOLD_UNTIL_INDEPENDENT_EXAM",
+  "scope": "existing Third Wish 32-contract catalog; no new capability IDs",
+  "sources": [
+    "Hawkar-usls/janus-meta-registry:Janus_Time.json",
+    "Hawkar-usls/janus-meta-registry:registry/research/chronos_gravity_collapse_2027-01-01.json",
+    "Hawkar-usls/Demi_Head:configs/third_wish.activation.json"
+  ],
+  "invariants": [
+    "CAPABILITY != EFFECT",
+    "AMBIGUOUS EFFECT != RETRY PERMISSION",
+    "METAPHOR != PHYSICS",
+    "SURVIVE and MAAT must remain independent",
+    "no protected-branch direct writes"
+  ],
+  "event_contract": {
+    "required": [
+      "event_id",
+      "node_id",
+      "action_class",
+      "local_timestamp",
+      "reference_time",
+      "causal_parents",
+      "source_sha256",
+      "observation_provenance",
+      "uncertainty",
+      "effect_state"
+    ],
+    "effect_state_enum": [
+      "NOT_STARTED",
+      "PRE_EFFECT_REJECTED",
+      "OUTCOME_UNDETERMINED",
+      "CONFIRMED_EFFECT",
+      "CONFIRMED_NO_EFFECT"
+    ],
+    "rules": [
+      "Causal parents must exist and form an acyclic graph",
+      "Do not infer causal ordering from wall-clock timestamps alone",
+      "OUTCOME_UNDETERMINED forbids automatic effect retry",
+      "External effect authorization remains separate from catalog visibility",
+      "Every event must preserve source provenance"
+    ]
+  },
+  "exam_plan": {
+    "source": "real GitHub Actions run and artifact timestamps; no synthetic outcomes",
+    "cases": [
+      "delayed delivery and clock skew from real event receipts",
+      "ambiguous external effect never auto-retried",
+      "recovery after CONDUCTOR wake/hibernate with stable event identity",
+      "compare causal DAG against naive timestamp ordering",
+      "negative tests for missing parents, cycles and malformed provenance"
+    ],
+    "pass_condition": "trusted independent CI PASS, SHA256 receipts archived in Meta Registry; OCEAN admission only after independent evidence and SURVIVE/MAAT",
+    "current_result": "NOT_RUN",
+    "native_learning": "HOLD"
+  }
+}
