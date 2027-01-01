@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Forensic read-only preservation of three GitHub Actions timestamp anomalies."""
+import hashlib
+import json
+import os
+import urllib.request
+from datetime import datetime
+
+IDS=(164757466873,164754760617,164754189079)
+def get(path):
+    req=urllib.request.Request("https://api.github.com"+path,headers={"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"],"Accept":"application/vnd.github+json","User-Agent":"janus-chronos-forensics"})
+    with urllib.request.urlopen(req,timeout=25) as response:
+        return json.load(response)
+def parse(value):
+    return datetime.fromisoformat(value.replace("Z","+00:00")) if value else None
+def digest(data):
+    return hashlib.sha256(json.dumps(data,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
+def main():
+    repo=os.environ["GITHUB_REPOSITORY"]
+    records=[]
+    for job_id in IDS:
+        path=f"/repos/{repo}/actions/jobs/{job_id}"
+        job=get(path)
+        if job.get("id")!=job_id:
+            raise RuntimeError("JOB_ID_PROVENANCE_MISMATCH")
+        start,end=parse(job.get("started_at")),parse(job.get("completed_at"))
+        steps=[{"number":s.get("number"),"name":s.get("name"),"started_at":s.get("started_at"),"completed_at":s.get("completed_at"),"conclusion":s.get("conclusion")} for s in job.get("steps",[])]
+        row={"job_id":job_id,"run_id":job.get("run_id"),"run_attempt":job.get("run_attempt"),"api_path":path,"html_url":job.get("html_url"),"started_at":job.get("started_at"),"completed_at":job.get("completed_at"),"steps":steps,"negative_duration_seconds":(end-start).total_seconds() if start and end else None,"classification":"UNRESOLVED_PROVIDER_TIMESTAMP_CONTRADICTION" if start and end and end<start else "RECHECK_NO_NEGATIVE_DURATION","automatic_effect_retry_authorized":False}
+        row["source_sha256"]=digest(row)
+        records.append(row)
+    receipt={"schema":"janus.third_wish.chronos_timestamp_forensics.v1","status":"HOLD_PROVIDER_SEMANTICS_UNVERIFIED","provider":"GitHub Actions REST jobs endpoint","observations":records,"interpretation":"Job timestamps are provider-reported telemetry. Negative duration does not prove reversed physical causality. No chronology correction or data deletion permitted.","ocean_admission":"HOLD","survive":"NOT_RUN","maat":"NOT_RUN"}
+    os.makedirs("artifacts",exist_ok=True)
+    raw=json.dumps(receipt,sort_keys=True,ensure_ascii=False,indent=2).encode()
+    open("artifacts/third_wish_chronos_timestamp_forensics.json","wb").write(raw)
+    print("forensics_sha256",hashlib.sha256(raw).hexdigest())
+    for r in records: print("job",r["job_id"],"duration_seconds",r["negative_duration_seconds"],"classification",r["classification"])
+if __name__=="__main__":main()
