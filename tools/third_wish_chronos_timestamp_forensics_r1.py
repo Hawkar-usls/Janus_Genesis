@@ -37,10 +37,29 @@ def main():
         row["step_sequence_inconsistencies"]=[x for x in step_deltas if x["duration_seconds"] is not None and x["duration_seconds"]<0]
         row["source_sha256"]=digest(row)
         records.append(row)
-    receipt={"schema":"janus.third_wish.chronos_timestamp_forensics.v1","status":"HOLD_PROVIDER_SEMANTICS_UNVERIFIED","provider":"GitHub Actions REST jobs endpoint","observations":records,"interpretation":"Job timestamps are provider-reported telemetry. Negative duration does not prove reversed physical causality. No chronology correction or data deletion permitted.","ocean_admission":"HOLD","survive":"NOT_RUN","maat":"NOT_RUN"}
+    # Bounded descriptive baseline: first 20 recent completed workflow runs,
+    # latest-attempt jobs only, excluding the three preselected anomaly IDs.
+    runs=get(f"/repos/{repo}/actions/runs?per_page=30").get("workflow_runs",[])
+    cohort=[]
+    for run in runs[:20]:
+        if run.get("status")!="completed":
+            continue
+        result=get(f"/repos/{repo}/actions/runs/{run['id']}/jobs?per_page=100&filter=latest")
+        for job in result.get("jobs",[]):
+            if job.get("id") in IDS:
+                continue
+            start,end=parse(job.get("started_at")),parse(job.get("completed_at"))
+            if start is None or end is None:
+                continue
+            cohort.append({"job_id":job["id"],"run_id":run["id"],"duration_seconds":(end-start).total_seconds(),"conclusion":job.get("conclusion")})
+    neg=sum(x["duration_seconds"]<0 for x in cohort)
+    neg_one=sum(x["duration_seconds"]==-1 for x in cohort)
+    baseline={"selection":"FIRST_20_RECENT_COMPLETED_RUNS_LATEST_ATTEMPT_FIRST_100_JOBS_EACH","sample_size":len(cohort),"negative_count":neg,"negative_one_second_count":neg_one,"negative_one_second_rate":neg_one/len(cohort) if cohort else None,"selection_bias":"RECENT_NONRANDOM_SINGLE_REPOSITORY; NOT_PROVIDER_WIDE","jobs":cohort}
+    receipt={"baseline":baseline,"schema":"janus.third_wish.chronos_timestamp_forensics.v1","status":"HOLD_PROVIDER_SEMANTICS_UNVERIFIED","provider":"GitHub Actions REST jobs endpoint","observations":records,"interpretation":"Job timestamps are provider-reported telemetry. Negative duration does not prove reversed physical causality. No chronology correction or data deletion permitted.","ocean_admission":"HOLD","survive":"NOT_RUN","maat":"NOT_RUN"}
     os.makedirs("artifacts",exist_ok=True)
     raw=json.dumps(receipt,sort_keys=True,ensure_ascii=False,indent=2).encode()
     open("artifacts/third_wish_chronos_timestamp_forensics.json","wb").write(raw)
     print("forensics_sha256",hashlib.sha256(raw).hexdigest())
+    print("baseline_sample",len(cohort),"negative",neg,"negative_one_second",neg_one,"rate",baseline["negative_one_second_rate"])
     for r in records: print("job",r["job_id"],"duration_seconds",r["negative_duration_seconds"],"classification",r["classification"],"steps",len(r["steps"]),"step_inversions",len(r["step_sequence_inconsistencies"]),"precision",r["timestamp_precision"])
 if __name__=="__main__":main()
