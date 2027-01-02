@@ -38,7 +38,13 @@ class RegistryHabitat:
             meta,path=row.split(b"\t",1);mode,kind,blob=meta.decode().split()
             path=path.decode("utf-8")
             if kind=="blob" and not path.startswith(PREFIX):tree[path]=blob
-        need(tree=={p:o["git_blob_sha"] for p,o in self.objects.items()},"R76_TREE_COVERAGE")
+        # Only the source manifest's sealed, digest-bound exclusions may be omitted.
+        held=m["coverage"]["held_reflection_excluded_paths"]
+        need(isinstance(held,list) and len(held)==m["coverage"]["held_reflection_exclusion_count"]
+             and len(held)==len(set(held)) and all(isinstance(p,str) for p in held),"R76_HELD_EXCLUSIONS")
+        need(set(held).isdisjoint(self.objects) and set(held)<=set(tree),"R76_HELD_EXCLUSION_SCOPE")
+        need({p:v for p,v in tree.items() if p not in held}
+             =={p:o["git_blob_sha"] for p,o in self.objects.items()},"R76_TREE_COVERAGE")
     def git(self,*args):return subprocess.check_output(["git","-C",str(self.root),*args],timeout=180)
     def search(self,terms=(),extension=None,limit=64,after=""):
         need(type(limit) is int and 1<=limit<=256,"R76_PAGE")
